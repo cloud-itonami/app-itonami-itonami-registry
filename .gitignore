@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .DS_Store
 site/
+
+# OSDK (Kanji #655 dual-maintenance): compiled IR and pnpm install
+osdk/ontology.json
+node_modules/
