@@ -1,0 +1,142 @@
+; Pure Kotoba S-form Companion Ontology for cloud-itonami/app-itonami-itonami-registry
+; Conforms to kotoba/oac/v1 S-form (zero EDN reader tags, Data != Authority).
+; Primary executable OSDK SSOT: osdk/ontology.mts + osdk/runtime.mts
+
+(ontology cloud.itonami.itonamiregistry.ontology
+  (:version 1)
+  (:schema-version "kotoba/oac/v1")
+  (:status :active-companion)
+  (:verification-state :hypothesis)
+  (:as-of "2026-12-16")
+  (:authority "cloud-itonami/app-itonami-itonami-registry")
+  (:iri-base "https://itonami.cloud/ns/itonami-registry#")
+  (:imports ["lang/ontology-as-code.kotoba" "west-manifest/docs/process-cycle/ontology/oac/governance-core.kotoba" "itonami/ontology/oac-keisan-shushu.kotoba"])
+
+  (class :itonami-registry/RegistryProfile
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :hypothesis)
+    (:primary-key :itonami-registry/entityId)
+    (:required [:itonami-registry/entityId :itonami-registry/profileName :itonami-registry/sourceRepoId :itonami-registry/pinnedCommitSha :itonami-registry/fileSha256Manifest :itonami-registry/installableAsItonamiBot :itonami-registry/installableAsHermesProfile])
+    (:invariant "A RegistryProfile's pinnedCommitSha must always reference a valid, immutable git commit; fileSha256Manifest must match the pinned commit's t")
+    (:meaning "Enforces that registry profiles are pinned to immutable commits and cannot be modified in-place; changes require a new pin."))
+
+  (class :itonami-registry/AgentRoleTemplate
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :hypothesis)
+    (:primary-key :itonami-registry/entityId)
+    (:required [:itonami-registry/entityId :itonami-registry/agentName :itonami-registry/roleDescription :itonami-registry/soulMdContent :itonami-registry/configYamlContent :itonami-registry/governanceLevel])
+    (:invariant "An AbsorbedArtifact's licenseIdentifier must correspond to an existing file in LICENSES/ and must not conflict with the repository's aggrega")
+    (:meaning "Ensures that every absorbed artifact carries a valid license identifier and that license files are present in the LICENSES/ directory."))
+
+  (class :itonami-registry/AbsorbedArtifact
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :hypothesis)
+    (:primary-key :itonami-registry/entityId)
+    (:required [:itonami-registry/entityId :itonami-registry/artifactPath :itonami-registry/sourceRepoId :itonami-registry/absorbedAt :itonami-registry/licenseIdentifier :itonami-registry/hasHermesIntegration :itonami-registry/absorptionWeight])
+    (:invariant "An AgentRoleTemplate with governanceLevel 'published' must not have its soulMdContent or configYamlContent modified; a new template version")
+    (:meaning "Guarantees that agent role templates are versioned and immutable once published; modifications create new template versions."))
+
+  (class :itonami-registry/McpConnectionDefinition
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :hypothesis)
+    (:primary-key :itonami-registry/entityId)
+    (:required [:itonami-registry/entityId :itonami-registry/connectionName :itonami-registry/protocolVersion :itonami-registry/endpointUrl :itonami-registry/authenticationMethod :itonami-registry/isActive :itonami-registry/lastHealthCheckAt])
+    (:invariant "An McpConnectionDefinition cannot have isActive set to true unless lastHealthCheckAt is within the last 24 hours and indicates success.")
+    (:meaning "Prevents activation of MCP connections that have not passed recent health checks."))
+
+  (class :itonami-registry/WorkflowRecipe
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :hypothesis)
+    (:primary-key :itonami-registry/entityId)
+    (:required [:itonami-registry/entityId :itonami-registry/recipeName :itonami-registry/recipeDescription :itonami-registry/stepCount :itonami-registry/estimatedDurationMinutes :itonami-registry/requiresApproval :itonami-registry/lastModifiedAt])
+    (:invariant "A WorkflowRecipe with requiresApproval set to true must have a recorded approval event before any execution step is initiated.")
+    (:meaning "Enforces that workflows requiring approval cannot be executed without explicit authorization."))
+
+  (class :itonami-registry/ModelCatalogEntry
+    (:extends [:kotoba/Resource])
+    (:implements [:gov/DomainGovernedArtifact :gov/DomainGovernedArtifact])
+    (:verification-state :hypothesis)
+    (:primary-key :itonami-registry/entityId)
+    (:required [:itonami-registry/entityId :itonami-registry/modelName :itonami-registry/providerName :itonami-registry/contextWindowTokens :itonami-registry/costPerThousandTokens :itonami-registry/isAvailable :itonami-registry/catalogedAt])
+    (:invariant "Data != Authority; requires VALIDATE_ONLY before execution.")
+    (:meaning "A provider model catalog entry managed through the murakumo system for LLM model selection."))
+
+  (relation :itonami-registry/profileAssignedToAgent
+    (:from :itonami-registry/RegistryProfile)
+    (:to :itonami-registry/AgentRoleTemplate)
+    (:foreign-key :itonami-registry/entityId))
+
+  (relation :itonami-registry/absorbedArtifactContainsSkill
+    (:from :itonami-registry/AbsorbedArtifact)
+    (:to :itonami-registry/WorkflowRecipe)
+    (:foreign-key :itonami-registry/entityId))
+
+  (relation :itonami-registry/agentRoleUsesMcpConnection
+    (:from :itonami-registry/AgentRoleTemplate)
+    (:to :itonami-registry/McpConnectionDefinition)
+    (:foreign-key :itonami-registry/entityId))
+
+  (relation :itonami-registry/workflowRecipeReferencesModel
+    (:from :itonami-registry/WorkflowRecipe)
+    (:to :itonami-registry/ModelCatalogEntry)
+    (:foreign-key :itonami-registry/entityId))
+
+  (relation :itonami-registry/absorbedArtifactProvidesProfile
+    (:from :itonami-registry/AbsorbedArtifact)
+    (:to :itonami-registry/RegistryProfile)
+    (:foreign-key :itonami-registry/entityId))
+
+  (cross-relation :itonami-registry/itonamiRegistryToRepositoryAnchor
+    (:from :itonami-registry/RegistryProfile)
+    (:target-ontology "west-manifest.governance-core")
+    (:to :gov/RepositoryAnchor)
+    (:foreign-key :itonami-registry/repositoryAnchorId))
+
+  (cross-relation :itonami-registry/itonamiRegistryToCanonicalParent
+    (:from :itonami-registry/RegistryProfile)
+    (:target-ontology "itonami.oac.keisan.shushu")
+    (:to :oac/SekaiShushuDomain)
+    (:foreign-key :itonami-registry/canonicalTargetId))
+
+  (action :itonami-registry/register-registry-profile
+    (:target :itonami-registry/RegistryProfile)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Register a new Hermes-layout profile into the Itonami Registry, pinning it to a specific commit with per-file sha256 verification."))
+
+  (action :itonami-registry/promote-agent-role-template
+    (:target :itonami-registry/AgentRoleTemplate)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Promote an agent role template from draft to active status, making it available for fleet deployment."))
+
+  (action :itonami-registry/absorb-external-artifact
+    (:target :itonami-registry/AbsorbedArtifact)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Absorb an artifact from an external repository into the registry, recording license and Hermes integration metadata."))
+
+  (action :itonami-registry/activate-mcp-connection
+    (:target :itonami-registry/McpConnectionDefinition)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Activate an MCP connection definition after health check validation passes."))
+
+  (action :itonami-registry/deprecate-workflow-recipe
+    (:target :itonami-registry/WorkflowRecipe)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Mark a workflow recipe as deprecated, preventing new executions while preserving historical references."))
+
+  (action :itonami-registry/refresh-model-catalog-entry
+    (:target :itonami-registry/ModelCatalogEntry)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Refresh a model catalog entry to update availability status, pricing, and context window specifications."))
+
+)
