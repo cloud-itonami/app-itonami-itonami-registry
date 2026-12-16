@@ -24858,8 +24858,8 @@
       "handlesUserDataOrExternalComms": "unknown"
     },
     {
-      "id": "blueprint/network-awai/app-files",
-      "repository": "network-awai/app-files",
+      "id": "blueprint/network-awai/app-fairu",
+      "repository": "network-awai/app-fairu",
       "commit": "0c004ef12fd13f0b5c2c590d52733e390a7832a0",
       "visibility": "public",
       "archived": false,
@@ -25062,6 +25062,42 @@
         {
           "path": "kotoba.app.edn",
           "sha256": "27747c7f7cf0f350ce911d16a046a41e05cd2a7fb1d0f340ac29c0ce280fbcd7"
+        }
+      ],
+      "digestStatus": "verified",
+      "status": "repository-owned",
+      "authority": {
+        "grants": false,
+        "default": "blocked"
+      },
+      "runtime": "none",
+      "handlesUserDataOrExternalComms": "unknown"
+    },
+    {
+      "id": "blueprint/network-awai/app-memo",
+      "repository": "network-awai/app-memo",
+      "commit": "0d2f8d417d41c736fe8304166883dc237e18a3bb",
+      "visibility": "public",
+      "archived": false,
+      "license": "Apache-2.0",
+      "keys": {
+        "blueprint": "app-notes",
+        "domain": "software/notes",
+        "isic": "5829",
+        "classification": "isic-rev5"
+      },
+      "payload": [
+        {
+          "path": "blueprint.edn",
+          "sha256": "c14ab325071384a3bbf612e97022e427beafed3c693ccb22a083b523a99233f0"
+        },
+        {
+          "path": "README.md",
+          "sha256": "97cb717ddaadcdcb9bdc0645da5ffd7456ede77e189b2d51fc0062e5d327387f"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c"
         }
       ],
       "digestStatus": "verified",
@@ -25278,8 +25314,8 @@
       "handlesUserDataOrExternalComms": "unknown"
     },
     {
-      "id": "blueprint/network-awai/app-music",
-      "repository": "network-awai/app-music",
+      "id": "blueprint/network-awai/app-ongaku",
+      "repository": "network-awai/app-ongaku",
       "commit": "812dc6511d3cdfafa0ee97cd674be5f3bd4eee51",
       "visibility": "public",
       "archived": false,
@@ -25298,78 +25334,6 @@
         {
           "path": "README.md",
           "sha256": "aef11cdf828747c424ac883159f311918863332978cc0f7fdfde3e0a7d893990"
-        },
-        {
-          "path": "LICENSE",
-          "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c"
-        }
-      ],
-      "digestStatus": "verified",
-      "status": "repository-owned",
-      "authority": {
-        "grants": false,
-        "default": "blocked"
-      },
-      "runtime": "none",
-      "handlesUserDataOrExternalComms": "unknown"
-    },
-    {
-      "id": "blueprint/network-awai/app-notes",
-      "repository": "network-awai/app-notes",
-      "commit": "0d2f8d417d41c736fe8304166883dc237e18a3bb",
-      "visibility": "public",
-      "archived": false,
-      "license": "Apache-2.0",
-      "keys": {
-        "blueprint": "app-notes",
-        "domain": "software/notes",
-        "isic": "5829",
-        "classification": "isic-rev5"
-      },
-      "payload": [
-        {
-          "path": "blueprint.edn",
-          "sha256": "c14ab325071384a3bbf612e97022e427beafed3c693ccb22a083b523a99233f0"
-        },
-        {
-          "path": "README.md",
-          "sha256": "97cb717ddaadcdcb9bdc0645da5ffd7456ede77e189b2d51fc0062e5d327387f"
-        },
-        {
-          "path": "LICENSE",
-          "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c"
-        }
-      ],
-      "digestStatus": "verified",
-      "status": "repository-owned",
-      "authority": {
-        "grants": false,
-        "default": "blocked"
-      },
-      "runtime": "none",
-      "handlesUserDataOrExternalComms": "unknown"
-    },
-    {
-      "id": "blueprint/network-awai/app-photos",
-      "repository": "network-awai/app-photos",
-      "commit": "d20310c5f8ba431fc0c6060ac503512e8cd3d375",
-      "visibility": "public",
-      "archived": false,
-      "license": "Apache-2.0",
-      "keys": {
-        "blueprint": "app-photos",
-        "domain": "software/photos",
-        "isic": "5829",
-        "classification": "isic-rev5"
-      },
-      "payload": [
-        {
-          "path": "blueprint.edn",
-          "sha256": "7f89d6c54cd08bd634461e49a3b4836ecfb9ac2bb944789312c5204870268b47"
-        },
-        {
-          "path": "README.md",
-          "sha256": "08e61ee402c9c0d5c997293975234aefc57f0936dd6306169b89530ddfe1fc1f"
         },
         {
           "path": "LICENSE",
@@ -25478,6 +25442,42 @@
         {
           "path": "README.md",
           "sha256": "e3289c80693d757d4e8ac3fd25f169ac7fab25f23adc89df5dd7965dd3845f9b"
+        }
+      ],
+      "digestStatus": "verified",
+      "status": "repository-owned",
+      "authority": {
+        "grants": false,
+        "default": "blocked"
+      },
+      "runtime": "none",
+      "handlesUserDataOrExternalComms": "unknown"
+    },
+    {
+      "id": "blueprint/network-awai/app-shashin",
+      "repository": "network-awai/app-shashin",
+      "commit": "d20310c5f8ba431fc0c6060ac503512e8cd3d375",
+      "visibility": "public",
+      "archived": false,
+      "license": "Apache-2.0",
+      "keys": {
+        "blueprint": "app-photos",
+        "domain": "software/photos",
+        "isic": "5829",
+        "classification": "isic-rev5"
+      },
+      "payload": [
+        {
+          "path": "blueprint.edn",
+          "sha256": "7f89d6c54cd08bd634461e49a3b4836ecfb9ac2bb944789312c5204870268b47"
+        },
+        {
+          "path": "README.md",
+          "sha256": "08e61ee402c9c0d5c997293975234aefc57f0936dd6306169b89530ddfe1fc1f"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c"
         }
       ],
       "digestStatus": "verified",

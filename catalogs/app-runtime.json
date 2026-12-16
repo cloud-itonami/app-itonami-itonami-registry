@@ -8227,12 +8227,7 @@
       "handlesUserDataOrExternalComms": "unknown",
       "basis": "jun-1439-batch-review"
     },
-    "network-awai/app-drive": {
-      "runtime": "trusted-page-v1",
-      "handlesUserDataOrExternalComms": true,
-      "basis": "jun-1439-batch-review"
-    },
-    "network-awai/app-files": {
+    "network-awai/app-fairu": {
       "runtime": "none",
       "handlesUserDataOrExternalComms": "unknown",
       "basis": "jun-1439-batch-review"
@@ -8240,6 +8235,11 @@
     "network-awai/app-fontbook": {
       "runtime": "none",
       "handlesUserDataOrExternalComms": "unknown",
+      "basis": "jun-1439-batch-review"
+    },
+    "network-awai/app-hozon": {
+      "runtime": "trusted-page-v1",
+      "handlesUserDataOrExternalComms": true,
       "basis": "jun-1439-batch-review"
     },
     "network-awai/app-itonami-adserver": {
@@ -8282,6 +8282,11 @@
       "handlesUserDataOrExternalComms": "unknown",
       "basis": "jun-1439-batch-review"
     },
+    "network-awai/app-memo": {
+      "runtime": "none",
+      "handlesUserDataOrExternalComms": "unknown",
+      "basis": "jun-1439-batch-review"
+    },
     "network-awai/app-mikurabe": {
       "runtime": "none",
       "handlesUserDataOrExternalComms": "unknown",
@@ -8312,17 +8317,7 @@
       "handlesUserDataOrExternalComms": "unknown",
       "basis": "jun-1439-batch-review"
     },
-    "network-awai/app-music": {
-      "runtime": "none",
-      "handlesUserDataOrExternalComms": "unknown",
-      "basis": "jun-1439-batch-review"
-    },
-    "network-awai/app-notes": {
-      "runtime": "none",
-      "handlesUserDataOrExternalComms": "unknown",
-      "basis": "jun-1439-batch-review"
-    },
-    "network-awai/app-photos": {
+    "network-awai/app-ongaku": {
       "runtime": "none",
       "handlesUserDataOrExternalComms": "unknown",
       "basis": "jun-1439-batch-review"
@@ -8338,6 +8333,11 @@
       "basis": "jun-1439-batch-review"
     },
     "network-awai/app-scap": {
+      "runtime": "none",
+      "handlesUserDataOrExternalComms": "unknown",
+      "basis": "jun-1439-batch-review"
+    },
+    "network-awai/app-shashin": {
       "runtime": "none",
       "handlesUserDataOrExternalComms": "unknown",
       "basis": "jun-1439-batch-review"
