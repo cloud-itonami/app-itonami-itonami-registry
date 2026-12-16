@@ -23,11 +23,17 @@
         },
         {
           "id": "federated-snapshot-matches-upstream-at-its-pinned-commit",
-          "run": "git clone --quiet https://github.com/fathah/hermes-registry.git \"$RUNNER_TEMP/hermes-registry\"\npython scripts/federate.py --checkout \"$RUNNER_TEMP/hermes-registry\" --id hermes-registry --repository fathah/hermes-registry --check"
+          "run": "git clone --quiet https://github.com/fathah/hermes-registry.git \"$RUNNER_TEMP/hermes-registry\"\npython scripts/federate.py --checkout \"$RUNNER_TEMP/hermes-registry\" --id hermes-registry --repository fathah/hermes-registry --check",
+          "env": {
+            "RUNNER_TEMP": "/w/.awai-ci"
+          }
         },
         {
           "id": "step-8",
-          "run": "python scripts/build_site.py --out \"$RUNNER_TEMP/site\""
+          "run": "python scripts/build_site.py --out \"$RUNNER_TEMP/site\"",
+          "env": {
+            "RUNNER_TEMP": "/w/.awai-ci"
+          }
         }
       ]
     }
