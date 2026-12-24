@@ -33,24 +33,24 @@
      "not-applicable": 0
     },
     "scheduler": {
-     "pass": 0,
+     "pass": 6,
      "partial": 0,
-     "fail": 42,
-     "unmeasured": 197,
+     "fail": 40,
+     "unmeasured": 193,
      "not-applicable": 0
     },
     "lastRun": {
-     "pass": 0,
-     "partial": 41,
+     "pass": 6,
+     "partial": 39,
      "fail": 0,
-     "unmeasured": 198,
+     "unmeasured": 194,
      "not-applicable": 0
     },
     "evaluation": {
-     "pass": 0,
-     "partial": 0,
+     "pass": 5,
+     "partial": 1,
      "fail": 0,
-     "unmeasured": 239,
+     "unmeasured": 233,
      "not-applicable": 0
     },
     "boundApp": {
@@ -64,8 +64,8 @@
      "pass": 0,
      "partial": 0,
      "fail": 0,
-     "unmeasured": 239,
-     "not-applicable": 0
+     "unmeasured": 233,
+     "not-applicable": 6
     }
    },
    "manimani-dot": {
@@ -1213,28 +1213,31 @@
      "evidence": "profiles/awai-arb/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "unmeasured",
-     "detail": "publication enables no schedule; no host read"
+     "status": "pass",
+     "detail": "timer active, at least 3 completed runs per job started by it",
+     "evidence": "catalogs/bot-run-observation.json#awai-arb"
     },
     "lastRun": {
-     "status": "unmeasured",
-     "detail": "no receipt read"
+     "status": "pass",
+     "detail": "completed 2026-12-24T18:02:41.489Z",
+     "evidence": "bafkreigatwysb5f4ebe3qrr4elmhanbydzgx3x3zxteq5mqndgl5fucdia"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "pass",
+     "detail": "4 of 4 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
    "score": 100,
-   "coveragePct": 37
+   "coveragePct": 85
   },
   {
    "id": "awai-op-approver",
@@ -5067,30 +5070,31 @@
      "evidence": "profiles/fleet-capability-watch/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "fail",
-     "detail": "its controller is retired and the bot host has no timer for it",
-     "evidence": "https://linear.app/kotobalabs/issue/JUN-1525"
+     "status": "pass",
+     "detail": "timer active, at least 3 completed runs per job started by it",
+     "evidence": "catalogs/bot-run-observation.json#fleet-capability-watch"
     },
     "lastRun": {
-     "status": "partial",
-     "detail": "last completed 2026-11-20T15:14:27.922Z, older than 7 days",
-     "evidence": "bafkreiemam4vwwneju52mvbkvuj4jivyjezmvwvkdb4xgskjlm4yxdfofa"
+     "status": "pass",
+     "detail": "completed 2026-12-24T18:09:07.923Z",
+     "evidence": "bafkreicd5m5zkzf7w4ix36lg53vkqrdq3ab2i7g6us5xhm44odivf34jba"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "partial",
+     "detail": "3 of 4 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
-   "score": 70,
-   "coveragePct": 62,
+   "score": 91,
+   "coveragePct": 85,
    "goal": {
     "goal": "フィードバック・開発・創作・資源提供から検証された成果と利用を記録し、合意した条件へつなぐ。",
     "goalKey": "verified-contribution",
@@ -5827,28 +5831,31 @@
      "evidence": "profiles/global-infra-capacity/manifest.json"
     },
     "scheduler": {
-     "status": "unmeasured",
-     "detail": "publication enables no schedule; no host read"
+     "status": "pass",
+     "detail": "timer active, at least 4 completed runs per job started by it",
+     "evidence": "catalogs/bot-run-observation.json#global-infra-capacity"
     },
     "lastRun": {
-     "status": "unmeasured",
-     "detail": "no receipt read"
+     "status": "pass",
+     "detail": "completed 2026-12-24T17:57:08.800Z",
+     "evidence": "bafkreiduuxnn6l5cbylwyrs6a5tvoajo33zzt7jilbmvw66waiophdfuae"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "pass",
+     "detail": "5 of 5 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
    "score": 100,
-   "coveragePct": 37
+   "coveragePct": 85
   },
   {
    "id": "graphpr",
@@ -10455,28 +10462,31 @@
      "evidence": "profiles/kumiai-sources/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "unmeasured",
-     "detail": "publication enables no schedule; no host read"
+     "status": "pass",
+     "detail": "timer active, at least 3 completed runs per job started by it",
+     "evidence": "catalogs/bot-run-observation.json#kumiai-sources"
     },
     "lastRun": {
-     "status": "unmeasured",
-     "detail": "no receipt read"
+     "status": "pass",
+     "detail": "completed 2026-12-24T17:59:07.817Z",
+     "evidence": "bafkreierd5ajkamn5ysqqjy2l6l75hlmp5pozwm6oz7uywrgb4qc2pb534"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "pass",
+     "detail": "4 of 4 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
    "score": 100,
-   "coveragePct": 37
+   "coveragePct": 85
   },
   {
    "id": "kuro-maturity",
@@ -11036,28 +11046,31 @@
      "evidence": "profiles/murakumo-adnetwork/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "unmeasured",
-     "detail": "publication enables no schedule; no host read"
+     "status": "pass",
+     "detail": "timer active, at least 3 completed runs per job started by it",
+     "evidence": "catalogs/bot-run-observation.json#murakumo-adnetwork"
     },
     "lastRun": {
-     "status": "unmeasured",
-     "detail": "no receipt read"
+     "status": "pass",
+     "detail": "completed 2026-12-24T18:11:49.911Z",
+     "evidence": "bafkreifixluh3a4o7evncziyckgobnaot5zurk2wsyrkxuipyneifqeuda"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "pass",
+     "detail": "4 of 4 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
    "score": 100,
-   "coveragePct": 37
+   "coveragePct": 85
   },
   {
    "id": "murakumo-infer-maturity",
@@ -13974,30 +13987,31 @@
      "evidence": "profiles/public-bots-registrar/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "fail",
-     "detail": "its controller is retired and the bot host has no timer for it",
-     "evidence": "https://linear.app/kotobalabs/issue/JUN-1525"
+     "status": "pass",
+     "detail": "timer active, at least 3 completed runs per job started by it",
+     "evidence": "catalogs/bot-run-observation.json#public-bots-registrar"
     },
     "lastRun": {
-     "status": "partial",
-     "detail": "last completed 2026-11-20T15:30:10.704Z, older than 7 days",
-     "evidence": "bafkreif7dppykgitgu6cu4nx5zureh2dcfvpzqdmw2ehtervdlxw5j23wq"
+     "status": "pass",
+     "detail": "completed 2026-12-24T18:05:44.955Z",
+     "evidence": "bafkreiafbqylehe4pmeciacfpe6ln74evs72yswo2r2fwvup3csvxlvdcm"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "pass",
+     "detail": "4 of 4 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
-   "score": 70,
-   "coveragePct": 62,
+   "score": 100,
+   "coveragePct": 85,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
     "goalKey": "bot-work",
