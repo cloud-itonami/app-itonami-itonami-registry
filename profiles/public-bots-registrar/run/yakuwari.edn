@@ -6,6 +6,7 @@
  :yakuwari/capabilities
  [{:capability :read_public_source :decision :autonomous :source "SOUL.md" :quote "`GET /api/marketplace/public-bots/metrics`"}
   {:capability :save_finding :decision :autonomous :source "cron/jobs.json" :quote "Report the live public-bots registry state"}
+  {:capability :read_peer_receipt :decision :autonomous :source "SOUL.md" :quote "`awai-arb` を itonami.cloud の public bots live registry に登録するまで担当する。"}
   {:capability :publish :decision :blocked}
   {:capability :external_write :decision :blocked}
   {:capability :send_message :decision :blocked}

@@ -3,7 +3,7 @@
  "id": "fleet-capability-watch",
  "derivedFrom": "sha256-tree:7abd81cc58340324e427dc7b5bc1edbe20522dd39cf2d218541bfffc801fb434",
  "neededBy": "the operators of api.murakumo.cloud, who choose which models the fleet serves",
- "ask": "Did a model appear, vanish or change its state on the gateway, or did a candidate become unavailable? Downloads are a trend, not a finding.",
+ "ask": "Did a model appear, vanish or change its state on our gateway (pages gateway and catalog)? Or is a candidate gone from Hugging Face (the other pages)? A candidate is not on our gateway. Downloads are a trend, not a finding.",
  "start": {
   "source": "13 */6 * * *",
   "onCalendar": "*-*-* 00/6:13:00 Asia/Tokyo",

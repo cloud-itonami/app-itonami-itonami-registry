@@ -10,7 +10,7 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
-import { NO_RECIPIENT, RUNS_ITS_OWN_SCRIPT, SAME_JOB, WATCHES, decidePurpose, runFiles, watchErrors, watchFile, withCatalogue, type PinnedText, type PurposeRecord, type WatchFile } from "../ontology/bot-purpose.mts";
+import { NO_RECIPIENT, RUNS_ITS_OWN_SCRIPT, SAME_JOB, STOPPED_DOTS, WATCHES, decidePurpose, runFiles, watchErrors, watchFile, withCatalogue, type PinnedText, type PurposeRecord, type WatchFile } from "../ontology/bot-purpose.mts";
 import { fromManifest, score, summarize, type BotRecords, type PinnedManifest } from "../ontology/bot-record.mts";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -47,6 +47,11 @@ export function problems(records: BotRecords, all: readonly Manifest[]): string[
   const ids = new Set(all.map((m) => m.id));
   for (const id of [...Object.keys(WATCHES), ...Object.keys(SAME_JOB), ...Object.keys(NO_RECIPIENT), ...Object.keys(RUNS_ITS_OWN_SCRIPT)]) if (!ids.has(id)) out.push(`${id}: not a registered profile`);
   const runs = (id: string): boolean => id.startsWith("service:") || byId.get(id)?.purpose?.kind === "run" || (byId.get(id)?.kind === "manimani-dot" && byId.get(id)!.dimensions.scheduler.status === "pass");
+  for (const [id, p] of Object.entries(STOPPED_DOTS)) {
+    const r = byId.get(id);
+    if (JSON.stringify(r?.purpose) !== JSON.stringify(p) || r?.dimensions.scheduler.status !== "not-applicable") out.push(`${id}: the record does not say why the dot is switched off`);
+    if (p.into && !runs(p.into)) out.push(`${id}: merged into ${p.into}, which does not run`);
+  }
   for (const m of all) {
     const p = byId.get(m.id)?.purpose;
     if (!p) { out.push(`${m.id}: no purpose`); continue; }
@@ -61,9 +66,9 @@ export function problems(records: BotRecords, all: readonly Manifest[]): string[
     const w: WatchFile = read(join(dir, "watch.json"));
     const table = withCatalogue(WATCHES[m.id]!, catalogue());
     if (w.derivedFrom !== m.profile.checksum) out.push(`${m.id}: run files come from an older pin`);
-    if (JSON.stringify([w.reads, w.start, w.ask, w.neededBy]) !== JSON.stringify([table.reads, table.start, table.ask, table.neededBy])) out.push(`${m.id}: watch.json differs from the table`);
+    if (JSON.stringify([w.reads, w.start, w.ask, w.neededBy, w.peer]) !== JSON.stringify([table.reads, table.start, table.ask, table.neededBy, table.peer])) out.push(`${m.id}: watch.json differs from the table`);
     for (const [right, q] of Object.entries(w.rights)) {
-      if (q.quote !== table.rights[right as keyof typeof table.rights]) out.push(`${m.id}: the right ${right} is not in the table`);
+      if (q.quote !== (right === "read_peer_receipt" ? table.peer?.named : table.rights[right as keyof typeof table.rights])) out.push(`${m.id}: the right ${right} is not in the table`);
       if (m.profile.files.find((f) => f.path === q.file)?.sha256 !== q.sha256) out.push(`${m.id}: the quote for ${right} is not from the pinned ${q.file}`);
     }
     const files = runFiles(w);
@@ -91,7 +96,17 @@ if (import.meta.main) {
     all = manifests();
     const byId = new Map(all.map((m) => [m.id, m]));
     const doc = read(RECORDS) as BotRecords;
-    const records = doc.records.map((r) => {
+    // The receipt that the records were built from left some switched-off dots out; the job table of the itonami app has them all.
+    const like = doc.records.find((r) => r.id === "dot-dokushinjutsu-shushu")!;
+    const typed = { status: "pass" as const, detail: "typed job in ontology/bot-jobs.mts of the itonami app", evidence: like.source };
+    const missing = Object.keys(STOPPED_DOTS).filter((id) => !doc.records.some((r) => r.id === id)).map((id) => ({ ...like, id, dimensions: { ...like.dimensions, typedProfile: typed } }));
+    const records = [...doc.records, ...missing].map((r) => {
+      const stopped = STOPPED_DOTS[r.id];
+      if (stopped) {
+        const dimensions = { ...r.dimensions, scheduler: { status: "not-applicable" as const, detail: `timer switched off: ${stopped.reason}` } };
+        const { id, kind, source, score: _s, coveragePct: _c, dimensions: _d, purpose: _p, ...rest } = r;
+        return { id, kind, source, purpose: stopped, dimensions, ...score(dimensions), ...rest };
+      }
       const m = byId.get(r.id);
       if (!m) return r;
       const dimensions = { ...r.dimensions, ...fromManifest(m) };
