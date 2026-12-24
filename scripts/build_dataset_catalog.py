@@ -151,6 +151,10 @@ def main(argv=None):
         if family == 'assoc':
             print('assoc: preserved Registry snapshot; use the site build to verify it')
             continue
+        if family == 'municipality':
+            # The 62 repositories were deleted (AWAI-3088); a fresh listing would empty the catalog.
+            print('municipality: preserved; verify it with scripts/build_municipality_knowledge.py')
+            continue
         text = json.dumps(doc, indent=2, ensure_ascii=False) + '\n'
         path = a.out / f'{family}.json'
         if a.check:

@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Build skills/knowledge/municipal-ordinance-knowledge and workflows/municipal-procedure-guide from
-catalogs/datasets/municipality.json (ADR 0018). Files are copied verbatim at their pinned commit and checked
-against the dataset catalog sha256. Nothing is executed.
+catalogs/datasets/municipality.json (ADR 0018). Files are fetched from the catalog's `archive` pin (this registry at a
+fixed commit; the 62 original repositories were deleted, AWAI-3088) and checked against the dataset catalog sha256.
+Nothing is executed. When the archive moves, change `archive` only: see catalogs/README.md.
 
-    python scripts/build_municipality_knowledge.py                # fetch the pinned commits
+    python scripts/build_municipality_knowledge.py                # fetch the pinned archive
+    python scripts/build_municipality_knowledge.py --check jpn-tokyo  # fetch and check one city, write nothing
     python scripts/build_municipality_knowledge.py --from-copies  # rebuild from the copies already here
 """
 import concurrent.futures as cf, hashlib, json, re, sys, time, urllib.request
@@ -30,6 +32,18 @@ def raw(repo, commit, path):
     raise SystemExit(f'fetch failed: {url}')
 
 
+def archive_url_parts(archive, entry_id, payload_path):
+    """(repository, commit, path) of one payload file in the archive: <path>/<key>/<file name>."""
+    key = entry_id.split('/', 1)[1]
+    return archive['repository'], archive['commit'], f"{archive['path']}/{key}/{payload_path.split('/')[-1]}"
+
+
+def write_json(path, before, doc):
+    """Write only a changed document, so that a rebuild without changes leaves the file as it is."""
+    if doc != before:
+        path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + '\n')
+
+
 def kw(text, key):
     m = re.search(r':' + re.escape(key) + r'\s+"((?:[^"\\]|\\.)*)"', text)
     return m.group(1) if m else None
@@ -54,9 +68,7 @@ def ordinance_count(text):
 def local_copies(entries):
     """The already-copied archives, checked against the dataset catalog sha256.
 
-    The upstream municipality repositories are not all reachable any more (their archives were moved
-    into this registry in AWAI-3088), so a rebuild has to be able to run from the copies that are
-    already here. Each file is checked against catalogs/datasets/municipality.json before use.
+    For a rebuild without network access. Each file is checked against catalogs/datasets/municipality.json before use.
     """
     data = {}
     for e in entries:
@@ -71,12 +83,18 @@ def local_copies(entries):
 
 
 def main():
-    entries = json.loads((ROOT / 'catalogs/datasets/municipality.json').read_text())['entries']
+    catalog = json.loads((ROOT / 'catalogs/datasets/municipality.json').read_text())
+    entries, archive = catalog['entries'], catalog['archive']
+    only = sys.argv[sys.argv.index('--check') + 1:] if '--check' in sys.argv[1:] else None
+    if only is not None:
+        entries = [e for e in entries if e['id'].split('/', 1)[1] in only]
+        if not only or len(entries) != len(set(only)):
+            raise SystemExit('--check needs municipality ids from catalogs/datasets/municipality.json')
     jobs = [(e, p) for e in entries for p in e['payload']]
 
     def get(j):
         e, p = j
-        b = raw(e['repository'], e['commit'], p['path'])
+        b = raw(*archive_url_parts(archive, e['id'], p['path']))
         if hashlib.sha256(b).hexdigest() != p['sha256']:
             raise SystemExit(f"digest mismatch: {e['id']}/{p['path']}")
         return e['id'], p['path'], b
@@ -90,6 +108,9 @@ def main():
         data = {}
         for eid, path, b in got:
             data.setdefault(eid, {})[path] = b
+    if only is not None:
+        print(f'{len(entries)} municipalities, {len(got)} files checked, nothing written')
+        return
     index, sources = [], []
     for e in entries:
         mid = e['id'].split('/', 1)[1]
@@ -194,12 +215,12 @@ For a step-by-step procedure, use the `workflow/municipal-procedure-guide` recip
         'compatibilityNote': 'Hermes storage format only; client installation and execution are not qualified. Wildcard versions do not establish runtime compatibility.',
         'executionNote': 'workflow.json is an Itonami declarative recipe; no Hermes workflow executor compatibility is claimed.'}, indent=2) + '\n')
     sp = ROOT / 'catalogs/sources.json'
-    src = json.loads(sp.read_text())
+    src, before = json.loads(sp.read_text()), json.loads(sp.read_text())
     have = {s['id'] for s in src['sources']}
     src['sources'] += [s for s in sources if s['id'] not in have]
-    sp.write_text(json.dumps(src, ensure_ascii=False, indent=2) + '\n')
+    write_json(sp, before, src)
     ip = ROOT / 'catalogs/inventory.json'
-    inv = json.loads(ip.read_text())
+    inv, before = json.loads(ip.read_text()), json.loads(ip.read_text())
     by = {r['repository']: r for r in inv['repositories']}
     for i, s in enumerate(sources):
         row = by.get(s['repository'])
@@ -210,7 +231,7 @@ For a step-by-step procedure, use the `workflow/municipal-procedure-guide` recip
             if reg not in row['registrations']:
                 row['registrations'].append(reg)
         row['registrations'].sort(key=lambda x: (x['entry'], x['sourceCommit']))
-    ip.write_text(json.dumps(inv, ensure_ascii=False, indent=2) + '\n')
+    write_json(ip, before, inv)
     print(f'{len(index)} municipalities, {len(got)} files')
 
 
