@@ -19,6 +19,36 @@
       ]
     },
     {
+      "id": "validate",
+      "install": [
+        "mkdir -p .agent-output && curl -fsSL --proto =https --retry 3 -o .agent-output/pip-25.3-py3-none-any.whl https://files.pythonhosted.org/packages/44/3c/d717024885424591d5376220b5e836c2d5293ce2011523c9de23ff7bf068/pip-25.3-py3-none-any.whl && echo \"9655943313a94722b7774661c21049070f6bbb0a1516bf02f7c8d5d9201514cd  .agent-output/pip-25.3-py3-none-any.whl\" | sha256sum -c - && python3 .agent-output/pip-25.3-py3-none-any.whl/pip install --no-cache-dir --target .agent-output/py -r requirements.txt",
+        "git clone -q https://github.com/fathah/hermes-registry.git .awai-ci/hermes-registry"
+      ],
+      "steps": [
+        {
+          "id": "validate",
+          "run": "export PYTHONPATH=/w/.agent-output/py; python3 scripts/validate.py"
+        },
+        {
+          "id": "index",
+          "run": "export PYTHONPATH=/w/.agent-output/py; python3 scripts/build_index.py --check"
+        },
+        {
+          "id": "unit",
+          "run": "export PYTHONPATH=/w/.agent-output/py; python3 -m unittest discover -s tests -v",
+          "timeoutSec": 1800
+        },
+        {
+          "id": "federated-snapshot",
+          "run": "export PYTHONPATH=/w/.agent-output/py; python3 scripts/federate.py --checkout .awai-ci/hermes-registry --id hermes-registry --repository fathah/hermes-registry --check"
+        },
+        {
+          "id": "site",
+          "run": "export PYTHONPATH=/w/.agent-output/py; python3 scripts/build_site.py --out /tmp/site"
+        }
+      ]
+    },
+    {
       "id": "apk",
       "tier": "main",
       "install": [
