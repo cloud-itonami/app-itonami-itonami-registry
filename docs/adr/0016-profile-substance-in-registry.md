@@ -28,6 +28,12 @@ would leave every pin dangling.
 6. The ADR 0002 `sourceRefs`, `catalogs/sources.json` and inventory registrations keep pointing at the
    origin commits as provenance; after the repositories are deleted those URLs no longer resolve.
 
+7. 2026-12-24 (AWAI-4687): the source repositories of nine more profiles were gone and no copy was held:
+   `anim-app-maint`, `codec-maturation`, `kotoba-dispatch-followup`, `kotoba-vm-evm`, `kuro-maturity`,
+   `server-operator-crawl`, `webcontainer`, `whois-org-crawl`, `wiki-standards-crawl`. Their 40 files were
+   read back from the parent of `kotoba-lang/kotoba@14bac55e6ebc5c2a516d1c832db5e3bcead271dd`, each equal to
+   its pinned sha256, and are kept here the same way.
+
 ## Not decided here
 
 - Whether other profiles move the same way (ADR 0010 remains the default).

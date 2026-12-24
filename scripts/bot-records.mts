@@ -2,13 +2,14 @@
  * Builds or checks catalogs/bot-records.json (model: ontology/bot-record.mts).
  *
  *   node scripts/bot-records.mts --check
- *   node scripts/bot-records.mts --goals FILE --runs DIR --dots DIR --timers FILE --observed-at ISO
+ *   node scripts/bot-records.mts --goals FILE --runs DIR --dots DIR --timers FILE --sources FILE --observed-at ISO
  *
  * --goals   JSON list of the carried-over goals (issue, profile, goal, circle, role, …)
  * --runs    run store of the retired Circle Goal controller (runs/<id>/{result,receipt}.json)
  * --dots    directory with the itonami `*-dots-receipt.json` files
  * --timers  `systemctl --user list-timers --all --output=json` of the host that runs the dots; the
  *           collectors (atsume) and reporters (tayori, toko) without a timer run by hand on purpose
+ * --sources {observedAt, repositories: {"owner/repo": "readable" | "private" | "gone"}} as the GitHub API answered
  *
  * An artifact counts only when the CID recomputed from its text equals the recorded one.
  */
@@ -17,8 +18,8 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
 import {
-  BOT_RECORDS_SCHEMA, DIMENSIONS, fromManifest, lastRun, score, summarize, validateBotRecords,
-  type BotRecord, type BotRecords, type Dimension, type GoalRecord, type Measurement, type PinnedManifest,
+  BOT_RECORDS_SCHEMA, DIMENSIONS, fromManifest, lastRun, score, sourceFiles, summarize, validateBotRecords,
+  type BotRecord, type BotRecords, type Dimension, type GoalRecord, type Measurement, type PinnedManifest, type Reach,
 } from "../ontology/bot-record.mts";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -80,9 +81,10 @@ function record(id: string, kind: BotRecord["kind"], source: string, dims: Recor
 const unmeasured = (detail: string): Measurement => ({ status: "unmeasured", detail });
 const RETIRED_CONTROLLER = "https://linear.app/kotobalabs/issue/JUN-1525";
 
-function build(manifests: readonly PinnedManifest[], opt: Record<"goals" | "runs" | "dots" | "timers" | "observed-at", string>): BotRecords {
+function build(manifests: readonly PinnedManifest[], opt: Record<"goals" | "runs" | "dots" | "timers" | "sources" | "observed-at", string>): BotRecords {
   const observedAt = opt["observed-at"];
   const runs = loadRuns(opt.runs);
+  const sources: { observedAt: string; repositories: Record<string, Reach> } = read(opt.sources);
   const runsOf = (profile: string) => runs.filter((r) => r.botId === profile);
   const goals = new Map((read(opt.goals) as CarriedGoal[]).map((g) => [g.profile.replace(/^profile:/, ""), g]));
   const runMeasure = (id: string) => { const r = runsOf(`profile:${id}`).at(-1); return lastRun(r?.at, observedAt, r?.artifactCid ?? ""); };
@@ -90,6 +92,7 @@ function build(manifests: readonly PinnedManifest[], opt: Record<"goals" | "runs
     const goal = goals.get(m.id);
     return record(m.id, "registry-profile", `profiles/${m.id}`, {
       ...fromManifest(m),
+      sourceFiles: sourceFiles(m, sources.repositories[m.profile.repository]),
       scheduler: goal
         ? { status: "fail", detail: "its controller is retired and the bot host has no timer for it", evidence: RETIRED_CONTROLLER }
         : unmeasured("publication enables no schedule; no host read"),
@@ -103,7 +106,7 @@ function build(manifests: readonly PinnedManifest[], opt: Record<"goals" | "runs
     if (manifests.some((m) => m.id === id)) continue;
     const na: Measurement = { status: "not-applicable", detail: "profile retired with its archived repository (AWAI-3561)" };
     records.push(record(id, "retired-profile", "https://linear.app/kotobalabs/issue/AWAI-3561",
-      { typedProfile: na, authority: na, scheduler: na, lastRun: runMeasure(id), evaluation: na, boundApp: na, disclosure: na },
+      { typedProfile: na, sourceFiles: na, authority: na, scheduler: na, lastRun: runMeasure(id), evaluation: na, boundApp: na, disclosure: na },
       goalRecord(goal, runsOf(goal.profile))));
   }
   const active = new Set((read(opt.timers) as { activates: string }[]).map((t) => t.activates.replace(/\.service$/, "")));
@@ -115,6 +118,7 @@ function build(manifests: readonly PinnedManifest[], opt: Record<"goals" | "runs
       const runEvidence = dot.lastRun?.provenanceCid ?? dot.lastRunId;
       records.push(record(dot.dotId, "manimani-dot", "https://github.com/cloud-itonami/itonami", {
         typedProfile: { status: "pass", detail: `typed dot in ${doc.schema}`, evidence: "https://github.com/cloud-itonami/itonami" },
+        sourceFiles: { status: "not-applicable", detail: "its code is part of the itonami app" },
         authority: unmeasured("the receipt does not state the dot's authority"),
         scheduler: active.has(unit)
           ? { status: "pass", detail: `timer active: ${unit}`, evidence: `systemctl --user list-timers (${observedAt})` }
@@ -134,19 +138,19 @@ function build(manifests: readonly PinnedManifest[], opt: Record<"goals" | "runs
   records.sort((a, b) => (a.id < b.id ? -1 : 1));
   return {
     schemaVersion: BOT_RECORDS_SCHEMA, observedAt,
-    note: "Measured state per bot; grants no authority and starts nothing. Model and rules: ontology/bot-record.mts. How goals are tracked: docs/adr/0021-bot-records.md.",
+    note: `Measured state per bot; grants no authority and starts nothing. Source repositories read at ${sources.observedAt}. Model and rules: ontology/bot-record.mts. How goals are tracked: docs/adr/0021-bot-records.md.`,
     decision: "docs/evidence/awai-4687-bot-goal-tracking-decision.json", summary: summarize(records), records,
   };
 }
 
 const { values } = parseArgs({ options: {
   check: { type: "boolean" }, goals: { type: "string" }, runs: { type: "string" }, dots: { type: "string" },
-  timers: { type: "string" }, "observed-at": { type: "string" },
+  timers: { type: "string" }, sources: { type: "string" }, "observed-at": { type: "string" },
 } });
 const manifests: PinnedManifest[] = readdirSync(join(ROOT, "profiles")).sort()
   .filter((id) => existsSync(join(ROOT, "profiles", id, "manifest.json"))).map((id) => read(join(ROOT, "profiles", id, "manifest.json")));
 if (!values.check) {
-  for (const k of ["goals", "runs", "dots", "timers", "observed-at"] as const) if (!values[k]) throw new Error(`--${k} is required`);
+  for (const k of ["goals", "runs", "dots", "timers", "sources", "observed-at"] as const) if (!values[k]) throw new Error(`--${k} is required`);
   writeFileSync(OUT, JSON.stringify(build(manifests, values as never), null, 1) + "\n");
 }
 const doc: BotRecords = read(OUT);

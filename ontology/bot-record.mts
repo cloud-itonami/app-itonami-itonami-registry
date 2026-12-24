@@ -16,7 +16,7 @@
  */
 export const BOT_RECORDS_SCHEMA = "itonami.bot-records.v1" as const;
 export const DIMENSIONS = [
-  "typedProfile", "authority", "scheduler", "lastRun", "evaluation", "boundApp", "disclosure",
+  "typedProfile", "sourceFiles", "authority", "scheduler", "lastRun", "evaluation", "boundApp", "disclosure",
 ] as const;
 export type Dimension = (typeof DIMENSIONS)[number];
 export const STATUSES = ["pass", "partial", "fail", "unmeasured", "not-applicable"] as const;
@@ -93,7 +93,7 @@ export function score(d: Readonly<Record<Dimension, Measurement>>): { score: num
   };
 }
 
-export interface PinnedManifest { readonly id: string; readonly profile: { readonly files: readonly { readonly path: string }[] } }
+export interface PinnedManifest { readonly id: string; readonly profile: { readonly repository: string; readonly storage?: "registry"; readonly files: readonly { readonly path: string }[] } }
 
 /** What the registry itself can prove about a profile, from its pinned file list. */
 export function fromManifest(m: PinnedManifest): Pick<Record<Dimension, Measurement>, "typedProfile" | "authority"> {
@@ -107,6 +107,18 @@ export function fromManifest(m: PinnedManifest): Pick<Record<Dimension, Measurem
       ? { status: "pass", detail: "role authority in yakuwari.edn", evidence }
       : { status: "partial", detail: "registry default blocked, no yakuwari.edn", evidence: `profiles/${m.id}/itonami.json` },
   };
+}
+
+export type Reach = "readable" | "private" | "gone";
+
+/** Can a reader still get the pinned files: from the registry's own copy (ADR 0016) or from the public source repository? */
+export function sourceFiles(m: PinnedManifest, reach: Reach | undefined): Measurement {
+  if (m.profile.storage === "registry") return { status: "pass", detail: "kept in the registry, digests checked by validate.py", evidence: `profiles/${m.id}/substance` };
+  const evidence = `https://github.com/${m.profile.repository}`;
+  if (reach === undefined) return { status: "unmeasured", detail: "source repository not read" };
+  return reach === "readable"
+    ? { status: "pass", detail: "public source repository readable", evidence }
+    : { status: "fail", detail: `source repository ${reach}, and the registry holds no copy`, evidence };
 }
 
 export function lastRun(at: string | undefined, observedAt: string, evidence: string): Measurement {
@@ -169,6 +181,7 @@ export function validateBotRecords(doc: BotRecords, manifests: readonly PinnedMa
     for (const d of ["typedProfile", "authority"] as const) {
       if (r.dimensions[d].status !== own[d].status) fail(`${m.id}.${d}: record says ${r.dimensions[d].status}, the manifest ${own[d].status}`);
     }
+    if ((m.profile.storage === "registry") !== r.dimensions.sourceFiles.detail.startsWith("kept in the registry")) fail(`${m.id}.sourceFiles: record and manifest disagree on the kept copy`);
   }
   const known = new Set(manifests.map((m) => m.id));
   for (const r of doc.records) {

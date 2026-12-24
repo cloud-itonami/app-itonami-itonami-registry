@@ -1,7 +1,7 @@
 {
  "schemaVersion": "itonami.bot-records.v1",
  "observedAt": "2026-12-24T13:27:00Z",
- "note": "Measured state per bot; grants no authority and starts nothing. Model and rules: ontology/bot-record.mts. How goals are tracked: docs/adr/0021-bot-records.md.",
+ "note": "Measured state per bot; grants no authority and starts nothing. Source repositories read at 2026-12-24T13:40:45Z. Model and rules: ontology/bot-record.mts. How goals are tracked: docs/adr/0021-bot-records.md.",
  "decision": "docs/evidence/awai-4687-bot-goal-tracking-decision.json",
  "summary": {
   "bots": {
@@ -15,6 +15,13 @@
      "pass": 36,
      "partial": 203,
      "fail": 0,
+     "unmeasured": 0,
+     "not-applicable": 0
+    },
+    "sourceFiles": {
+     "pass": 230,
+     "partial": 0,
+     "fail": 9,
      "unmeasured": 0,
      "not-applicable": 0
     },
@@ -68,6 +75,13 @@
      "fail": 0,
      "unmeasured": 0,
      "not-applicable": 0
+    },
+    "sourceFiles": {
+     "pass": 0,
+     "partial": 0,
+     "fail": 0,
+     "unmeasured": 0,
+     "not-applicable": 49
     },
     "authority": {
      "pass": 0,
@@ -132,6 +146,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/90-docs/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/90-docs/substance"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -158,8 +177,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "accountability-steward",
@@ -170,6 +189,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/accountability-steward/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotoba"
     },
     "authority": {
      "status": "partial",
@@ -197,8 +221,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "adnetwork-scout",
@@ -209,6 +233,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/adnetwork-scout/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/network-awai/app-itonami-adserver"
     },
     "authority": {
      "status": "partial",
@@ -236,8 +265,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "adsk",
@@ -248,6 +277,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/adsk/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/network-awai/app-itonami-adserver"
     },
     "authority": {
      "status": "partial",
@@ -275,8 +309,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "adska",
@@ -287,6 +321,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/adska/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/network-awai/app-itonami-adserver"
     },
     "authority": {
      "status": "partial",
@@ -314,8 +353,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "aiueos-cfree",
@@ -326,6 +365,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/aiueos-cfree/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/aiueos"
     },
     "authority": {
      "status": "partial",
@@ -355,8 +399,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -393,6 +437,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/aiueos-handoff/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/aiueos"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -421,8 +470,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -461,6 +510,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/aiueos-maint/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/amu"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -487,8 +541,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "amu",
@@ -499,6 +553,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/amu/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
      "status": "partial",
@@ -526,8 +585,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "amu-bench",
@@ -538,6 +597,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/amu-bench/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
      "status": "partial",
@@ -565,8 +629,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "amu-claim",
@@ -577,6 +641,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/amu-claim/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
      "status": "partial",
@@ -606,8 +675,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -647,6 +716,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/amu-falsify/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/amu"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -674,8 +748,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 33,
-   "coveragePct": 42,
+   "score": 50,
+   "coveragePct": 50,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -701,6 +775,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/amu-jit-cosientist/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
      "status": "partial",
@@ -728,8 +807,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "amu-maint",
@@ -740,6 +819,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/amu-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
      "status": "partial",
@@ -769,8 +853,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -810,6 +894,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/amu-rank/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/amu"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -838,8 +927,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -879,6 +968,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/anim-app-maint/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/anim-app-maint/substance"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -905,8 +999,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "animeka",
@@ -917,6 +1011,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/animeka/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/animeka/substance"
     },
     "authority": {
      "status": "partial",
@@ -944,8 +1043,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "archviz-maint",
@@ -956,6 +1055,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/archviz-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-render"
     },
     "authority": {
      "status": "partial",
@@ -983,8 +1087,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "awai-arb",
@@ -995,6 +1099,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/awai-arb/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-arbitrage"
     },
     "authority": {
      "status": "partial",
@@ -1022,8 +1131,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "awai-op-approver",
@@ -1034,6 +1143,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/awai-op-approver/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/itonami-agent"
     },
     "authority": {
      "status": "pass",
@@ -1062,7 +1176,7 @@
     }
    },
    "score": 100,
-   "coveragePct": 28
+   "coveragePct": 37
   },
   {
    "id": "awai-store-removal",
@@ -1073,6 +1187,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/awai-store-removal/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/awai-store-removal/substance"
     },
     "authority": {
      "status": "partial",
@@ -1102,8 +1221,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "AI・アプリ・作品を試し、制作し、共有し、改善を返せる参加導線を育てる。",
     "goalKey": "use-create-share",
@@ -1143,6 +1262,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/awai-support/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/network-awai/awai-os"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -1169,8 +1293,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "bim-app-maint",
@@ -1181,6 +1305,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/bim-app-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-bim"
     },
     "authority": {
      "status": "partial",
@@ -1208,8 +1337,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "branch-drain",
@@ -1220,6 +1349,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/branch-drain/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/branch-drain/substance"
     },
     "authority": {
      "status": "partial",
@@ -1247,8 +1381,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "bridgetestclone",
@@ -1259,6 +1393,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/bridgetestclone/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/bridgetestclone/substance"
     },
     "authority": {
      "status": "partial",
@@ -1286,8 +1425,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "bridgetestfresh",
@@ -1298,6 +1437,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/bridgetestfresh/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/bridgetestfresh/substance"
     },
     "authority": {
      "status": "partial",
@@ -1325,8 +1469,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "browser-maturity",
@@ -1337,6 +1481,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/browser-maturity/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/browser"
     },
     "authority": {
      "status": "partial",
@@ -1364,8 +1513,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "cad-app-maint",
@@ -1376,6 +1525,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/cad-app-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cad"
     },
     "authority": {
      "status": "partial",
@@ -1403,8 +1557,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "cad-registry-maint",
@@ -1415,6 +1569,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/cad-registry-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cad-registry"
     },
     "authority": {
      "status": "partial",
@@ -1442,8 +1601,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "chain-amano-dns",
@@ -1454,6 +1613,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/chain-amano-dns/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/chain-amano-dns/substance"
     },
     "authority": {
      "status": "partial",
@@ -1481,8 +1645,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "cljk-finish",
@@ -1493,6 +1657,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/cljk-finish/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/cljk-finish/substance"
     },
     "authority": {
      "status": "partial",
@@ -1522,8 +1691,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "AI・アプリ・作品を試し、制作し、共有し、改善を返せる参加導線を育てる。",
     "goalKey": "use-create-share",
@@ -1563,6 +1732,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/codec-maturation/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/codec-maturation/substance"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -1589,8 +1763,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "codinator",
@@ -1601,6 +1775,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/codinator/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/codinator/substance"
     },
     "authority": {
      "status": "partial",
@@ -1630,8 +1809,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "フィードバック・開発・創作・資源提供から検証された成果と利用を記録し、合意した条件へつなぐ。",
     "goalKey": "verified-contribution",
@@ -1671,6 +1850,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/compiler/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -1697,8 +1881,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "compute-energy-watch",
@@ -1709,6 +1893,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/compute-energy-watch/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/compute-energy-watch/substance"
     },
     "authority": {
      "status": "pass",
@@ -1737,7 +1926,7 @@
     }
    },
    "score": 100,
-   "coveragePct": 28
+   "coveragePct": 37
   },
   {
    "id": "cron-health",
@@ -1748,6 +1937,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/cron-health/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/cron-health/substance"
     },
     "authority": {
      "status": "partial",
@@ -1777,8 +1971,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "フィードバック・開発・創作・資源提供から検証された成果と利用を記録し、合意した条件へつなぐ。",
     "goalKey": "verified-contribution",
@@ -1817,6 +2011,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/cyber-maint/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-wvme"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -1845,8 +2044,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "フィードバック・開発・創作・資源提供から検証された成果と利用を記録し、合意した条件へつなぐ。",
     "goalKey": "verified-contribution",
@@ -1883,6 +2082,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/data-source/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-loop-data-source"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -1909,8 +2113,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "data-source-gleif",
@@ -1921,6 +2125,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/data-source-gleif/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-loop-data-source"
     },
     "authority": {
      "status": "partial",
@@ -1950,8 +2159,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -1991,6 +2200,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/data-source-market-intel/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-loop-data-source"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -2019,8 +2233,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -2060,6 +2274,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/default/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/default/substance"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -2086,8 +2305,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "design-audit",
@@ -2098,6 +2317,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/design-audit/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/design-audit/substance"
     },
     "authority": {
      "status": "partial",
@@ -2125,8 +2349,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "docs-audit",
@@ -2137,6 +2361,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/docs-audit/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/docs-audit/substance"
     },
     "authority": {
      "status": "partial",
@@ -2164,8 +2393,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "dot-angoshisan-atsume",
@@ -2176,6 +2405,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.angoshisan-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -2218,6 +2451,10 @@
      "detail": "typed dot in itonami.angoshisan-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -2258,6 +2495,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.angoshisan-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -2300,6 +2541,10 @@
      "detail": "typed dot in itonami.angoshisan-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -2341,6 +2586,10 @@
      "detail": "typed dot in itonami.angoshisan-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -2380,6 +2629,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.angoshisan-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -2422,6 +2675,10 @@
      "detail": "typed dot in itonami.chikyu-kukan.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -2460,6 +2717,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.chikyu-kukan.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -2502,6 +2763,10 @@
      "detail": "typed dot in itonami.chikyu-kukan.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -2542,6 +2807,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.chikyu-kukan.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -2584,6 +2853,10 @@
      "detail": "typed dot in itonami.chikyu-kukan.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -2622,6 +2895,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.chikyu-kukan.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -2664,6 +2941,10 @@
      "detail": "typed dot in itonami.dokushinjutsu.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -2702,6 +2983,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.dokushinjutsu.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -2742,6 +3027,10 @@
      "detail": "typed dot in itonami.dokushinjutsu.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -2779,6 +3068,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.hojin-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -2818,6 +3111,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.hojin-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -2860,6 +3157,10 @@
      "detail": "typed dot in itonami.hojin-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -2900,6 +3201,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.hojin-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -2942,6 +3247,10 @@
      "detail": "typed dot in itonami.hojin-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -2980,6 +3289,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.hojin-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -3022,6 +3335,10 @@
      "detail": "typed dot in itonami.hyakka-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -3060,6 +3377,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.hyakka-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -3102,6 +3423,10 @@
      "detail": "typed dot in itonami.hyakka-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -3142,6 +3467,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.hyakka-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -3184,6 +3513,10 @@
      "detail": "typed dot in itonami.hyakka-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -3222,6 +3555,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.hyakka-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -3264,6 +3601,10 @@
      "detail": "typed dot in itonami.iryo-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -3302,6 +3643,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.iryo-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -3344,6 +3689,10 @@
      "detail": "typed dot in itonami.iryo-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -3384,6 +3733,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.iryo-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -3426,6 +3779,10 @@
      "detail": "typed dot in itonami.iryo-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -3466,6 +3823,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.iryo-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -3508,6 +3869,10 @@
      "detail": "typed dot in itonami.kinyu-kessai-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -3546,6 +3911,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.kinyu-kessai-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -3588,6 +3957,10 @@
      "detail": "typed dot in itonami.kinyu-kessai-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -3628,6 +4001,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.kinyu-kessai-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -3670,6 +4047,10 @@
      "detail": "typed dot in itonami.kinyu-kessai-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -3708,6 +4089,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.kinyu-kessai-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -3750,6 +4135,10 @@
      "detail": "typed dot in itonami.otaku-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -3788,6 +4177,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.otaku-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -3830,6 +4223,10 @@
      "detail": "typed dot in itonami.otaku-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -3871,6 +4268,10 @@
      "detail": "typed dot in itonami.otaku-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -3909,6 +4310,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.shijo-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -3951,6 +4356,10 @@
      "detail": "typed dot in itonami.shijo-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -3991,6 +4400,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.shijo-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -4033,6 +4446,10 @@
      "detail": "typed dot in itonami.shijo-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -4074,6 +4491,10 @@
      "detail": "typed dot in itonami.shijo-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
     "authority": {
      "status": "unmeasured",
      "detail": "the receipt does not state the dot's authority"
@@ -4112,6 +4533,10 @@
      "status": "pass",
      "detail": "typed dot in itonami.shijo-chishiki-bots.dots-receipt/v1",
      "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
     },
     "authority": {
      "status": "unmeasured",
@@ -4154,6 +4579,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/dougaka/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-dougaka-actor"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -4180,8 +4610,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "egov-kaisha",
@@ -4193,6 +4623,11 @@
      "detail": "itonami.edn pinned",
      "evidence": "profiles/egov-kaisha/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-egov"
+    },
     "authority": {
      "status": "pass",
      "detail": "role authority in yakuwari.edn",
@@ -4220,7 +4655,7 @@
     }
    },
    "score": 100,
-   "coveragePct": 28
+   "coveragePct": 37
   },
   {
    "id": "egov-matsuri",
@@ -4232,6 +4667,11 @@
      "detail": "itonami.edn pinned",
      "evidence": "profiles/egov-matsuri/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-egov"
+    },
     "authority": {
      "status": "pass",
      "detail": "role authority in yakuwari.edn",
@@ -4259,7 +4699,7 @@
     }
    },
    "score": 100,
-   "coveragePct": 28
+   "coveragePct": 37
   },
   {
    "id": "egov-shakai",
@@ -4270,6 +4710,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/egov-shakai/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-egov"
     },
     "authority": {
      "status": "pass",
@@ -4298,7 +4743,7 @@
     }
    },
    "score": 100,
-   "coveragePct": 28
+   "coveragePct": 37
   },
   {
    "id": "fleet-alloc",
@@ -4309,6 +4754,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/fleet-alloc/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-dynamics"
     },
     "authority": {
      "status": "partial",
@@ -4336,8 +4786,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "fleet-capability-watch",
@@ -4348,6 +4798,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/fleet-capability-watch/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/fleet-capability-watch/substance"
     },
     "authority": {
      "status": "partial",
@@ -4377,8 +4832,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "フィードバック・開発・創作・資源提供から検証された成果と利用を記録し、合意した条件へつなぐ。",
     "goalKey": "verified-contribution",
@@ -4418,6 +4873,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/fleet-kaizen/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/fleet-kaizen/substance"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -4444,8 +4904,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "fleet-model-watch",
@@ -4456,6 +4916,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/fleet-model-watch/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/fleet-model-watch/substance"
     },
     "authority": {
      "status": "partial",
@@ -4485,8 +4950,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "フィードバック・開発・創作・資源提供から検証された成果と利用を記録し、合意した条件へつなぐ。",
     "goalKey": "verified-contribution",
@@ -4526,6 +4991,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/fleet-watchdog/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/fleet-watchdog/substance"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -4554,8 +5024,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "フィードバック・開発・創作・資源提供から検証された成果と利用を記録し、合意した条件へつなぐ。",
     "goalKey": "verified-contribution",
@@ -4595,6 +5065,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/gameka/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-gameka"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -4621,8 +5096,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "gftd-support",
@@ -4633,6 +5108,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/gftd-support/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/gftd-support/substance"
     },
     "authority": {
      "status": "partial",
@@ -4660,8 +5140,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "giemon-sim",
@@ -4672,6 +5152,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/giemon-sim/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-giemon"
     },
     "authority": {
      "status": "partial",
@@ -4699,8 +5184,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "giemon-sim-bench",
@@ -4711,6 +5196,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/giemon-sim-bench/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-giemon"
     },
     "authority": {
      "status": "partial",
@@ -4738,8 +5228,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "giemon-sim-falsify",
@@ -4750,6 +5240,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/giemon-sim-falsify/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-giemon"
     },
     "authority": {
      "status": "partial",
@@ -4777,8 +5272,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "giemon-sim-maint",
@@ -4789,6 +5284,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/giemon-sim-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-giemon"
     },
     "authority": {
      "status": "partial",
@@ -4816,8 +5316,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "giemon-sim-rank",
@@ -4828,6 +5328,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/giemon-sim-rank/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-giemon"
     },
     "authority": {
      "status": "partial",
@@ -4855,8 +5360,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "git-cleanup-ops",
@@ -4867,6 +5372,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/git-cleanup-ops/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/git-cleanup-ops/substance"
     },
     "authority": {
      "status": "partial",
@@ -4896,8 +5406,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "AI・アプリ・作品を試し、制作し、共有し、改善を返せる参加導線を育てる。",
     "goalKey": "use-create-share",
@@ -4937,6 +5447,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/glm53-cyber/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/murakumo"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -4963,8 +5478,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "global-infra-capacity",
@@ -4975,6 +5490,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/global-infra-capacity/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/global-infra-capacity/substance"
     },
     "authority": {
      "status": "pass",
@@ -5003,7 +5523,7 @@
     }
    },
    "score": 100,
-   "coveragePct": 28
+   "coveragePct": 37
   },
   {
    "id": "graphpr",
@@ -5014,6 +5534,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/graphpr/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
      "status": "partial",
@@ -5041,8 +5566,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "hakobi",
@@ -5053,6 +5578,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/hakobi/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-hakobi"
     },
     "authority": {
      "status": "partial",
@@ -5080,8 +5610,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "hiraku-kyozai",
@@ -5092,6 +5622,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/hiraku-kyozai/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/hiraku-kyozai/substance"
     },
     "authority": {
      "status": "partial",
@@ -5119,8 +5654,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "hiraku-michishirube",
@@ -5131,6 +5666,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/hiraku-michishirube/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/hiraku-michishirube/substance"
     },
     "authority": {
      "status": "partial",
@@ -5158,8 +5698,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "hiraku-soudan",
@@ -5170,6 +5710,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/hiraku-soudan/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/hiraku-soudan/substance"
     },
     "authority": {
      "status": "partial",
@@ -5197,8 +5742,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "industry-ontology-bpmn",
@@ -5209,6 +5754,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/industry-ontology-bpmn/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-bpmn"
     },
     "authority": {
      "status": "partial",
@@ -5236,8 +5786,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "inga-consensus-maint",
@@ -5248,6 +5798,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/inga-consensus-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/inga"
     },
     "authority": {
      "status": "partial",
@@ -5275,8 +5830,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami",
@@ -5287,6 +5842,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "pass",
@@ -5314,8 +5874,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "itonami-ad-operator",
@@ -5326,6 +5886,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-ad-operator/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "partial",
@@ -5353,8 +5918,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-anatomy-fascia",
@@ -5365,6 +5930,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-anatomy-fascia/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kami-engine"
     },
     "authority": {
      "status": "partial",
@@ -5392,8 +5962,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-carrier",
@@ -5404,6 +5974,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-carrier/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/itonami-carrier/substance"
     },
     "authority": {
      "status": "partial",
@@ -5431,8 +6006,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-cli-maint",
@@ -5443,6 +6018,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-cli-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "partial",
@@ -5472,8 +6052,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
     "goalKey": "bot-work",
@@ -5510,6 +6090,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-darkweb-intel/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-onion"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -5536,8 +6121,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-dispatch",
@@ -5548,6 +6133,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-dispatch/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "partial",
@@ -5575,8 +6165,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-eng",
@@ -5587,6 +6177,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-eng/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "partial",
@@ -5614,8 +6209,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-hermes-bridge",
@@ -5626,6 +6221,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/itonami-hermes-bridge/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "partial",
@@ -5655,8 +6255,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 57,
+   "score": 60,
+   "coveragePct": 62,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
     "goalKey": "bot-work",
@@ -5695,6 +6295,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isco-1/manifest.json"
     },
+    "sourceFiles": {
+     "status": "fail",
+     "detail": "source repository private, and the registry holds no copy",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -5721,8 +6326,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 33,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isco-2",
@@ -5733,6 +6338,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isco-2/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "fail",
+     "detail": "source repository private, and the registry holds no copy",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
     },
     "authority": {
      "status": "partial",
@@ -5760,8 +6370,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 33,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isco-3",
@@ -5772,6 +6382,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isco-3/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "fail",
+     "detail": "source repository private, and the registry holds no copy",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
     },
     "authority": {
      "status": "partial",
@@ -5799,8 +6414,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 33,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isco-5",
@@ -5811,6 +6426,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isco-5/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "fail",
+     "detail": "source repository private, and the registry holds no copy",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
     },
     "authority": {
      "status": "partial",
@@ -5838,8 +6458,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 33,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isco-6",
@@ -5850,6 +6470,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isco-6/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "fail",
+     "detail": "source repository private, and the registry holds no copy",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
     },
     "authority": {
      "status": "partial",
@@ -5877,8 +6502,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 33,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isco-7",
@@ -5889,6 +6514,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isco-7/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "fail",
+     "detail": "source repository private, and the registry holds no copy",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
     },
     "authority": {
      "status": "partial",
@@ -5916,8 +6546,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 33,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isco-8",
@@ -5928,6 +6558,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isco-8/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "fail",
+     "detail": "source repository private, and the registry holds no copy",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
     },
     "authority": {
      "status": "partial",
@@ -5955,8 +6590,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 33,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isco-9",
@@ -5967,6 +6602,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isco-9/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "fail",
+     "detail": "source repository private, and the registry holds no copy",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
     },
     "authority": {
      "status": "partial",
@@ -5994,8 +6634,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 33,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-a",
@@ -6006,6 +6646,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-a/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6033,8 +6678,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-b",
@@ -6045,6 +6690,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-b/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6072,8 +6722,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-c",
@@ -6084,6 +6734,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-c/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6111,8 +6766,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-d",
@@ -6123,6 +6778,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-d/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6150,8 +6810,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-e",
@@ -6162,6 +6822,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-e/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6189,8 +6854,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-f",
@@ -6201,6 +6866,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-f/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6228,8 +6898,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-g",
@@ -6240,6 +6910,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-g/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6267,8 +6942,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-h",
@@ -6279,6 +6954,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-h/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6306,8 +6986,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-i",
@@ -6318,6 +6998,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-i/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6345,8 +7030,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-j",
@@ -6357,6 +7042,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-j/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6384,8 +7074,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-k",
@@ -6396,6 +7086,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-k/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6423,8 +7118,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-l",
@@ -6435,6 +7130,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-l/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6462,8 +7162,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-m",
@@ -6474,6 +7174,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-m/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6501,8 +7206,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-n",
@@ -6513,6 +7218,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-n/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6540,8 +7250,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-o",
@@ -6552,6 +7262,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-o/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6579,8 +7294,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-p",
@@ -6591,6 +7306,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-p/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6618,8 +7338,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-q",
@@ -6630,6 +7350,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-q/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6657,8 +7382,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-r",
@@ -6669,6 +7394,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-r/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6696,8 +7426,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-s",
@@ -6708,6 +7438,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-s/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6735,8 +7470,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-t",
@@ -6747,6 +7482,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-t/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6774,8 +7514,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-isic-u",
@@ -6786,6 +7526,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-isic-u/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
      "status": "partial",
@@ -6813,8 +7558,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-maint",
@@ -6825,6 +7570,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "partial",
@@ -6854,8 +7604,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
     "goalKey": "bot-work",
@@ -6895,6 +7645,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-mktg/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -6923,8 +7678,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
     "goalKey": "bot-work",
@@ -6964,6 +7719,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-po/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -6990,8 +7750,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-publish-gate",
@@ -7002,6 +7762,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-publish-gate/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "partial",
@@ -7029,8 +7794,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-qa",
@@ -7041,6 +7806,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-qa/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "partial",
@@ -7068,8 +7838,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-sales",
@@ -7080,6 +7850,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-sales/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "partial",
@@ -7107,8 +7882,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-sales-agent",
@@ -7119,6 +7894,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-sales-agent/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "partial",
@@ -7146,8 +7926,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-souji",
@@ -7158,6 +7938,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-souji/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-souji"
     },
     "authority": {
      "status": "partial",
@@ -7185,8 +7970,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-support",
@@ -7197,6 +7982,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-support/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "partial",
@@ -7224,8 +8014,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-winfix",
@@ -7236,6 +8026,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-winfix/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "partial",
@@ -7263,8 +8058,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "itonami-winfix-qa",
@@ -7275,6 +8070,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/itonami-winfix-qa/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "partial",
@@ -7304,8 +8104,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
     "goalKey": "bot-work",
@@ -7345,6 +8145,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/jv-migration/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotoba"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -7371,8 +8176,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "jvm-dep-migrator",
@@ -7383,6 +8188,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/jvm-dep-migrator/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
      "status": "partial",
@@ -7412,8 +8222,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -7453,6 +8263,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/jvm-retire/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/amu"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -7479,8 +8294,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kagi-native-scribe",
@@ -7491,6 +8306,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kagi-native-scribe/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-kagi"
     },
     "authority": {
      "status": "partial",
@@ -7518,8 +8338,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kaikei",
@@ -7530,6 +8350,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kaikei/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-kaikei"
     },
     "authority": {
      "status": "partial",
@@ -7557,8 +8382,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kaisya",
@@ -7569,6 +8394,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kaisya/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-kaisya"
     },
     "authority": {
      "status": "partial",
@@ -7596,8 +8426,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kbb-migrator",
@@ -7608,6 +8438,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kbb-migrator/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotoba"
     },
     "authority": {
      "status": "partial",
@@ -7635,8 +8470,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "keiei",
@@ -7647,6 +8482,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/keiei/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-keiei"
     },
     "authority": {
      "status": "partial",
@@ -7674,8 +8514,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kekkai-murakumo",
@@ -7686,6 +8526,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/kekkai-murakumo/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-kekkai-node"
     },
     "authority": {
      "status": "pass",
@@ -7714,7 +8559,7 @@
     }
    },
    "score": 100,
-   "coveragePct": 28
+   "coveragePct": 37
   },
   {
    "id": "kenchi-obs-contrib",
@@ -7725,6 +8570,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kenchi-obs-contrib/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-kenchi"
     },
     "authority": {
      "status": "partial",
@@ -7752,8 +8602,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kinyu",
@@ -7764,6 +8614,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kinyu/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-banking"
     },
     "authority": {
      "status": "partial",
@@ -7791,8 +8646,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotoba-cloud-maint",
@@ -7803,6 +8658,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotoba-cloud-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
      "status": "partial",
@@ -7830,8 +8690,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotoba-dispatch-followup",
@@ -7842,6 +8702,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotoba-dispatch-followup/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/kotoba-dispatch-followup/substance"
     },
     "authority": {
      "status": "partial",
@@ -7869,8 +8734,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotoba-engineer",
@@ -7881,6 +8746,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotoba-engineer/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/kotoba-engineer/substance"
     },
     "authority": {
      "status": "partial",
@@ -7908,8 +8778,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotoba-lang-cosientist",
@@ -7920,6 +8790,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotoba-lang-cosientist/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
      "status": "partial",
@@ -7949,8 +8824,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -7990,6 +8865,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotoba-lang-support/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotoba-lang"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -8016,8 +8896,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotoba-maint",
@@ -8028,6 +8908,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotoba-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
      "status": "partial",
@@ -8055,8 +8940,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotoba-merger",
@@ -8067,6 +8952,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotoba-merger/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/kotoba-merger/substance"
     },
     "authority": {
      "status": "partial",
@@ -8094,8 +8984,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotoba-pure-s",
@@ -8106,6 +8996,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotoba-pure-s/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotoba-lang"
     },
     "authority": {
      "status": "partial",
@@ -8133,8 +9028,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotoba-shell-maint",
@@ -8145,6 +9040,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotoba-shell-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-shell"
     },
     "authority": {
      "status": "partial",
@@ -8172,8 +9072,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotoba-vm-evm",
@@ -8184,6 +9084,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotoba-vm-evm/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/kotoba-vm-evm/substance"
     },
     "authority": {
      "status": "partial",
@@ -8211,8 +9116,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotoba-wallet-maint",
@@ -8223,6 +9128,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotoba-wallet-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/network-awai/app-wallet"
     },
     "authority": {
      "status": "partial",
@@ -8250,8 +9160,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotobalang-maint",
@@ -8262,6 +9172,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotobalang-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
      "status": "partial",
@@ -8291,8 +9206,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -8332,6 +9247,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotobalang-org-maint/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/amu"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -8358,8 +9278,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotobase",
@@ -8370,6 +9290,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotobase/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
      "status": "partial",
@@ -8397,8 +9322,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotobase-b2",
@@ -8409,6 +9334,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotobase-b2/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
      "status": "partial",
@@ -8438,8 +9368,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -8479,6 +9409,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotobase-eng/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotobase"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -8505,8 +9440,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotobase-ldbc",
@@ -8517,6 +9452,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotobase-ldbc/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotobase-peer"
     },
     "authority": {
      "status": "partial",
@@ -8544,8 +9484,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotobase-mktg",
@@ -8556,6 +9496,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotobase-mktg/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
      "status": "partial",
@@ -8583,8 +9528,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotobase-po",
@@ -8595,6 +9540,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotobase-po/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
      "status": "partial",
@@ -8622,8 +9572,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kotobase-qa",
@@ -8634,6 +9584,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kotobase-qa/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
      "status": "partial",
@@ -8661,8 +9616,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kumiai-kotoba",
@@ -8673,6 +9628,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kumiai-kotoba/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820"
     },
     "authority": {
      "status": "partial",
@@ -8700,8 +9660,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kumiai-sources",
@@ -8712,6 +9672,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kumiai-sources/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820"
     },
     "authority": {
      "status": "partial",
@@ -8739,8 +9704,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "kuro-maturity",
@@ -8751,6 +9716,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/kuro-maturity/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/kuro-maturity/substance"
     },
     "authority": {
      "status": "partial",
@@ -8778,8 +9748,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "linux-parity",
@@ -8790,6 +9760,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/linux-parity/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/aiueos"
     },
     "authority": {
      "status": "partial",
@@ -8817,8 +9792,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "machi-hub",
@@ -8829,6 +9804,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/machi-hub/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-machi-hub"
     },
     "authority": {
      "status": "partial",
@@ -8856,8 +9836,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "mail-relay",
@@ -8868,6 +9848,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/mail-relay/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-mail-relay"
     },
     "authority": {
      "status": "partial",
@@ -8897,8 +9882,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
     "goalKey": "bot-work",
@@ -8938,6 +9923,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/manager/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/manager/substance"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -8964,8 +9954,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "maturity-fleet",
@@ -8976,6 +9966,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/maturity-fleet/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/maturity-fleet/substance"
     },
     "authority": {
      "status": "partial",
@@ -9005,8 +10000,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "フィードバック・開発・創作・資源提供から検証された成果と利用を記録し、合意した条件へつなぐ。",
     "goalKey": "verified-contribution",
@@ -9046,6 +10041,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/mishima-fast/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/murakumo"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -9072,8 +10072,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "mithril-coder-openrouter",
@@ -9084,6 +10084,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/mithril-coder-openrouter/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/mithril-coder-openrouter/substance"
     },
     "authority": {
      "status": "partial",
@@ -9111,8 +10116,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "murakumo",
@@ -9123,6 +10128,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/murakumo/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
      "status": "partial",
@@ -9152,8 +10162,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -9193,6 +10203,11 @@
      "detail": "itonami.edn pinned",
      "evidence": "profiles/murakumo-adnetwork/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/network-awai/app-itonami-adserver"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -9219,8 +10234,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "murakumo-infer-maturity",
@@ -9231,6 +10246,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/murakumo-infer-maturity/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
      "status": "partial",
@@ -9260,8 +10280,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -9300,6 +10320,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/murakumo-poi/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/murakumo"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -9328,8 +10353,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -9369,6 +10394,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/murakumo-tok/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/murakumo"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -9395,8 +10425,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "oriru",
@@ -9407,6 +10437,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/oriru/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
      "status": "partial",
@@ -9434,8 +10469,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "otent",
@@ -9446,6 +10481,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/otent/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-otent"
     },
     "authority": {
      "status": "partial",
@@ -9473,8 +10513,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-cofog-03-2",
@@ -9485,6 +10525,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-cofog-03-2/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-cofog-03.2"
     },
     "authority": {
      "status": "partial",
@@ -9514,8 +10559,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 57,
+   "score": 60,
+   "coveragePct": 62,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
     "goalKey": "bot-work",
@@ -9552,6 +10597,11 @@
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-cofog-04-5/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-cofog-04.5"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -9580,8 +10630,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 57,
+   "score": 60,
+   "coveragePct": 62,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
     "goalKey": "bot-work",
@@ -9620,6 +10670,11 @@
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-cofog-05-1/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-cofog-05.1"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -9646,8 +10701,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-cofog-06-3",
@@ -9658,6 +10713,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-cofog-06-3/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-cofog-06.3"
     },
     "authority": {
      "status": "partial",
@@ -9685,8 +10745,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-cofog-07-4",
@@ -9697,6 +10757,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-cofog-07-4/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-cofog-07.4"
     },
     "authority": {
      "status": "partial",
@@ -9724,8 +10789,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-isco-1321",
@@ -9733,6 +10798,10 @@
    "source": "https://linear.app/kotobalabs/issue/AWAI-3561",
    "dimensions": {
     "typedProfile": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
+    "sourceFiles": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
@@ -9802,6 +10871,10 @@
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
     "authority": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
@@ -9865,6 +10938,10 @@
    "source": "https://linear.app/kotobalabs/issue/AWAI-3561",
    "dimensions": {
     "typedProfile": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
+    "sourceFiles": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
@@ -9934,6 +11011,10 @@
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
     "authority": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
@@ -9997,6 +11078,10 @@
    "source": "https://linear.app/kotobalabs/issue/AWAI-3561",
    "dimensions": {
     "typedProfile": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
+    "sourceFiles": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
@@ -10066,6 +11151,10 @@
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
     "authority": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
@@ -10129,6 +11218,10 @@
    "source": "https://linear.app/kotobalabs/issue/AWAI-3561",
    "dimensions": {
     "typedProfile": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
+    "sourceFiles": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
@@ -10199,6 +11292,11 @@
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-isco-2423/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isco-2423"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -10225,8 +11323,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-isco-3333",
@@ -10237,6 +11335,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-isco-3333/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isco-3333"
     },
     "authority": {
      "status": "partial",
@@ -10264,8 +11367,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-isic-2219",
@@ -10273,6 +11376,10 @@
    "source": "https://linear.app/kotobalabs/issue/AWAI-3561",
    "dimensions": {
     "typedProfile": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
+    "sourceFiles": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
@@ -10342,6 +11449,10 @@
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
     "authority": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
@@ -10405,6 +11516,10 @@
    "source": "https://linear.app/kotobalabs/issue/AWAI-3561",
    "dimensions": {
     "typedProfile": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
+    "sourceFiles": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
@@ -10474,6 +11589,10 @@
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
     "authority": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
@@ -10537,6 +11656,10 @@
    "source": "https://linear.app/kotobalabs/issue/AWAI-3561",
    "dimensions": {
     "typedProfile": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
+    "sourceFiles": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
@@ -10606,6 +11729,10 @@
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
     "authority": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
@@ -10669,6 +11796,10 @@
    "source": "https://linear.app/kotobalabs/issue/AWAI-3561",
    "dimensions": {
     "typedProfile": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
+    "sourceFiles": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
@@ -10738,6 +11869,10 @@
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
     "authority": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
@@ -10801,6 +11936,10 @@
    "source": "https://linear.app/kotobalabs/issue/AWAI-3561",
    "dimensions": {
     "typedProfile": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
+    "sourceFiles": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
@@ -10870,6 +12009,10 @@
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
     "authority": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
@@ -10936,6 +12079,10 @@
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
     "authority": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
@@ -10999,6 +12146,10 @@
    "source": "https://linear.app/kotobalabs/issue/AWAI-3561",
    "dimensions": {
     "typedProfile": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
+    "sourceFiles": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
@@ -11069,6 +12220,11 @@
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-isic-6810/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6810"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -11095,8 +12251,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-isic-7810",
@@ -11107,6 +12263,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-isic-7810/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-7810"
     },
     "authority": {
      "status": "partial",
@@ -11134,8 +12295,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-isic-8790",
@@ -11143,6 +12304,10 @@
    "source": "https://linear.app/kotobalabs/issue/AWAI-3561",
    "dimensions": {
     "typedProfile": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
+    "sourceFiles": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
@@ -11209,6 +12374,10 @@
    "source": "https://linear.app/kotobalabs/issue/AWAI-3561",
    "dimensions": {
     "typedProfile": {
+     "status": "not-applicable",
+     "detail": "profile retired with its archived repository (AWAI-3561)"
+    },
+    "sourceFiles": {
      "status": "not-applicable",
      "detail": "profile retired with its archived repository (AWAI-3561)"
     },
@@ -11279,6 +12448,11 @@
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-jsic-3914/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-jsic-3914"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -11305,8 +12479,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-jsic-4113",
@@ -11317,6 +12491,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-jsic-4113/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-jsic-4113"
     },
     "authority": {
      "status": "partial",
@@ -11344,8 +12523,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-jsic-4721",
@@ -11356,6 +12535,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-jsic-4721/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-jsic-4721"
     },
     "authority": {
      "status": "partial",
@@ -11383,8 +12567,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-marketplace-fulfillment",
@@ -11395,6 +12579,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-marketplace-fulfillment/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-marketplace-fulfillment"
     },
     "authority": {
      "status": "partial",
@@ -11422,8 +12611,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-souji",
@@ -11434,6 +12623,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-souji/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-souji"
     },
     "authority": {
      "status": "partial",
@@ -11461,8 +12655,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-unspsc-10",
@@ -11473,6 +12667,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-unspsc-10/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-unspsc-10"
     },
     "authority": {
      "status": "partial",
@@ -11500,8 +12699,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-unspsc-27",
@@ -11512,6 +12711,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-unspsc-27/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-unspsc-27"
     },
     "authority": {
      "status": "partial",
@@ -11539,8 +12743,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-unspsc-39",
@@ -11551,6 +12755,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-unspsc-39/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-unspsc-39"
     },
     "authority": {
      "status": "partial",
@@ -11578,8 +12787,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-unspsc-43",
@@ -11590,6 +12799,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-unspsc-43/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-unspsc-43"
     },
     "authority": {
      "status": "partial",
@@ -11617,8 +12831,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "physai-unspsc-73",
@@ -11629,6 +12843,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/physai-unspsc-73/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-unspsc-73"
     },
     "authority": {
      "status": "partial",
@@ -11656,8 +12875,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "pr-cleanup",
@@ -11668,6 +12887,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/pr-cleanup/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/pr-cleanup/substance"
     },
     "authority": {
      "status": "partial",
@@ -11697,8 +12921,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "AI・アプリ・作品を試し、制作し、共有し、改善を返せる参加導線を育てる。",
     "goalKey": "use-create-share",
@@ -11738,6 +12962,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/pr-drain/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/pr-drain/substance"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -11764,8 +12993,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "public-bots-registrar",
@@ -11776,6 +13005,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/public-bots-registrar/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "partial",
@@ -11805,8 +13039,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
     "goalKey": "bot-work",
@@ -11846,6 +13080,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/qwen38-cyber/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/murakumo"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -11872,8 +13111,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "rasen-genome",
@@ -11884,6 +13123,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/rasen-genome/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-rasen"
     },
     "authority": {
      "status": "partial",
@@ -11911,8 +13155,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "refactor",
@@ -11923,6 +13167,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/refactor/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
      "status": "partial",
@@ -11952,8 +13201,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
     "goalKey": "bot-work",
@@ -11993,6 +13242,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/research/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/research/substance"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -12019,8 +13273,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "review",
@@ -12031,6 +13285,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/review/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/review/substance"
     },
     "authority": {
      "status": "partial",
@@ -12058,8 +13317,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "reviewer",
@@ -12070,6 +13329,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/reviewer/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/reviewer/substance"
     },
     "authority": {
      "status": "partial",
@@ -12099,8 +13363,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "AI・アプリ・作品を試し、制作し、共有し、改善を返せる参加導線を育てる。",
     "goalKey": "use-create-share",
@@ -12140,6 +13404,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/rule-kaizen/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/rule-kaizen/substance"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -12166,8 +13435,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "sahai",
@@ -12178,6 +13447,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/sahai/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/sahai"
     },
     "authority": {
      "status": "partial",
@@ -12205,8 +13479,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "samu",
@@ -12217,6 +13491,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/samu/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-8121"
     },
     "authority": {
      "status": "partial",
@@ -12244,8 +13523,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "sec-audit",
@@ -12256,6 +13535,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/sec-audit/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotoba"
     },
     "authority": {
      "status": "partial",
@@ -12285,8 +13569,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "フィードバック・開発・創作・資源提供から検証された成果と利用を記録し、合意した条件へつなぐ。",
     "goalKey": "verified-contribution",
@@ -12326,6 +13610,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/sec-sentinel/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotoba"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -12354,8 +13643,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "フィードバック・開発・創作・資源提供から検証された成果と利用を記録し、合意した条件へつなぐ。",
     "goalKey": "verified-contribution",
@@ -12395,6 +13684,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/sec-toolkit-maturity/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-security-toolkit"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -12421,8 +13715,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "seiri",
@@ -12433,6 +13727,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/seiri/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/seiri/substance"
     },
     "authority": {
      "status": "partial",
@@ -12460,8 +13759,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "server-operator-crawl",
@@ -12472,6 +13771,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/server-operator-crawl/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/server-operator-crawl/substance"
     },
     "authority": {
      "status": "partial",
@@ -12499,8 +13803,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "shinshi-mktg",
@@ -12511,6 +13815,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/shinshi-mktg/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-shinshi-growth"
     },
     "authority": {
      "status": "partial",
@@ -12538,8 +13847,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "social-capital",
@@ -12550,6 +13859,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/social-capital/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/social-capital/substance"
     },
     "authority": {
      "status": "partial",
@@ -12577,8 +13891,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "suji-anatomy",
@@ -12589,6 +13903,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/suji-anatomy/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-suji"
     },
     "authority": {
      "status": "partial",
@@ -12616,8 +13935,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "svelte-to-cljs",
@@ -12628,6 +13947,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/svelte-to-cljs/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami"
     },
     "authority": {
      "status": "partial",
@@ -12655,8 +13979,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "syntax",
@@ -12667,6 +13991,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/syntax/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-grammar"
     },
     "authority": {
      "status": "partial",
@@ -12694,8 +14023,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "tee-guest-maint",
@@ -12706,6 +14035,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/tee-guest-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-vmm"
     },
     "authority": {
      "status": "partial",
@@ -12735,8 +14069,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -12776,6 +14110,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/theme-designer/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/theme-designer/substance"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -12802,8 +14141,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "tobari",
@@ -12814,6 +14153,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/tobari/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-mail-relay"
     },
     "authority": {
      "status": "partial",
@@ -12843,8 +14187,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
     "goalKey": "bot-work",
@@ -12884,6 +14228,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/torihiki-bench/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/torihiki"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -12910,8 +14259,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "torihiki-falsify",
@@ -12922,6 +14271,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/torihiki-falsify/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/torihiki"
     },
     "authority": {
      "status": "partial",
@@ -12949,8 +14303,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "torihiki-maint",
@@ -12961,6 +14315,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/torihiki-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/torihiki"
     },
     "authority": {
      "status": "partial",
@@ -12988,8 +14347,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "torihiki-rank",
@@ -13000,6 +14359,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/torihiki-rank/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/torihiki"
     },
     "authority": {
      "status": "partial",
@@ -13027,8 +14391,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "transport-efficiency",
@@ -13039,6 +14403,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/transport-efficiency/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-4920"
     },
     "authority": {
      "status": "partial",
@@ -13066,8 +14435,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "tsukuru-design-review",
@@ -13078,6 +14447,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/tsukuru-design-review/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-tsukuru"
     },
     "authority": {
      "status": "partial",
@@ -13105,8 +14479,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "tsukuru-rfq",
@@ -13117,6 +14491,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/tsukuru-rfq/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-tsukuru"
     },
     "authority": {
      "status": "partial",
@@ -13144,8 +14523,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "tsukuru-scout",
@@ -13156,6 +14535,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/tsukuru-scout/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-tsukuru-aozora"
     },
     "authority": {
      "status": "partial",
@@ -13183,8 +14567,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "tsukuru-sim",
@@ -13195,6 +14579,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/tsukuru-sim/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-tsukuru"
     },
     "authority": {
      "status": "partial",
@@ -13222,8 +14611,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "tsuushin",
@@ -13234,6 +14623,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/tsuushin/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-telecom"
     },
     "authority": {
      "status": "partial",
@@ -13263,8 +14657,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 37,
-   "coveragePct": 57,
+   "score": 50,
+   "coveragePct": 62,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
     "goalKey": "bot-work",
@@ -13304,6 +14698,11 @@
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/usagi-verify/manifest.json"
     },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-ao"
+    },
     "authority": {
      "status": "partial",
      "detail": "registry default blocked, no yakuwari.edn",
@@ -13330,8 +14729,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "utsushi-maint",
@@ -13342,6 +14741,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/utsushi-maint/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-utsushi"
     },
     "authority": {
      "status": "partial",
@@ -13369,8 +14773,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "web-plane",
@@ -13381,6 +14785,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/web-plane/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
      "status": "pass",
@@ -13408,8 +14817,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "webcontainer",
@@ -13420,6 +14829,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/webcontainer/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/webcontainer/substance"
     },
     "authority": {
      "status": "partial",
@@ -13447,8 +14861,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "webest",
@@ -13459,6 +14873,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/webest/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/kotoba-lang"
     },
     "authority": {
      "status": "partial",
@@ -13486,8 +14905,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "whois-org-crawl",
@@ -13498,6 +14917,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/whois-org-crawl/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/whois-org-crawl/substance"
     },
     "authority": {
      "status": "partial",
@@ -13525,8 +14949,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "wiki-standards-crawl",
@@ -13537,6 +14961,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/wiki-standards-crawl/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/wiki-standards-crawl/substance"
     },
     "authority": {
      "status": "partial",
@@ -13564,8 +14993,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "wiki-valueflow-crawl",
@@ -13576,6 +15005,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/wiki-valueflow-crawl/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-ws-valueflo-algorithms"
     },
     "authority": {
      "status": "partial",
@@ -13603,8 +15037,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "writing",
@@ -13615,6 +15049,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/writing/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/writing/substance"
     },
     "authority": {
      "status": "partial",
@@ -13642,8 +15081,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "yabai-classify",
@@ -13654,6 +15093,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/yabai-classify/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-yabai-actor"
     },
     "authority": {
      "status": "partial",
@@ -13681,8 +15125,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "yabai-intel",
@@ -13693,6 +15137,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/yabai-intel/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-yabai-actor"
     },
     "authority": {
      "status": "partial",
@@ -13720,8 +15169,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "yabai-ops",
@@ -13732,6 +15181,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/yabai-ops/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-yabai-actor"
     },
     "authority": {
      "status": "partial",
@@ -13759,8 +15213,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "yabai-staging",
@@ -13771,6 +15225,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/yabai-staging/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-yabai-actor"
     },
     "authority": {
      "status": "partial",
@@ -13798,8 +15257,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "yata-contrib-gate",
@@ -13810,6 +15269,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/yata-contrib-gate/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-kenchi-identity"
     },
     "authority": {
      "status": "partial",
@@ -13837,8 +15301,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "yata-georeg-ontology",
@@ -13849,6 +15313,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/yata-georeg-ontology/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-kenchi-identity"
     },
     "authority": {
      "status": "partial",
@@ -13876,8 +15345,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "yataverse-sd",
@@ -13888,6 +15357,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/yataverse-sd/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-loop-system-dynamics"
     },
     "authority": {
      "status": "partial",
@@ -13915,8 +15389,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   },
   {
    "id": "yataverse-storage-research",
@@ -13927,6 +15401,11 @@
      "status": "pass",
      "detail": "itonami.edn pinned",
      "evidence": "profiles/yataverse-storage-research/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/kotoba-lang/yataverse-distribution"
     },
     "authority": {
      "status": "partial",
@@ -13954,8 +15433,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 75,
-   "coveragePct": 28
+   "score": 83,
+   "coveragePct": 37
   },
   {
    "id": "zap-scanner",
@@ -13966,6 +15445,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/zap-scanner/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "fail",
+     "detail": "source repository private, and the registry holds no copy",
+     "evidence": "https://github.com/kotoba-lang/zap-proxy"
     },
     "authority": {
      "status": "partial",
@@ -13993,8 +15477,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 33,
+   "coveragePct": 37
   },
   {
    "id": "zeta",
@@ -14005,6 +15489,11 @@
      "status": "partial",
      "detail": "hermes layout only, no itonami.edn",
      "evidence": "profiles/zeta/manifest.json"
+    },
+    "sourceFiles": {
+     "status": "pass",
+     "detail": "public source repository readable",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-mio"
     },
     "authority": {
      "status": "partial",
@@ -14032,8 +15521,8 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
-   "coveragePct": 28
+   "score": 66,
+   "coveragePct": 37
   }
  ]
 }
