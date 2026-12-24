@@ -8,6 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import app_runtime  # noqa: E402
+import runtime_counts  # noqa: E402
 from validate import validate_app_runtime  # noqa: E402
 
 
@@ -63,6 +64,47 @@ class AppRuntimeTests(unittest.TestCase):
         self.edit('catalogs/profile-pointers.json', flip)
         with self.assertRaises(ValueError):
             validate_app_runtime(self.root)
+
+    def refuse(self, change, message):
+        self.edit('catalogs/app-runtime.json', change)
+        with self.assertRaisesRegex(ValueError, message):
+            validate_app_runtime(self.root)
+
+    def test_new_record_without_status_refused(self):
+        self.refuse(lambda d: d['repositories'].update({'cloud-itonami/app-new': {
+            'runtime': 'none', 'handlesUserDataOrExternalComms': 'unknown', 'basis': 'not-determined'}}),
+            'status is required')
+
+    def test_revised_record_without_status_refused(self):
+        def revise(d):
+            r = next(iter(d['statusOmittedBaseline']['records']))
+            d['repositories'][r]['basis'] = 'kotoba-159-evidence' if d['repositories'][r]['basis'] != 'kotoba-159-evidence' else 'not-determined'
+        self.refuse(revise, 'status is required')
+
+    def test_unknown_basis_refused(self):
+        self.refuse(lambda d: d['repositories'].update({'cloud-itonami/app-new': {
+            'runtime': 'none', 'handlesUserDataOrExternalComms': 'unknown', 'basis': 'invented', 'status': 'unverified'}}),
+            'Unknown app runtime basis')
+
+    def test_guest_only_cannot_establish_false(self):
+        self.refuse(lambda d: d['repositories'].update({'cloud-itonami/app-new': {
+            'runtime': 'restricted-wasm-v1', 'handlesUserDataOrExternalComms': False, 'basis': 'not-determined',
+            'status': 'unverified', 'assessmentScope': 'guest-only'}}), 'guest-only')
+
+    def test_unverified_record_accepted_and_counted_apart(self):
+        self.edit('catalogs/app-runtime.json', lambda d: d['repositories'].update({'cloud-itonami/app-new': {
+            'runtime': 'none', 'handlesUserDataOrExternalComms': 'unknown', 'basis': 'not-determined',
+            'status': 'unverified', 'assessmentScope': 'guest-only'}}))
+        validate_app_runtime(self.root)
+        before, after = runtime_counts.counts(ROOT)['byStatus'], runtime_counts.counts(self.root)['byStatus']
+        self.assertEqual(after['unverified'], before['unverified'] + 1)
+        self.assertEqual(after['deployed'], before['deployed'])
+
+    def test_status_baseline_only_shrinks(self):
+        def add_status(d):
+            r = next(iter(d['statusOmittedBaseline']['records']))
+            d['repositories'][r]['status'] = 'unverified'
+        self.refuse(add_status, 'statusOmittedBaseline')
 
     def test_unrecorded_repository_is_unknown(self):
         self.assertEqual(app_runtime.fields({'repositories': {}}, 'x/y'), app_runtime.UNKNOWN)
