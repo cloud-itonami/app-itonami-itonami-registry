@@ -429,9 +429,7 @@ def validate_app_runtime(root):
     doc = read(path)
     Draft202012Validator(schema).validate(doc)
     baseline = set(doc['trustedPageV1Baseline']['repositories'])
-    for repository, rec in doc['repositories'].items():
-        if rec['basis'] not in doc['basis']:
-            raise ValueError(f'Unknown app runtime basis: {repository}')
+    app_runtime.check_records(doc)
     for repository in list(doc['repositories']) + sorted(baseline):
         if repository in repo_redirects.RETIRED:
             raise ValueError(f'Retired repository alias, use {repo_redirects.RETIRED[repository]} (KOTOBA-159): {repository}')

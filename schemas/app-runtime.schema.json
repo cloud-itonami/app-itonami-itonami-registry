@@ -3,12 +3,14 @@
   "title": "Itonami registry app client runtime (KOTOBA-159)",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schemaVersion", "observedOn", "note", "basis", "trustedPageV1Baseline", "repositories"],
+  "required": ["schemaVersion", "observedOn", "note", "basis", "trustedPageV1Baseline", "statusOmittedBaseline", "repositories"],
   "$defs": {
     "runtime": {"enum": ["trusted-page-v1", "restricted-wasm-v1", "none", "unknown"]},
     "handles": {"enum": [true, false, "unknown"]},
-    "status": {"enum": ["deployed", "merged-not-deployed"],
-      "description": "Migration result (KOTOBA-159): merged-not-deployed while the move off trusted-page-v1 is merged but not live; absent means deployed."}
+    "status": {"enum": ["deployed", "merged-not-deployed", "unverified"],
+      "description": "Deployment state of the recorded runtime. merged-not-deployed: the move off trusted-page-v1 is merged but not live (KOTOBA-159). unverified: nobody checked whether it is live (AWAI-4161). Absent only in the unchanged records of statusOmittedBaseline, whose state was never recorded; every new or revised record states it."},
+    "assessmentScope": {"enum": ["app-full", "guest-only", "template-inherited", "unassessed"],
+      "description": "What handlesUserDataOrExternalComms was judged on (AWAI-4161). app-full: guest and host together. guest-only: the guest alone, which cannot establish false. template-inherited: taken from the template, not re-checked. unassessed: not judged, so the value is unknown."}
   },
   "properties": {
     "schemaVersion": {"const": "itonami.app-runtime.v1"},
@@ -24,6 +26,16 @@
         "repositories": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
       }
     },
+    "statusOmittedBaseline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["since", "records"],
+      "description": "Records that existed without a status when the status became mandatory (AWAI-4161): repository to the first 16 hex digits of the record's sha256. A record leaves this list when it gains a status; nothing is added.",
+      "properties": {
+        "since": {"const": "2026-12-24"},
+        "records": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[0-9a-f]{16}$"}}
+      }
+    },
     "repositories": {
       "type": "object",
       "additionalProperties": {
@@ -34,7 +46,8 @@
           "runtime": {"$ref": "#/$defs/runtime"},
           "handlesUserDataOrExternalComms": {"$ref": "#/$defs/handles"},
           "basis": {"type": "string", "minLength": 1},
-          "status": {"$ref": "#/$defs/status"}
+          "status": {"$ref": "#/$defs/status"},
+          "assessmentScope": {"$ref": "#/$defs/assessmentScope"}
         }
       }
     }
