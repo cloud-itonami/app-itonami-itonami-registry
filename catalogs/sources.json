@@ -14548,53 +14548,6 @@
       ]
     },
     {
-      "id": "suji-3cde24cd",
-      "repository": "cloud-itonami/app-itonami-suji-instrument",
-      "commit": "3cde24cd3837e9c9146cd80bb270388b62ba4fc4",
-      "files": [
-        {
-          "path": "hermes/profiles/suji-anatomy/SOUL.md",
-          "sha256": "1daf503f77aa759ed009d1d77ebca8be58039416df8d67b422ede0fdd427700a",
-          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/3cde24cd3837e9c9146cd80bb270388b62ba4fc4/hermes/profiles/suji-anatomy/SOUL.md"
-        },
-        {
-          "path": "hermes/profiles/suji-anatomy/config.yaml",
-          "sha256": "ffb14478524a0da65016b97a693246be18e0edc9976e547d87cf4a5aa7b6b1ee",
-          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/3cde24cd3837e9c9146cd80bb270388b62ba4fc4/hermes/profiles/suji-anatomy/config.yaml"
-        },
-        {
-          "path": "hermes/profiles/suji-anatomy/cron/jobs.json",
-          "sha256": "a398b616de57c687824299b1cac843185564e4cfb00d02b895741592e38316ff",
-          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/3cde24cd3837e9c9146cd80bb270388b62ba4fc4/hermes/profiles/suji-anatomy/cron/jobs.json"
-        },
-        {
-          "path": "hermes/profiles/suji-anatomy/scripts/anatomy_evidence.cljk",
-          "sha256": "9de6735496a3faeae016b7cf9dc67538c2f79ee332d15c95dfe3aedd9a3f97a1",
-          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/3cde24cd3837e9c9146cd80bb270388b62ba4fc4/hermes/profiles/suji-anatomy/scripts/anatomy_evidence.cljk"
-        },
-        {
-          "path": "hermes/profiles/suji-anatomy/skills/nbb-to-kbb-migration/SKILL.md",
-          "sha256": "efd5ef4d2a7f9920495c2ea772b9d4fbc6e02c88861b105c1c2bd609fbbdb9fd",
-          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/3cde24cd3837e9c9146cd80bb270388b62ba4fc4/hermes/profiles/suji-anatomy/skills/nbb-to-kbb-migration/SKILL.md"
-        },
-        {
-          "path": "hermes/profiles/suji-anatomy/skills/oppai-producer-hourly/SKILL.md",
-          "sha256": "ca0f526dfbfdbb4e5fc6e52e7e3d7067899f2273c003bfe2924e8eff3ebf5641",
-          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/3cde24cd3837e9c9146cd80bb270388b62ba4fc4/hermes/profiles/suji-anatomy/skills/oppai-producer-hourly/SKILL.md"
-        },
-        {
-          "path": "hermes/profiles/suji-anatomy/skills/suji-anatomy-tick/SKILL.md",
-          "sha256": "0a9970df579282389016e8b4ea9dab9470bd29ba1d8642353d24a4939875a780",
-          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/3cde24cd3837e9c9146cd80bb270388b62ba4fc4/hermes/profiles/suji-anatomy/skills/suji-anatomy-tick/SKILL.md"
-        },
-        {
-          "path": "hermes/profiles/suji-anatomy/skills/suji-anatomy-tick/references/c2c3-pin-installed.md",
-          "sha256": "13aa7a0fab3e4fb86c6bce6561e60bdf424524a6f9631aa5d2309e972f149c77",
-          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/3cde24cd3837e9c9146cd80bb270388b62ba4fc4/hermes/profiles/suji-anatomy/skills/suji-anatomy-tick/references/c2c3-pin-installed.md"
-        }
-      ]
-    },
-    {
       "id": "tsukuru-actor-6388036d",
       "repository": "cloud-itonami/app-itonami-tsukuru-aozora",
       "commit": "6388036d0758452eea26b29f772d03021582e45c",
@@ -33016,6 +32969,58 @@
           "path": "hermes/profiles/kumiai-sources/scripts/sources.json",
           "sha256": "0219c29a2b1f0c7c25e62d357248d5354d8c8e388681f3082133e5cd6a48d39f",
           "url": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820/blob/0be385f743e46c02b66b735300633b059ded9a07/hermes/profiles/kumiai-sources/scripts/sources.json"
+        }
+      ]
+    },
+    {
+      "id": "app-itonami-suji-instrument",
+      "repository": "cloud-itonami/app-itonami-suji-instrument",
+      "commit": "b2c1be7a0e858f8dff2d9dd815d9162197c4469f",
+      "files": [
+        {
+          "path": "hermes/profiles/suji-anatomy/SOUL.md",
+          "sha256": "1daf503f77aa759ed009d1d77ebca8be58039416df8d67b422ede0fdd427700a",
+          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/b2c1be7a0e858f8dff2d9dd815d9162197c4469f/hermes/profiles/suji-anatomy/SOUL.md"
+        },
+        {
+          "path": "hermes/profiles/suji-anatomy/cron/jobs.json",
+          "sha256": "49cd1713f4c60d420fe3e0f46664f4b0a551e6bf15fa4c5d67bcdfc062ea75d8",
+          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/b2c1be7a0e858f8dff2d9dd815d9162197c4469f/hermes/profiles/suji-anatomy/cron/jobs.json"
+        },
+        {
+          "path": "hermes/profiles/suji-anatomy/itonami.edn",
+          "sha256": "5974eb1c0216d7d498916ad48f14e7bbbd4b201d28162f698a9d19fbafc90324",
+          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/b2c1be7a0e858f8dff2d9dd815d9162197c4469f/hermes/profiles/suji-anatomy/itonami.edn"
+        },
+        {
+          "path": "hermes/profiles/suji-anatomy/scripts/anatomy_evidence.cljk",
+          "sha256": "9de6735496a3faeae016b7cf9dc67538c2f79ee332d15c95dfe3aedd9a3f97a1",
+          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/b2c1be7a0e858f8dff2d9dd815d9162197c4469f/hermes/profiles/suji-anatomy/scripts/anatomy_evidence.cljk"
+        },
+        {
+          "path": "hermes/profiles/suji-anatomy/skills/nbb-to-kbb-migration/SKILL.md",
+          "sha256": "efd5ef4d2a7f9920495c2ea772b9d4fbc6e02c88861b105c1c2bd609fbbdb9fd",
+          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/b2c1be7a0e858f8dff2d9dd815d9162197c4469f/hermes/profiles/suji-anatomy/skills/nbb-to-kbb-migration/SKILL.md"
+        },
+        {
+          "path": "hermes/profiles/suji-anatomy/skills/oppai-producer-hourly/SKILL.md",
+          "sha256": "ca0f526dfbfdbb4e5fc6e52e7e3d7067899f2273c003bfe2924e8eff3ebf5641",
+          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/b2c1be7a0e858f8dff2d9dd815d9162197c4469f/hermes/profiles/suji-anatomy/skills/oppai-producer-hourly/SKILL.md"
+        },
+        {
+          "path": "hermes/profiles/suji-anatomy/skills/suji-anatomy-tick/SKILL.md",
+          "sha256": "0a9970df579282389016e8b4ea9dab9470bd29ba1d8642353d24a4939875a780",
+          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/b2c1be7a0e858f8dff2d9dd815d9162197c4469f/hermes/profiles/suji-anatomy/skills/suji-anatomy-tick/SKILL.md"
+        },
+        {
+          "path": "hermes/profiles/suji-anatomy/skills/suji-anatomy-tick/references/c2c3-pin-installed.md",
+          "sha256": "13aa7a0fab3e4fb86c6bce6561e60bdf424524a6f9631aa5d2309e972f149c77",
+          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/b2c1be7a0e858f8dff2d9dd815d9162197c4469f/hermes/profiles/suji-anatomy/skills/suji-anatomy-tick/references/c2c3-pin-installed.md"
+        },
+        {
+          "path": "hermes/profiles/suji-anatomy/yakuwari.edn",
+          "sha256": "ffb34bbbefcac700de73c5b4af03f6e61cbb4e343e5b84e3720d2547b7fc2912",
+          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/b2c1be7a0e858f8dff2d9dd815d9162197c4469f/hermes/profiles/suji-anatomy/yakuwari.edn"
         }
       ]
     }
