@@ -1,4 +1,5 @@
 /dist/
+/pinned/
 /node_modules/
 /src-tauri/gen/
 /src-tauri/target/

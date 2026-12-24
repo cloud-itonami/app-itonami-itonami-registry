@@ -23,10 +23,12 @@ To check offline search, enable airplane mode and turn off Wi-Fi before launchin
 ## Build a release APK for Itonami Store
 
 Run `npm run android:init` in a fresh checkout to generate the host without
-Android's INTERNET permission. Use the same SDK, NDK and Rust target as above.
+Android's INTERNET permission. Use the same SDK and NDK as above and the Rust targets `aarch64-linux-android`
+and `x86_64-linux-android`: an APK with arm64 code only does not start on an
+x86_64 PC. The CI job `apk` builds the same unsigned APK and keeps it.
 
 ```sh
-npm run tauri -- android build --apk --ci --target aarch64
+npm run android:apk:release
 ```
 
 From the Gradle release output, use Android Build Tools to align the unsigned
