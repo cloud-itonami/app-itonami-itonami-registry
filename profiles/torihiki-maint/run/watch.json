@@ -1,0 +1,72 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "torihiki-maint",
+ "derivedFrom": "sha256-tree:35f8b9408c80fdd602e2cbd899465f0d4e5a089d470c99c4e7964ce84dd8d5ac",
+ "neededBy": "the maintainers of the Torihiki exchange core, whose maturity ledger must not go stale",
+ "ask": "Did the maturity ledger or the repository change since the last check, and is the latest run red?",
+ "start": {
+  "source": "23 0-23/6 * * *",
+  "onCalendar": "*-*-* 00/6:23:00 Asia/Tokyo",
+  "everyHours": 6
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "SOUL.md",
+   "sha256": "d66307d6e3d4262fe83194ee1b399d75b07c3b2817c2f7e66e1f77e92083e7b0",
+   "quote": "Inspect evidence freshness, maturity-ledger drift"
+  },
+  "save_finding": {
+   "file": "SOUL.md",
+   "sha256": "d66307d6e3d4262fe83194ee1b399d75b07c3b2817c2f7e66e1f77e92083e7b0",
+   "quote": "Report exact timestamps and evidence"
+  }
+ },
+ "reads": [
+  {
+   "id": "torihiki-ci",
+   "url": "https://api.github.com/repos/kotoba-lang/torihiki/actions/runs?per_page=1&status=completed",
+   "named": "torihiki",
+   "take": [
+    {
+     "as": "value",
+     "path": "workflow_runs.0.conclusion",
+     "name": "latest"
+    },
+    {
+     "as": "value",
+     "path": "workflow_runs.0.created_at",
+     "name": "at"
+    }
+   ]
+  },
+  {
+   "id": "torihiki-repo",
+   "url": "https://api.github.com/repos/kotoba-lang/torihiki",
+   "named": "torihiki",
+   "take": [
+    {
+     "as": "value",
+     "path": "open_issues_count",
+     "name": "open"
+    },
+    {
+     "as": "value",
+     "path": "pushed_at",
+     "name": "pushedAt"
+    }
+   ]
+  },
+  {
+   "id": "maturity",
+   "url": "https://api.github.com/repos/kotoba-lang/torihiki/commits?path=status/maturity.md&per_page=1",
+   "named": "maturity-ledger drift",
+   "take": [
+    {
+     "as": "value",
+     "path": "0.commit.committer.date",
+     "name": "changedAt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+/**
+ * Decides what every registered profile is for and generates the run files of those that should run
+ * (rule and tables: ontology/bot-purpose.mts, ADR 0022).
+ *
+ *   node scripts/bot-purpose.mts --sources DIR   DIR/<id>/<pinned path>; each file must equal its pinned sha256
+ *   node scripts/bot-purpose.mts --check         no network: records, tables and run files agree; profiles whose
+ *                                                files the registry holds are decided again from those files
+ */
+import { createHash } from "node:crypto";
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { parseArgs } from "node:util";
+import { NO_RECIPIENT, RUNS_ITS_OWN_SCRIPT, SAME_JOB, WATCHES, decidePurpose, runFiles, watchErrors, watchFile, withCatalogue, type PinnedText, type PurposeRecord, type WatchFile } from "../ontology/bot-purpose.mts";
+import { fromManifest, score, summarize, type BotRecords, type PinnedManifest } from "../ontology/bot-record.mts";
+
+const ROOT = join(import.meta.dirname, "..");
+const RECORDS = join(ROOT, "catalogs/bot-records.json");
+const read = (p: string) => JSON.parse(readFileSync(p, "utf8"));
+type Manifest = PinnedManifest & { readonly profile: { readonly checksum: string; readonly files: readonly { path: string; sha256: string }[] } };
+
+export const manifests = (): Manifest[] => readdirSync(join(ROOT, "profiles")).sort()
+  .filter((id) => existsSync(join(ROOT, "profiles", id, "manifest.json")))
+  .map((id) => ({ ...read(join(ROOT, "profiles", id, "manifest.json")), generatedRun: existsSync(join(ROOT, "profiles", id, "run")) }));
+
+/** Text files of one profile without its skills. A byte that differs from the pin stops everything. */
+export function pinnedText(m: Manifest, dir: string): PinnedText {
+  return Object.fromEntries(m.profile.files.filter((f) => !f.path.startsWith("skills/") && !f.path.endsWith(".pyc")).map((f) => {
+    const bytes = readFileSync(join(dir, f.path));
+    if (createHash("sha256").update(bytes).digest("hex") !== f.sha256) throw new Error(`${m.id}/${f.path} differs from its pin`);
+    return [f.path, bytes.toString("utf8")];
+  }));
+}
+
+export const catalogue = (): { id: string; url?: string }[] => read(join(ROOT, "absorbed/hiraku/data/catalog.json")).entries;
+
+/** The run files of one profile, from its pinned text; refuses a right or a source the text does not name. */
+export function generate(m: Manifest, files: PinnedText): WatchFile {
+  const w = withCatalogue(WATCHES[m.id]!, catalogue());
+  const errors = watchErrors(m.id, w, files);
+  if (errors.length) throw new Error(errors.join("\n"));
+  return watchFile(m.id, w, files, m.profile);
+}
+
+export function problems(records: BotRecords, all: readonly Manifest[]): string[] {
+  const out: string[] = [];
+  const byId = new Map(records.records.map((r) => [r.id, r]));
+  const ids = new Set(all.map((m) => m.id));
+  for (const id of [...Object.keys(WATCHES), ...Object.keys(SAME_JOB), ...Object.keys(NO_RECIPIENT), ...Object.keys(RUNS_ITS_OWN_SCRIPT)]) if (!ids.has(id)) out.push(`${id}: not a registered profile`);
+  const runs = (id: string): boolean => id.startsWith("service:") || byId.get(id)?.purpose?.kind === "run" || (byId.get(id)?.kind === "manimani-dot" && byId.get(id)!.dimensions.scheduler.status === "pass");
+  for (const m of all) {
+    const p = byId.get(m.id)?.purpose;
+    if (!p) { out.push(`${m.id}: no purpose`); continue; }
+    if (p.kind === "merged" && !runs(p.into!)) out.push(`${m.id}: merged into ${p.into}, which does not run`);
+    const own = join(ROOT, "profiles", m.id, "substance");
+    const same = (a: PurposeRecord): boolean => JSON.stringify(a) === JSON.stringify(p);
+    if (existsSync(own)) { if (!same(decidePurpose(m.id, pinnedText(m, own)))) out.push(`${m.id}: the rule gives another purpose`); }
+    else if ((p.kind === "run") !== (m.id in WATCHES || m.id in RUNS_ITS_OWN_SCRIPT) || (p.kind === "merged") !== (m.id in SAME_JOB)) out.push(`${m.id}: the tables give another purpose`);
+    const dir = join(ROOT, "profiles", m.id, "run");
+    if (existsSync(dir) !== (m.id in WATCHES)) { out.push(`${m.id}: run files and watch table disagree`); continue; }
+    if (!(m.id in WATCHES)) continue;
+    const w: WatchFile = read(join(dir, "watch.json"));
+    const table = withCatalogue(WATCHES[m.id]!, catalogue());
+    if (w.derivedFrom !== m.profile.checksum) out.push(`${m.id}: run files come from an older pin`);
+    if (JSON.stringify([w.reads, w.start, w.ask, w.neededBy]) !== JSON.stringify([table.reads, table.start, table.ask, table.neededBy])) out.push(`${m.id}: watch.json differs from the table`);
+    for (const [right, q] of Object.entries(w.rights)) {
+      if (q.quote !== table.rights[right as keyof typeof table.rights]) out.push(`${m.id}: the right ${right} is not in the table`);
+      if (m.profile.files.find((f) => f.path === q.file)?.sha256 !== q.sha256) out.push(`${m.id}: the quote for ${right} is not from the pinned ${q.file}`);
+    }
+    const files = runFiles(w);
+    if (readdirSync(dir).sort().join() !== Object.keys(files).sort().join()) out.push(`${m.id}: unexpected run file`);
+    for (const [name, body] of Object.entries(files)) if (!existsSync(join(dir, name)) || readFileSync(join(dir, name), "utf8") !== body) out.push(`${m.id}: run/${name} was edited by hand`);
+  }
+  return out;
+}
+
+if (import.meta.main) {
+  const { values } = parseArgs({ options: { check: { type: "boolean" }, sources: { type: "string" } } });
+  if (!values.check && !values.sources) throw new Error("usage: bot-purpose.mts --check | --sources DIR");
+  let all = manifests();
+  if (values.sources) {
+    const purposes = new Map<string, PurposeRecord>();
+    for (const m of all) {
+      const files = pinnedText(m, join(values.sources, m.id));
+      purposes.set(m.id, decidePurpose(m.id, files));
+      const dir = join(ROOT, "profiles", m.id, "run");
+      rmSync(dir, { recursive: true, force: true });
+      if (!(m.id in WATCHES)) continue;
+      mkdirSync(dir);
+      for (const [name, body] of Object.entries(runFiles(generate(m, files)))) writeFileSync(join(dir, name), body);
+    }
+    all = manifests();
+    const byId = new Map(all.map((m) => [m.id, m]));
+    const doc = read(RECORDS) as BotRecords;
+    const records = doc.records.map((r) => {
+      const m = byId.get(r.id);
+      if (!m) return r;
+      const dimensions = { ...r.dimensions, ...fromManifest(m) };
+      const { id, kind, source, score: _s, coveragePct: _c, dimensions: _d, purpose: _p, ...rest } = r;
+      return { id, kind, source, purpose: purposes.get(id)!, dimensions, ...score(dimensions), ...rest };
+    });
+    writeFileSync(RECORDS, `${JSON.stringify({ ...doc, summary: summarize(records), records }, null, 1)}\n`);
+  }
+  const doc = read(RECORDS) as BotRecords;
+  const found = problems(doc, all);
+  if (found.length) throw new Error(found.join("\n"));
+  console.log(JSON.stringify(doc.summary.purposes));
+}

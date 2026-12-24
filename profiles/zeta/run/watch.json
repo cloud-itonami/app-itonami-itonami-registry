@@ -1,0 +1,62 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "zeta",
+ "derivedFrom": "sha256-tree:ac0106d4f36a0fe89d4a82ed44f2f21963be3acc6aae7c56c45e20f2a4f48042",
+ "neededBy": "the delivery and bandwidth reward design of the network, which needs to know what others have proven",
+ "ask": "Did one of the three proof documents change, move or vanish? Observation only, no implementation and no investment advice.",
+ "start": {
+  "source": "2 */6 * * *",
+  "onCalendar": "*-*-* 00/6:02:00 Asia/Tokyo",
+  "everyHours": 6
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "cron/jobs.json",
+   "sha256": "eca9a5d2f75b7c5edf42822ffd5cc068d9d446387c22a22de61c7dc807121bdb",
+   "quote": "各URLから headline・日付・proof 名の変化を拾い state に記録"
+  },
+  "save_finding": {
+   "file": "SOUL.md",
+   "sha256": "8f688fd7f4c1105241784eb09c96f980ad2ff33ab2c7ce7797d6569cffa9163c",
+   "quote": "観測・記録のみ。"
+  }
+ },
+ "reads": [
+  {
+   "id": "nkn",
+   "url": "https://docs.nkn.org/docs/proof-of-relay",
+   "named": "https://docs.nkn.org/docs/proof-of-relay",
+   "take": [
+    {
+     "as": "hits",
+     "text": "Proof of Relay",
+     "name": "mentions"
+    }
+   ]
+  },
+  {
+   "id": "aioz",
+   "url": "https://aioz.network/blog/aioz-network-vision-paper-v2-building-a-unified-depin-layer-powered-by-people",
+   "named": "https://aioz.network/blog/aioz-network-vision-paper-v2-building-a-unified-depin-layer-powered-by-people",
+   "take": [
+    {
+     "as": "hits",
+     "text": "Proof of Delivery",
+     "name": "mentions"
+    }
+   ]
+  },
+  {
+   "id": "filecoin",
+   "url": "https://www.filecoin.io/blog/introducing-proof-of-data-possession-pdp-verifiable-hot-storage-on-filecoin",
+   "named": "https://www.filecoin.io/blog/introducing-proof-of-data-possession-pdp-verifiable-hot-storage-on-filecoin",
+   "take": [
+    {
+     "as": "hits",
+     "text": "Proof of Data Possession",
+     "name": "mentions"
+    }
+   ]
+  }
+ ]
+}

@@ -83,6 +83,10 @@ export const DEFERRAL = {
       glob: "skills/knowledge/corporate-entity-knowledge/**",
       reason: "555 files, 10.4 MB EDN -> 38.5 MB .osdk.mts; deferred for repo size (Yataverse item 880, option B)",
     },
+    {
+      glob: "profiles/*/run/*.edn",
+      reason: "written from ontology/bot-purpose.mts; scripts/bot-purpose.mts --check compares every byte with that typed source (ADR 0022)",
+    },
   ],
 } as const;
 

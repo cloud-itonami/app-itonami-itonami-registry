@@ -1,0 +1,95 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "awai-arb",
+ "derivedFrom": "sha256-tree:3355270c069a9c6526bfebddee4a5c9d403cc7da2e6c487ebcbb704fe37e9c19",
+ "neededBy": "the Torihiki devnet and the x402 catalogue, whose prices nobody else compares with outside prices",
+ "ask": "Which gap between our prices and the outside reference is worth a person's look? Measurement only, never a trade advice.",
+ "start": {
+  "source": "every 360m",
+  "onCalendar": "*-*-* 00/6:10:00 Asia/Tokyo",
+  "everyHours": 6
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "SOUL.md",
+   "sha256": "f77500464063a041a10e54cd00a2f424a6db89d8dcce0128372a59ebc31a2c5e",
+   "quote": "自律: read_public_surfaces"
+  },
+  "save_finding": {
+   "file": "SOUL.md",
+   "sha256": "f77500464063a041a10e54cd00a2f424a6db89d8dcce0128372a59ebc31a2c5e",
+   "quote": "report_finding"
+  }
+ },
+ "reads": [
+  {
+   "id": "btc-usd",
+   "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
+   "named": "Coinbase BTC-USD",
+   "take": [
+    {
+     "as": "value",
+     "path": "data.amount"
+    }
+   ]
+  },
+  {
+   "id": "torihiki-book",
+   "url": "https://torihiki-node.04-feasts-minded.workers.dev/book",
+   "named": "https://torihiki-node.04-feasts-minded.workers.dev/head|/book",
+   "take": [
+    {
+     "as": "value",
+     "path": "bids.0.level",
+     "name": "bid"
+    },
+    {
+     "as": "value",
+     "path": "asks.0.level",
+     "name": "ask"
+    },
+    {
+     "as": "value",
+     "path": "resting",
+     "name": "resting"
+    }
+   ]
+  },
+  {
+   "id": "torihiki-head",
+   "url": "https://torihiki-node.04-feasts-minded.workers.dev/head",
+   "named": "https://torihiki-node.04-feasts-minded.workers.dev/head|/book",
+   "take": [
+    {
+     "as": "value",
+     "path": "height",
+     "name": "height"
+    }
+   ]
+  },
+  {
+   "id": "x402",
+   "url": "https://x402.nexus/catalog",
+   "named": "x402.nexus",
+   "take": [
+    {
+     "as": "value",
+     "path": "count",
+     "name": "items"
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "url": "https://api.murakumo.cloud/v1/models",
+   "named": "https://api.murakumo.cloud/v1/models",
+   "take": [
+    {
+     "as": "count",
+     "path": "data",
+     "name": "offered"
+    }
+   ]
+  }
+ ]
+}

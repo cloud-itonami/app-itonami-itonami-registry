@@ -14,6 +14,8 @@
  *
  * Records describe software. They grant no authority, start nothing and lift no hold (Data != Authority).
  */
+import { PURPOSES, REASONS, type Purpose, type PurposeRecord } from "./bot-purpose.mts";
+
 export const BOT_RECORDS_SCHEMA = "itonami.bot-records.v1" as const;
 export const DIMENSIONS = [
   "typedProfile", "sourceFiles", "authority", "scheduler", "lastRun", "evaluation", "boundApp", "disclosure",
@@ -60,6 +62,8 @@ export interface BotRecord {
   readonly id: string;
   readonly kind: Kind;
   readonly source: string;
+  /** What the profile is for (ADR 0022); only registered profiles have one. */
+  readonly purpose?: PurposeRecord;
   readonly dimensions: Readonly<Record<Dimension, Measurement>>;
   readonly score: number | "unmeasured";
   readonly coveragePct: number;
@@ -78,6 +82,8 @@ export interface BotRecords {
 export interface Summary {
   readonly bots: Readonly<Record<Kind, number>>;
   readonly byDimension: Readonly<Record<Exclude<Kind, "retired-profile">, Readonly<Record<Dimension, Readonly<Record<Status, number>>>>>>;
+  /** `run` is the denominator of "every registered bot that should run". */
+  readonly purposes: Readonly<Record<Purpose, number>>;
   readonly goals: { readonly total: number; readonly unitReached: number; readonly noPeerInput: number; readonly noRun: number; readonly businessGoalMeasured: 0 };
 }
 
@@ -93,12 +99,16 @@ export function score(d: Readonly<Record<Dimension, Measurement>>): { score: num
   };
 }
 
-export interface PinnedManifest { readonly id: string; readonly profile: { readonly repository: string; readonly commit: string; readonly storage?: "registry"; readonly files: readonly { readonly path: string }[] } }
+export interface PinnedManifest { readonly id: string; /** The entry has a generated run/ folder (ADR 0022). */ readonly generatedRun?: boolean; readonly profile: { readonly repository: string; readonly commit: string; readonly storage?: "registry"; readonly files: readonly { readonly path: string }[] } }
 
 /** What the registry itself can prove about a profile, from its pinned file list. */
 export function fromManifest(m: PinnedManifest): Pick<Record<Dimension, Measurement>, "typedProfile" | "authority"> {
   const files = new Set(m.profile.files.map((f) => f.path));
   const evidence = `profiles/${m.id}/manifest.json`;
+  if (m.generatedRun) return {
+    typedProfile: files.has("itonami.edn") ? { status: "pass", detail: "itonami.edn pinned", evidence } : { status: "pass", detail: "itonami.edn generated from the pinned files", evidence: `profiles/${m.id}/run/itonami.edn` },
+    authority: { status: "pass", detail: "role authority generated, each right quoted from the source", evidence: `profiles/${m.id}/run/yakuwari.edn` },
+  };
   return {
     typedProfile: files.has("itonami.edn")
       ? { status: "pass", detail: "itonami.edn pinned", evidence }
@@ -136,6 +146,7 @@ export function summarize(records: readonly BotRecord[]): Summary {
   return {
     bots: Object.fromEntries(KINDS.map((k) => [k, records.filter((r) => r.kind === k).length])) as Record<Kind, number>,
     byDimension: { "registry-profile": count("registry-profile"), "manimani-dot": count("manimani-dot") },
+    purposes: Object.fromEntries(PURPOSES.map((p) => [p, records.filter((r) => r.purpose?.kind === p).length])) as Record<Purpose, number>,
     goals: {
       total: goals.length, unitReached: goals.filter((g) => g === "reached").length,
       noPeerInput: goals.filter((g) => g === "no-peer-input").length, noRun: goals.filter((g) => g === "no-run").length,
@@ -162,6 +173,8 @@ export function validateBotRecords(doc: BotRecords, manifests: readonly PinnedMa
       if (!STATUSES.includes(m.status) || !m.detail) fail(`${r.id}.${d}: status or detail`);
       if (m.status in VALUE && !m.evidence) fail(`${r.id}.${d}: ${m.status} without evidence`);
     }
+    if ((r.kind === "registry-profile") !== (r.purpose !== undefined)) fail(`${r.id}: purpose`);
+    if (r.purpose && !(PURPOSES.includes(r.purpose.kind) && r.purpose.reason in REASONS && r.purpose.evidence && (r.purpose.kind === "merged") === (r.purpose.into !== undefined))) fail(`${r.id}: purpose without its reason`);
     const s = score(r.dimensions);
     if (s.score !== r.score || s.coveragePct !== r.coveragePct) fail(`${r.id}: score is not derived from its dimensions`);
     if (r.goal) {

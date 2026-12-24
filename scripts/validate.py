@@ -24,7 +24,8 @@ def validate_profile(root, folder, e, side, refs):
     Draft202012Validator(read(root / 'schemas/itonami/profile.schema.json')).validate(m)
     prof = m['profile']
     resident = prof.get('storage') == 'registry'
-    allowed_names = ('manifest.json', 'itonami.json', 'README.md') + (('substance',) if resident else ())
+    # run/ is generated and checked by scripts/bot-purpose.mts (ADR 0022).
+    allowed_names = ('manifest.json', 'itonami.json', 'README.md', 'run') + (('substance',) if resident else ())
     extra = sorted(p.name for p in folder.iterdir() if p.name not in allowed_names)
     if extra:
         raise ValueError(f'Profile entry must not copy profile files: {extra}')

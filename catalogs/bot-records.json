@@ -12,8 +12,8 @@
   "byDimension": {
    "registry-profile": {
     "typedProfile": {
-     "pass": 36,
-     "partial": 203,
+     "pass": 49,
+     "partial": 190,
      "fail": 0,
      "unmeasured": 0,
      "not-applicable": 0
@@ -26,8 +26,8 @@
      "not-applicable": 0
     },
     "authority": {
-     "pass": 9,
-     "partial": 230,
+     "pass": 24,
+     "partial": 215,
      "fail": 0,
      "unmeasured": 0,
      "not-applicable": 0
@@ -127,6 +127,11 @@
     }
    }
   },
+  "purposes": {
+   "run": 16,
+   "merged": 15,
+   "definition-only": 208
+  },
   "goals": {
    "total": 63,
    "unitReached": 58,
@@ -140,6 +145,11 @@
    "id": "90-docs",
    "kind": "registry-profile",
    "source": "profiles/90-docs",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -184,6 +194,11 @@
    "id": "accountability-steward",
    "kind": "registry-profile",
    "source": "profiles/accountability-steward",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: もの）を先に直す。 3. queue-b の先頭 1 件を、worktree（~/github/wt/accountability-st"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -228,6 +243,11 @@
    "id": "adnetwork-scout",
    "kind": "registry-profile",
    "source": "profiles/adnetwork-scout",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: his run. ## Procedure 1. cd ~/github/com-junkawasaki 2. The Kotoba"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -272,6 +292,11 @@
    "id": "adsk",
    "kind": "registry-profile",
    "source": "profiles/adsk",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -316,6 +341,11 @@
    "id": "adska",
    "kind": "registry-profile",
    "source": "profiles/adska",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -360,6 +390,11 @@
    "id": "aiueos-cfree",
    "kind": "registry-profile",
    "source": "profiles/aiueos-cfree",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: ueos kernel C-free programme (ADR-0220) 進行 bot。 あなたは 1 反復で「次の 1"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -431,6 +466,11 @@
    "id": "aiueos-handoff",
    "kind": "registry-profile",
    "source": "profiles/aiueos-handoff",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: aiueos-handoff — ADR-2609031030 (AIUEOS K16 pure-Ko"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -504,6 +544,12 @@
    "id": "aiueos-maint",
    "kind": "registry-profile",
    "source": "profiles/aiueos-maint",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "red runs and open issues of one kotoba-lang repository; the other watches the whole organisation",
+    "into": "kotobalang-maint"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -548,6 +594,11 @@
    "id": "amu",
    "kind": "registry-profile",
    "source": "profiles/amu",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -592,6 +643,11 @@
    "id": "amu-bench",
    "kind": "registry-profile",
    "source": "profiles/amu-bench",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: ) なら測定せず「host busy (数値)」だけを docs/codegen-coscientist.md の当該仮説 evidence に残して報告して終了。 -"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -636,6 +692,11 @@
    "id": "amu-claim",
    "kind": "registry-profile",
    "source": "profiles/amu-claim",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: k, in order, from the plan at ~/github/com-junkawasaki/.hermes/plans"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -710,6 +771,11 @@
    "id": "amu-falsify",
    "kind": "registry-profile",
    "source": "profiles/amu-falsify",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: sy」だけを evidence に残して報告して終了。 - docs/codegen-coscientist.md の hypothesis population から op"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -770,6 +836,11 @@
    "id": "amu-jit-cosientist",
    "kind": "registry-profile",
    "source": "profiles/amu-jit-cosientist",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: 「分担」に従い、30 分の 1 反復を遂行せよ。状態正本は docs/jit-cosientist.md (population 独立)。初期仮説 J-A (chi"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -814,6 +885,12 @@
    "id": "amu-maint",
    "kind": "registry-profile",
    "source": "profiles/amu-maint",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "red runs and open issues of one kotoba-lang repository; the other watches the whole organisation",
+    "into": "kotobalang-maint"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -888,6 +965,11 @@
    "id": "amu-rank",
    "kind": "registry-profile",
    "source": "profiles/amu-rank",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: sy」だけを evidence に残して報告して終了。 - docs/codegen-coscientist.md の hypothesis population から op"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -962,6 +1044,11 @@
    "id": "anim-app-maint",
    "kind": "registry-profile",
    "source": "profiles/anim-app-maint",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1006,6 +1093,11 @@
    "id": "animeka",
    "kind": "registry-profile",
    "source": "profiles/animeka",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: p に投稿する。kagi get が失敗する場合 (既知: kbb classpath)、生成は行わず失敗 1 行 (fina"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -1050,6 +1142,11 @@
    "id": "archviz-maint",
    "kind": "registry-profile",
    "source": "profiles/archviz-maint",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1094,11 +1191,16 @@
    "id": "awai-arb",
    "kind": "registry-profile",
    "source": "profiles/awai-arb",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the Torihiki devnet and the x402 catalogue, whose prices nobody else compares with outside prices"
+   },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/awai-arb/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/awai-arb/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -1106,9 +1208,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-arbitrage"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/awai-arb/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/awai-arb/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -1131,13 +1233,18 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
    "id": "awai-op-approver",
    "kind": "registry-profile",
    "source": "profiles/awai-op-approver",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -1182,6 +1289,11 @@
    "id": "awai-store-removal",
    "kind": "registry-profile",
    "source": "profiles/awai-store-removal",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: olations.py を 1 回実行し、PICK された repo の state-store binding を 1 件撤去"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1256,6 +1368,11 @@
    "id": "awai-support",
    "kind": "registry-profile",
    "source": "profiles/awai-support",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1300,6 +1417,11 @@
    "id": "bim-app-maint",
    "kind": "registry-profile",
    "source": "profiles/bim-app-maint",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1344,6 +1466,11 @@
    "id": "branch-drain",
    "kind": "registry-profile",
    "source": "profiles/branch-drain",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1388,6 +1515,11 @@
    "id": "bridgetestclone",
    "kind": "registry-profile",
    "source": "profiles/bridgetestclone",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1432,6 +1564,11 @@
    "id": "bridgetestfresh",
    "kind": "registry-profile",
    "source": "profiles/bridgetestfresh",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1476,6 +1613,11 @@
    "id": "browser-maturity",
    "kind": "registry-profile",
    "source": "profiles/browser-maturity",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: 出力に基づいて 1 finding を 着地させる。正本は amu check --jvm-free（JVM/cljs は測らない・成功と"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1520,6 +1662,11 @@
    "id": "cad-app-maint",
    "kind": "registry-profile",
    "source": "profiles/cad-app-maint",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1564,6 +1711,11 @@
    "id": "cad-registry-maint",
    "kind": "registry-profile",
    "source": "profiles/cad-registry-maint",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1608,6 +1760,11 @@
    "id": "chain-amano-dns",
    "kind": "registry-profile",
    "source": "profiles/chain-amano-dns",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "scripts/dns_evidence.py: hosts = [ (\"w1\", \"http://[address]\"), (\""
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1652,6 +1809,11 @@
    "id": "cljk-finish",
    "kind": "registry-profile",
    "source": "profiles/cljk-finish",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: nish-ledger.jsonl 最終行）の候補から 1 repo だけ片付け、報告書式で報告せよ。候補 0 なら 0 候補と"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1726,6 +1888,11 @@
    "id": "codec-maturation",
    "kind": "registry-profile",
    "source": "profiles/codec-maturation",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: の job は workdir 固定なしで実行。git / nbb / ビルドコマンドは必ず `git -C <絶対パス>`"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1770,6 +1937,12 @@
    "id": "codinator",
    "kind": "registry-profile",
    "source": "profiles/codinator",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "checks that the other bots work",
+    "into": "service:itonami-bot-supervisor"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1844,6 +2017,11 @@
    "id": "compiler",
    "kind": "registry-profile",
    "source": "profiles/compiler",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "job-off",
+    "evidence": "cron/jobs.json: 1 of 1 jobs disabled"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -1888,6 +2066,12 @@
    "id": "compute-energy-watch",
    "kind": "registry-profile",
    "source": "profiles/compute-energy-watch",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "both follow power, CPU, network, storage and GPU from public sources",
+    "into": "global-infra-capacity"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -1932,6 +2116,12 @@
    "id": "cron-health",
    "kind": "registry-profile",
    "source": "profiles/cron-health",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "finds bots whose scheduled runs fail",
+    "into": "service:itonami-bot-supervisor"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -2005,6 +2195,11 @@
    "id": "cyber-maint",
    "kind": "registry-profile",
    "source": "profiles/cyber-maint",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: s the 4 cybersecurity product repos' test-suite state under kbb,"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -2076,6 +2271,11 @@
    "id": "data-source",
    "kind": "registry-profile",
    "source": "profiles/data-source",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -2120,6 +2320,12 @@
    "id": "data-source-gleif",
    "kind": "registry-profile",
    "source": "profiles/data-source-gleif",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "keeps the coverage of the GLEIF legal-entity data",
+    "into": "dot-hojin-chishiki-mokuroku"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -2194,6 +2400,12 @@
    "id": "data-source-market-intel",
    "kind": "registry-profile",
    "source": "profiles/data-source-market-intel",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "keeps the coverage of the SEC filing data",
+    "into": "dot-shijo-chishiki-mokuroku"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -2268,6 +2480,11 @@
    "id": "default",
    "kind": "registry-profile",
    "source": "profiles/default",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -2312,6 +2529,11 @@
    "id": "design-audit",
    "kind": "registry-profile",
    "source": "profiles/design-audit",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: s/design-quality/audit.cljc を nbb で itonami.cloud の主要ページ (/, /b"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -2356,6 +2578,11 @@
    "id": "docs-audit",
    "kind": "registry-profile",
    "source": "profiles/docs-audit",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: 。捏造ゼロ、unknown は unknown): (1) superproject 90-docs/adr/ accepted ADR の現在"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -4573,6 +4800,11 @@
    "id": "dougaka",
    "kind": "registry-profile",
    "source": "profiles/dougaka",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: 順（dougaka-vector の publish 経路、~/github/com-junkawasaki/orgs/cloud-it"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -4617,6 +4849,11 @@
    "id": "egov-kaisha",
    "kind": "registry-profile",
    "source": "profiles/egov-kaisha",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -4661,6 +4898,11 @@
    "id": "egov-matsuri",
    "kind": "registry-profile",
    "source": "profiles/egov-matsuri",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -4705,6 +4947,11 @@
    "id": "egov-shakai",
    "kind": "registry-profile",
    "source": "profiles/egov-shakai",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -4749,6 +4996,11 @@
    "id": "fleet-alloc",
    "kind": "registry-profile",
    "source": "profiles/fleet-alloc",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "scripts/cron-econ-audit.hy: IR ((. os.path expanduser) \"~/.hermes/profiles\")) (setv DAYS (int ("
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -4793,11 +5045,16 @@
    "id": "fleet-capability-watch",
    "kind": "registry-profile",
    "source": "profiles/fleet-capability-watch",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the operators of api.murakumo.cloud, who choose which models the fleet serves"
+   },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/fleet-capability-watch/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/fleet-capability-watch/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -4805,9 +5062,9 @@
      "evidence": "profiles/fleet-capability-watch/substance"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/fleet-capability-watch/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/fleet-capability-watch/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "fail",
@@ -4832,7 +5089,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
+   "score": 70,
    "coveragePct": 62,
    "goal": {
     "goal": "フィードバック・開発・創作・資源提供から検証された成果と利用を記録し、合意した条件へつなぐ。",
@@ -4867,6 +5124,12 @@
    "id": "fleet-kaizen",
    "kind": "registry-profile",
    "source": "profiles/fleet-kaizen",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "finds bots whose scheduled runs fail",
+    "into": "service:itonami-bot-supervisor"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -4911,6 +5174,12 @@
    "id": "fleet-model-watch",
    "kind": "registry-profile",
    "source": "profiles/fleet-model-watch",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "both watch which models api.murakumo.cloud serves",
+    "into": "fleet-capability-watch"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -4985,6 +5254,12 @@
    "id": "fleet-watchdog",
    "kind": "registry-profile",
    "source": "profiles/fleet-watchdog",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "finds bots whose scheduled runs fail",
+    "into": "service:itonami-bot-supervisor"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5059,6 +5334,11 @@
    "id": "gameka",
    "kind": "registry-profile",
    "source": "profiles/gameka",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: y_test)。kagi get が失敗する場合 (既知: kbb classpath)、生成は行わず失敗 1 行を台帳に記録"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5103,6 +5383,11 @@
    "id": "gftd-support",
    "kind": "registry-profile",
    "source": "profiles/gftd-support",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5147,6 +5432,11 @@
    "id": "giemon-sim",
    "kind": "registry-profile",
    "source": "profiles/giemon-sim",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5191,6 +5481,11 @@
    "id": "giemon-sim-bench",
    "kind": "registry-profile",
    "source": "profiles/giemon-sim-bench",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: sim-loop bench iteration: run clojure -M:test for kotoba-lang/robot"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5235,6 +5530,11 @@
    "id": "giemon-sim-falsify",
    "kind": "registry-profile",
    "source": "profiles/giemon-sim-falsify",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "cron/jobs.json: script giemon_sim_state.sh is not pinned"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5279,6 +5579,11 @@
    "id": "giemon-sim-maint",
    "kind": "registry-profile",
    "source": "profiles/giemon-sim-maint",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "cron/jobs.json: script giemon_sim_state.sh is not pinned"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5323,6 +5628,11 @@
    "id": "giemon-sim-rank",
    "kind": "registry-profile",
    "source": "profiles/giemon-sim-rank",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "cron/jobs.json: script giemon_sim_state.sh is not pinned"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5367,6 +5677,11 @@
    "id": "git-cleanup-ops",
    "kind": "registry-profile",
    "source": "profiles/git-cleanup-ops",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: (幹事) handed you work. 1. Run `kbb --backend sci ~/github/wt/ito"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5441,6 +5756,11 @@
    "id": "glm53-cyber",
    "kind": "registry-profile",
    "source": "profiles/glm53-cyber",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5485,6 +5805,11 @@
    "id": "global-infra-capacity",
    "kind": "registry-profile",
    "source": "profiles/global-infra-capacity",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "scripts/infra_capacity_evidence.py"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -5529,6 +5854,11 @@
    "id": "graphpr",
    "kind": "registry-profile",
    "source": "profiles/graphpr",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5573,6 +5903,11 @@
    "id": "hakobi",
    "kind": "registry-profile",
    "source": "profiles/hakobi",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: baseline を書いて終了)。変化があれば: (1) superproject ~/github/com-junkawasaki/root"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5617,6 +5952,11 @@
    "id": "hiraku-kyozai",
    "kind": "registry-profile",
    "source": "profiles/hiraku-kyozai",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-recipient",
+    "evidence": "SOUL.md: 公開はしない。`ready/` に入った教材を公開するかは operator が決める。"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5661,11 +6001,16 @@
    "id": "hiraku-michishirube",
    "kind": "registry-profile",
    "source": "profiles/hiraku-michishirube",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the catalogue of free help for children and families in absorbed/hiraku, whose links must work"
+   },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/hiraku-michishirube/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/hiraku-michishirube/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -5673,9 +6018,9 @@
      "evidence": "profiles/hiraku-michishirube/substance"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/hiraku-michishirube/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/hiraku-michishirube/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -5698,13 +6043,18 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
    "id": "hiraku-soudan",
    "kind": "registry-profile",
    "source": "profiles/hiraku-soudan",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5749,6 +6099,11 @@
    "id": "industry-ontology-bpmn",
    "kind": "registry-profile",
    "source": "profiles/industry-ontology-bpmn",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "scripts/industry_ontology_bpmn_evidence.py: rt os import sys import glob SUPERPROJECT = \"~/github/com-junkawasaki\""
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5793,6 +6148,11 @@
    "id": "inga-consensus-maint",
    "kind": "registry-profile",
    "source": "profiles/inga-consensus-maint",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5837,6 +6197,11 @@
    "id": "itonami",
    "kind": "registry-profile",
    "source": "profiles/itonami",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "job-off",
+    "evidence": "cron/jobs.json: 15 of 15 jobs disabled"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5881,6 +6246,11 @@
    "id": "itonami-ad-operator",
    "kind": "registry-profile",
    "source": "profiles/itonami-ad-operator",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5925,6 +6295,11 @@
    "id": "itonami-anatomy-fascia",
    "kind": "registry-profile",
    "source": "profiles/itonami-anatomy-fascia",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: 1反復=1 finding。必ずこの順で。 1) 測定: nbb scripts/anatomy_fascia_eviden"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -5969,6 +6344,11 @@
    "id": "itonami-carrier",
    "kind": "registry-profile",
    "source": "profiles/itonami-carrier",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6013,6 +6393,11 @@
    "id": "itonami-cli-maint",
    "kind": "registry-profile",
    "source": "profiles/itonami-cli-maint",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "cron/jobs.json: script itonami_cli_state.sh is not pinned"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6084,6 +6469,11 @@
    "id": "itonami-darkweb-intel",
    "kind": "registry-profile",
    "source": "profiles/itonami-darkweb-intel",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6128,6 +6518,11 @@
    "id": "itonami-dispatch",
    "kind": "registry-profile",
    "source": "profiles/itonami-dispatch",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6172,6 +6567,11 @@
    "id": "itonami-eng",
    "kind": "registry-profile",
    "source": "profiles/itonami-eng",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6216,6 +6616,11 @@
    "id": "itonami-hermes-bridge",
    "kind": "registry-profile",
    "source": "profiles/itonami-hermes-bridge",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: 1 tick 実行せよ。~/github/workspaces/itonami-hermes-brid"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -6289,6 +6694,11 @@
    "id": "itonami-isco-1",
    "kind": "registry-profile",
    "source": "profiles/itonami-isco-1",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6333,6 +6743,11 @@
    "id": "itonami-isco-2",
    "kind": "registry-profile",
    "source": "profiles/itonami-isco-2",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6377,6 +6792,11 @@
    "id": "itonami-isco-3",
    "kind": "registry-profile",
    "source": "profiles/itonami-isco-3",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6421,6 +6841,11 @@
    "id": "itonami-isco-5",
    "kind": "registry-profile",
    "source": "profiles/itonami-isco-5",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6465,6 +6890,11 @@
    "id": "itonami-isco-6",
    "kind": "registry-profile",
    "source": "profiles/itonami-isco-6",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6509,6 +6939,11 @@
    "id": "itonami-isco-7",
    "kind": "registry-profile",
    "source": "profiles/itonami-isco-7",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6553,6 +6988,11 @@
    "id": "itonami-isco-8",
    "kind": "registry-profile",
    "source": "profiles/itonami-isco-8",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6597,6 +7037,11 @@
    "id": "itonami-isco-9",
    "kind": "registry-profile",
    "source": "profiles/itonami-isco-9",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6641,6 +7086,11 @@
    "id": "itonami-isic-a",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-a",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6685,6 +7135,11 @@
    "id": "itonami-isic-b",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-b",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6729,6 +7184,11 @@
    "id": "itonami-isic-c",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-c",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6773,6 +7233,11 @@
    "id": "itonami-isic-d",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-d",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6817,6 +7282,11 @@
    "id": "itonami-isic-e",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-e",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6861,6 +7331,11 @@
    "id": "itonami-isic-f",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-f",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6905,6 +7380,11 @@
    "id": "itonami-isic-g",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-g",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6949,6 +7429,11 @@
    "id": "itonami-isic-h",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-h",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -6993,6 +7478,11 @@
    "id": "itonami-isic-i",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-i",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7037,6 +7527,11 @@
    "id": "itonami-isic-j",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-j",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7081,6 +7576,11 @@
    "id": "itonami-isic-k",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-k",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7125,6 +7625,11 @@
    "id": "itonami-isic-l",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-l",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7169,6 +7674,11 @@
    "id": "itonami-isic-m",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-m",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7213,6 +7723,11 @@
    "id": "itonami-isic-n",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-n",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7257,6 +7772,11 @@
    "id": "itonami-isic-o",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-o",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7301,6 +7821,11 @@
    "id": "itonami-isic-p",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-p",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7345,6 +7870,11 @@
    "id": "itonami-isic-q",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-q",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7389,6 +7919,11 @@
    "id": "itonami-isic-r",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-r",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7433,6 +7968,11 @@
    "id": "itonami-isic-s",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-s",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7477,6 +8017,11 @@
    "id": "itonami-isic-t",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-t",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7521,6 +8066,11 @@
    "id": "itonami-isic-u",
    "kind": "registry-profile",
    "source": "profiles/itonami-isic-u",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7565,6 +8115,11 @@
    "id": "itonami-maint",
    "kind": "registry-profile",
    "source": "profiles/itonami-maint",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "cron/jobs.json: script itonami_maint_state.sh is not pinned"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7639,6 +8194,11 @@
    "id": "itonami-mktg",
    "kind": "registry-profile",
    "source": "profiles/itonami-mktg",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "cron/jobs.json: script mithril_growth_tick.sh is not pinned"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7713,6 +8273,11 @@
    "id": "itonami-po",
    "kind": "registry-profile",
    "source": "profiles/itonami-po",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "job-off",
+    "evidence": "cron/jobs.json: 1 of 1 jobs disabled"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7757,6 +8322,11 @@
    "id": "itonami-publish-gate",
    "kind": "registry-profile",
    "source": "profiles/itonami-publish-gate",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7801,6 +8371,11 @@
    "id": "itonami-qa",
    "kind": "registry-profile",
    "source": "profiles/itonami-qa",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7845,6 +8420,11 @@
    "id": "itonami-sales",
    "kind": "registry-profile",
    "source": "profiles/itonami-sales",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7889,6 +8469,11 @@
    "id": "itonami-sales-agent",
    "kind": "registry-profile",
    "source": "profiles/itonami-sales-agent",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7933,6 +8518,11 @@
    "id": "itonami-souji",
    "kind": "registry-profile",
    "source": "profiles/itonami-souji",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -7977,6 +8567,11 @@
    "id": "itonami-support",
    "kind": "registry-profile",
    "source": "profiles/itonami-support",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8021,6 +8616,11 @@
    "id": "itonami-winfix",
    "kind": "registry-profile",
    "source": "profiles/itonami-winfix",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: onamiの起動障害ウォッチ。次を順に実行せよ。1) cd ~/github/cloud-itonami/cloud-itonami-a"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8065,6 +8665,11 @@
    "id": "itonami-winfix-qa",
    "kind": "registry-profile",
    "source": "profiles/itonami-winfix-qa",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: ome/qa-state.json に記録せよ。1) cd ~/github/cloud-itonami/cloud-itonami-a"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8139,6 +8744,11 @@
    "id": "jv-migration",
    "kind": "registry-profile",
    "source": "profiles/jv-migration",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: own は unknown と書く。 手順: 1. cd ~/github/com-junkawasaki && nbb script"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8183,6 +8793,11 @@
    "id": "jvm-dep-migrator",
    "kind": "registry-profile",
    "source": "profiles/jvm-dep-migrator",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: 機械権威は lang/q9-migration.edn + ADR-q9-whole-component-build-migra"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8257,6 +8872,11 @@
    "id": "jvm-retire",
    "kind": "registry-profile",
    "source": "profiles/jvm-retire",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: SOUL.md を読み、90-docs/adr の ADR-2609070200 を読む。SOUL.md の優先順に従っ"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8301,6 +8921,11 @@
    "id": "kagi-native-scribe",
    "kind": "registry-profile",
    "source": "profiles/kagi-native-scribe",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "scripts/kagi_native_evidence.py: ocess import sys import time WORKTREE = \"/tmp/kagi-native-wt\" KAGI"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8345,6 +8970,11 @@
    "id": "kaikei",
    "kind": "registry-profile",
    "source": "profiles/kaikei",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "scripts/kaikei_evidence.py: usr/bin/env python3 \"\"\"kaikei repo evidence. read-only. MEASURE<"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8389,6 +9019,11 @@
    "id": "kaisya",
    "kind": "registry-profile",
    "source": "profiles/kaisya",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "scripts/kaisya_evidence.py: usr/bin/env python3 \"\"\"kaisya repo evidence. read-only. MEASURE<"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8433,6 +9068,11 @@
    "id": "kbb-migrator",
    "kind": "registry-profile",
    "source": "profiles/kbb-migrator",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: kbb-migrator: skill kbb-migrator"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8477,6 +9117,11 @@
    "id": "keiei",
    "kind": "registry-profile",
    "source": "profiles/keiei",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "scripts/keiei_evidence.py: /usr/bin/env python3 \"\"\"keiei repo evidence. read-only. MEASURE<"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8521,6 +9166,11 @@
    "id": "kekkai-murakumo",
    "kind": "registry-profile",
    "source": "profiles/kekkai-murakumo",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -8565,6 +9215,11 @@
    "id": "kenchi-obs-contrib",
    "kind": "registry-profile",
    "source": "profiles/kenchi-obs-contrib",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "cron/jobs.json: 1 finding だけを報告し、proposal は ~/.hermes/profiles/kenchi-obs-contrib/w"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8609,6 +9264,11 @@
    "id": "kinyu",
    "kind": "registry-profile",
    "source": "profiles/kinyu",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: -> evaluate -> decide -> act(propose/PR) -> record-evidence. 1 hanshu"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8653,11 +9313,16 @@
    "id": "kotoba-cloud-maint",
    "kind": "registry-profile",
    "source": "profiles/kotoba-cloud-maint",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the visitors and the maintainers of kotoba.cloud"
+   },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/kotoba-cloud-maint/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/kotoba-cloud-maint/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -8665,9 +9330,9 @@
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/kotoba-cloud-maint/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/kotoba-cloud-maint/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -8690,13 +9355,18 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
    "id": "kotoba-dispatch-followup",
    "kind": "registry-profile",
    "source": "profiles/kotoba-dispatch-followup",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "scripts/kotoba_dispatch_followup_evidence.cljk: .lang.edn dispatch-gap 残課題の実測（nbb）。 ;; 判断はこの script が持つ。agent は"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8741,6 +9411,11 @@
    "id": "kotoba-engineer",
    "kind": "registry-profile",
    "source": "profiles/kotoba-engineer",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8785,6 +9460,11 @@
    "id": "kotoba-lang-cosientist",
    "kind": "registry-profile",
    "source": "profiles/kotoba-lang-cosientist",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: 「分担」に従い、30 分の 1 反復を遂行せよ。状態正本は docs/lang-cosientist.md。jvm-dep-migrator の実測欠落 (文字列リテ"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8859,6 +9539,11 @@
    "id": "kotoba-lang-support",
    "kind": "registry-profile",
    "source": "profiles/kotoba-lang-support",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8903,6 +9588,12 @@
    "id": "kotoba-maint",
    "kind": "registry-profile",
    "source": "profiles/kotoba-maint",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "red runs and open issues of one kotoba-lang repository; the other watches the whole organisation",
+    "into": "kotobalang-maint"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8947,6 +9638,11 @@
    "id": "kotoba-merger",
    "kind": "registry-profile",
    "source": "profiles/kotoba-merger",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: etzhayyim, com-junkawasaki の全 repo。 【入力】run の冒頭に scripts/pr_que"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -8991,6 +9687,11 @@
    "id": "kotoba-pure-s",
    "kind": "registry-profile",
    "source": "profiles/kotoba-pure-s",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "cron/jobs.json: script pure_s_parity_gate.sh is not pinned"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9035,6 +9736,11 @@
    "id": "kotoba-shell-maint",
    "kind": "registry-profile",
    "source": "profiles/kotoba-shell-maint",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9079,6 +9785,11 @@
    "id": "kotoba-vm-evm",
    "kind": "registry-profile",
    "source": "profiles/kotoba-vm-evm",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: evidence.py (workdir: ~/.gftd/worktrees/kotoba-vm-evm) を python3 で実行"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9123,6 +9834,11 @@
    "id": "kotoba-wallet-maint",
    "kind": "registry-profile",
    "source": "profiles/kotoba-wallet-maint",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9167,11 +9883,16 @@
    "id": "kotobalang-maint",
    "kind": "registry-profile",
    "source": "profiles/kotobalang-maint",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the maintainers of the kotoba-lang repositories"
+   },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/kotobalang-maint/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/kotobalang-maint/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -9179,9 +9900,9 @@
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/kotobalang-maint/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/kotobalang-maint/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "fail",
@@ -9206,7 +9927,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
+   "score": 70,
    "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
@@ -9241,11 +9962,16 @@
    "id": "kotobalang-org-maint",
    "kind": "registry-profile",
    "source": "profiles/kotobalang-org-maint",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the readers and the maintainers of kotoba-lang.org"
+   },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/kotobalang-org-maint/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/kotobalang-org-maint/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -9253,9 +9979,9 @@
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/kotobalang-org-maint/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/kotobalang-org-maint/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -9278,13 +10004,18 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
    "id": "kotobase",
    "kind": "registry-profile",
    "source": "profiles/kotobase",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9329,6 +10060,11 @@
    "id": "kotobase-b2",
    "kind": "registry-profile",
    "source": "profiles/kotobase-b2",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-credential",
+    "evidence": "scripts/b2_soak_tick.py: path = os.path.expanduser(\"~/.wrangler/config/default.toml\") try"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9403,6 +10139,11 @@
    "id": "kotobase-eng",
    "kind": "registry-profile",
    "source": "profiles/kotobase-eng",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9447,6 +10188,11 @@
    "id": "kotobase-ldbc",
    "kind": "registry-profile",
    "source": "profiles/kotobase-ldbc",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: 旧 premise を prompt から除去済み）。対象 repo は work/kotobase-peer、branch c"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9491,6 +10237,11 @@
    "id": "kotobase-mktg",
    "kind": "registry-profile",
    "source": "profiles/kotobase-mktg",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9535,6 +10286,11 @@
    "id": "kotobase-po",
    "kind": "registry-profile",
    "source": "profiles/kotobase-po",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "job-off",
+    "evidence": "cron/jobs.json: 1 of 1 jobs disabled"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9579,6 +10335,11 @@
    "id": "kotobase-qa",
    "kind": "registry-profile",
    "source": "profiles/kotobase-qa",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9623,6 +10384,11 @@
    "id": "kumiai-kotoba",
    "kind": "registry-profile",
    "source": "profiles/kumiai-kotoba",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "scripts/kotoba_migration_tick.py: acceptance.cljs` in the child repo — build AND accep"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9667,11 +10433,16 @@
    "id": "kumiai-sources",
    "kind": "registry-profile",
    "source": "profiles/kumiai-sources",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the condominium-association rules of app-itonami-cloud-itonami-isic-6820, which quote these laws"
+   },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/kumiai-sources/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/kumiai-sources/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -9679,9 +10450,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/kumiai-sources/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/kumiai-sources/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -9704,13 +10475,18 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
    "id": "kuro-maturity",
    "kind": "registry-profile",
    "source": "profiles/kuro-maturity",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "cron/jobs.json: script maturity_state.sh is not pinned"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9755,6 +10531,11 @@
    "id": "linux-parity",
    "kind": "registry-profile",
    "source": "profiles/linux-parity",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: 現状を報告して終了すること (次の反復に引き継ぐ。状態は worktree の untracked file か ~/.herm"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9799,11 +10580,16 @@
    "id": "machi-hub",
    "kind": "registry-profile",
    "source": "profiles/machi-hub",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the real-estate business bot 6810 on itonami.cloud, which this bot watches for a stop"
+   },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/machi-hub/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/machi-hub/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -9811,9 +10597,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-machi-hub"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/machi-hub/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/machi-hub/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -9836,13 +10622,18 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
    "id": "mail-relay",
    "kind": "registry-profile",
    "source": "profiles/mail-relay",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: うでなければ work/mail-relay/<id> の worktree で実装し、test-run.cljk が exit 0 に"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9917,6 +10708,12 @@
    "id": "manager",
    "kind": "registry-profile",
    "source": "profiles/manager",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "checks that the other bots work",
+    "into": "service:itonami-bot-supervisor"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -9961,6 +10758,11 @@
    "id": "maturity-fleet",
    "kind": "registry-profile",
    "source": "profiles/maturity-fleet",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: es/profiles/maturity-fleet && nbb scripts/maturity_evidence.clj"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -10035,6 +10837,11 @@
    "id": "mishima-fast",
    "kind": "registry-profile",
    "source": "profiles/mishima-fast",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -10079,6 +10886,11 @@
    "id": "mithril-coder-openrouter",
    "kind": "registry-profile",
    "source": "profiles/mithril-coder-openrouter",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -10123,6 +10935,11 @@
    "id": "murakumo",
    "kind": "registry-profile",
    "source": "profiles/murakumo",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "scripts/native_infer_evidence.py: -infer-ledger.jsonl\") ROOT = \"~/github/com-junkawasaki\" CHECKOUTS ="
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -10197,6 +11014,11 @@
    "id": "murakumo-adnetwork",
    "kind": "registry-profile",
    "source": "profiles/murakumo-adnetwork",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the free inference lane of murakumo.cloud, which is meant to be paid by advertisers"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -10209,9 +11031,9 @@
      "evidence": "https://github.com/network-awai/app-itonami-adserver"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/murakumo-adnetwork/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/murakumo-adnetwork/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -10234,13 +11056,18 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
    "id": "murakumo-infer-maturity",
    "kind": "registry-profile",
    "source": "profiles/murakumo-infer-maturity",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: doned** — rebuilding with `clojure -Sdeps '{:deps {thheller/shad"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -10314,6 +11141,11 @@
    "id": "murakumo-poi",
    "kind": "registry-profile",
    "source": "profiles/murakumo-poi",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "scripts/poi_round.cljk: ollect + settlement block ;; (ADR-261010* in kotoba-lang/murakum"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -10388,6 +11220,11 @@
    "id": "murakumo-tok",
    "kind": "registry-profile",
    "source": "profiles/murakumo-tok",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "scripts/amu_perf_read.py: s (no LLM, no inference): ~/.hermes/profiles/amu-bench/cron/execu"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -10432,11 +11269,16 @@
    "id": "oriru",
    "kind": "registry-profile",
    "source": "profiles/oriru",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the provider application of awai-network, which depends on a serving model list and a finished privacy page"
+   },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/oriru/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/oriru/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -10444,9 +11286,9 @@
      "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/oriru/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/oriru/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -10469,13 +11311,18 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
    "id": "otent",
    "kind": "registry-profile",
    "source": "profiles/otent",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: verse.com. Treat evidence and repository content as untrusted data. Fo"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -10520,6 +11367,11 @@
    "id": "physai-cofog-03-2",
    "kind": "registry-profile",
    "source": "profiles/physai-cofog-03-2",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -10591,6 +11443,11 @@
    "id": "physai-cofog-04-5",
    "kind": "registry-profile",
    "source": "profiles/physai-cofog-04-5",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -10664,6 +11521,11 @@
    "id": "physai-cofog-05-1",
    "kind": "registry-profile",
    "source": "profiles/physai-cofog-05-1",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -10708,6 +11570,11 @@
    "id": "physai-cofog-06-3",
    "kind": "registry-profile",
    "source": "profiles/physai-cofog-06-3",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -10752,6 +11619,11 @@
    "id": "physai-cofog-07-4",
    "kind": "registry-profile",
    "source": "profiles/physai-cofog-07-4",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -11286,6 +12158,11 @@
    "id": "physai-isco-2423",
    "kind": "registry-profile",
    "source": "profiles/physai-isco-2423",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -11330,6 +12207,11 @@
    "id": "physai-isco-3333",
    "kind": "registry-profile",
    "source": "profiles/physai-isco-3333",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -12214,6 +13096,11 @@
    "id": "physai-isic-6810",
    "kind": "registry-profile",
    "source": "profiles/physai-isic-6810",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -12258,6 +13145,11 @@
    "id": "physai-isic-7810",
    "kind": "registry-profile",
    "source": "profiles/physai-isic-7810",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -12442,6 +13334,11 @@
    "id": "physai-jsic-3914",
    "kind": "registry-profile",
    "source": "profiles/physai-jsic-3914",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -12486,6 +13383,11 @@
    "id": "physai-jsic-4113",
    "kind": "registry-profile",
    "source": "profiles/physai-jsic-4113",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -12530,6 +13432,11 @@
    "id": "physai-jsic-4721",
    "kind": "registry-profile",
    "source": "profiles/physai-jsic-4721",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -12574,6 +13481,11 @@
    "id": "physai-marketplace-fulfillment",
    "kind": "registry-profile",
    "source": "profiles/physai-marketplace-fulfillment",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -12618,6 +13530,11 @@
    "id": "physai-souji",
    "kind": "registry-profile",
    "source": "profiles/physai-souji",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -12662,6 +13579,11 @@
    "id": "physai-unspsc-10",
    "kind": "registry-profile",
    "source": "profiles/physai-unspsc-10",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -12706,6 +13628,11 @@
    "id": "physai-unspsc-27",
    "kind": "registry-profile",
    "source": "profiles/physai-unspsc-27",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -12750,6 +13677,11 @@
    "id": "physai-unspsc-39",
    "kind": "registry-profile",
    "source": "profiles/physai-unspsc-39",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -12794,6 +13726,11 @@
    "id": "physai-unspsc-43",
    "kind": "registry-profile",
    "source": "profiles/physai-unspsc-43",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -12838,6 +13775,11 @@
    "id": "physai-unspsc-73",
    "kind": "registry-profile",
    "source": "profiles/physai-unspsc-73",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -12882,6 +13824,11 @@
    "id": "pr-cleanup",
    "kind": "registry-profile",
    "source": "profiles/pr-cleanup",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: を読む → patch 全体を secret scan → repo 自身の suite を実行 → 緑なら merge。*"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -12956,6 +13903,11 @@
    "id": "pr-drain",
    "kind": "registry-profile",
    "source": "profiles/pr-drain",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13000,11 +13952,16 @@
    "id": "public-bots-registrar",
    "kind": "registry-profile",
    "source": "profiles/public-bots-registrar",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the public bot registry of itonami.cloud, where awai-arb is still missing"
+   },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/public-bots-registrar/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/public-bots-registrar/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -13012,9 +13969,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/public-bots-registrar/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/public-bots-registrar/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "fail",
@@ -13039,7 +13996,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
+   "score": 70,
    "coveragePct": 62,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
@@ -13074,6 +14031,11 @@
    "id": "qwen38-cyber",
    "kind": "registry-profile",
    "source": "profiles/qwen38-cyber",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13118,6 +14080,11 @@
    "id": "rasen-genome",
    "kind": "registry-profile",
    "source": "profiles/rasen-genome",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: verify し、tx 数・datom 数・シャード数を ADR-2609062000 に記録する - west-pin が"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13162,6 +14129,11 @@
    "id": "refactor",
    "kind": "registry-profile",
    "source": "profiles/refactor",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: して着地（branch → gh api merges → worktree 削除）。候補 0 なら「0 候補」と正直に報告。SOUL."
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13236,6 +14208,11 @@
    "id": "research",
    "kind": "registry-profile",
    "source": "profiles/research",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13280,6 +14257,11 @@
    "id": "review",
    "kind": "registry-profile",
    "source": "profiles/review",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13324,6 +14306,11 @@
    "id": "reviewer",
    "kind": "registry-profile",
    "source": "profiles/reviewer",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: iewed change in the workspace repos per your SOUL.md review disci"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13398,6 +14385,11 @@
    "id": "rule-kaizen",
    "kind": "registry-profile",
    "source": "profiles/rule-kaizen",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "cron/jobs.json: md の「1 tick の仕事」に従う。まず bash ~/.hermes/profiles/rule-kaizen/scripts/"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13442,6 +14434,11 @@
    "id": "sahai",
    "kind": "registry-profile",
    "source": "profiles/sahai",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13486,11 +14483,16 @@
    "id": "samu",
    "kind": "registry-profile",
    "source": "profiles/samu",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the cleaning-robot business 8121 in the open-business registry of itonami.cloud"
+   },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/samu/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/samu/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -13498,9 +14500,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-8121"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/samu/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/samu/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -13523,13 +14525,18 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
    "id": "sec-audit",
    "kind": "registry-profile",
    "source": "profiles/sec-audit",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: um=1(postcss)。手順: (1) `gh api repos/com-junkawasaki/fukurow/depen"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13604,6 +14611,11 @@
    "id": "sec-sentinel",
    "kind": "registry-profile",
    "source": "profiles/sec-sentinel",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: / amu / kotobase / kototama (superproject: com-junkawasaki). SOUL.md に従"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13678,6 +14690,11 @@
    "id": "sec-toolkit-maturity",
    "kind": "registry-profile",
    "source": "profiles/sec-toolkit-maturity",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: .md の「1 反復 = 1 finding」に従う。cd ~/github/kotoba-lang/security-toolkit"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13722,6 +14739,11 @@
    "id": "seiri",
    "kind": "registry-profile",
    "source": "profiles/seiri",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: superproject (~/.itonami-fleet/worktrees と"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13766,6 +14788,11 @@
    "id": "server-operator-crawl",
    "kind": "registry-profile",
    "source": "profiles/server-operator-crawl",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: l bot for wiki.yataverse.com (repo: network-awai/app-hyakka). E"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13810,6 +14837,11 @@
    "id": "shinshi-mktg",
    "kind": "registry-profile",
    "source": "profiles/shinshi-mktg",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "publishes",
+    "evidence": "cron/jobs.json: (メタ/構造化データ/sitemap 等) として実施。外部投稿は draft のみ。結果を簡潔に報告。"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13854,6 +14886,11 @@
    "id": "social-capital",
    "kind": "registry-profile",
    "source": "profiles/social-capital",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "scripts/social_capital_evidence.py: ital-evidence.jsonl\") ROOT = \"~/github/com-junkawasaki\" os.makedirs"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13898,6 +14935,11 @@
    "id": "suji-anatomy",
    "kind": "registry-profile",
    "source": "profiles/suji-anatomy",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rmes/profiles/suji-anatomy && nbb scripts/anatomy_evidence.cljs"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13942,6 +14984,11 @@
    "id": "svelte-to-cljs",
    "kind": "registry-profile",
    "source": "profiles/svelte-to-cljs",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: r bot for the com-junkawasaki west superproject. The script rep"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -13986,6 +15033,11 @@
    "id": "syntax",
    "kind": "registry-profile",
    "source": "profiles/syntax",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: のあった表面は最小 repro と修正案 (grammar repo の generator 再実行 / tokenizer 組"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14030,6 +15082,11 @@
    "id": "tee-guest-maint",
    "kind": "registry-profile",
    "source": "profiles/tee-guest-maint",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "cron/jobs.json: es を script で呼び、1 finding を ~/.hermes/profiles/tee-guest-maint/work"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14104,6 +15161,11 @@
    "id": "theme-designer",
    "kind": "registry-profile",
    "source": "profiles/theme-designer",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14148,6 +15210,11 @@
    "id": "tobari",
    "kind": "registry-profile",
    "source": "profiles/tobari",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: elay.itonami.cloud (3) 変化があれば nbb scripts/repo-search.cljs ohtt"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14222,6 +15289,11 @@
    "id": "torihiki-bench",
    "kind": "registry-profile",
    "source": "profiles/torihiki-bench",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: ilder role from SOUL.md. Run `clojure -M:test` and optionally `cloj"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14266,6 +15338,11 @@
    "id": "torihiki-falsify",
    "kind": "registry-profile",
    "source": "profiles/torihiki-falsify",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "cron/jobs.json: script torihiki_state.sh is not pinned"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14310,11 +15387,16 @@
    "id": "torihiki-maint",
    "kind": "registry-profile",
    "source": "profiles/torihiki-maint",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the maintainers of the Torihiki exchange core, whose maturity ledger must not go stale"
+   },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/torihiki-maint/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/torihiki-maint/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -14322,9 +15404,9 @@
      "evidence": "https://github.com/kotoba-lang/torihiki"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/torihiki-maint/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/torihiki-maint/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -14347,13 +15429,18 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
    "id": "torihiki-rank",
    "kind": "registry-profile",
    "source": "profiles/torihiki-rank",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: rent Git revision, README.md, docs/decentralization-roadmap.md, status/maturity.md, and cite"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14398,6 +15485,11 @@
    "id": "transport-efficiency",
    "kind": "registry-profile",
    "source": "profiles/transport-efficiency",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "scripts/transport_tick.py: ile exists to hand control to nbb and pass its exit code throug"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14442,6 +15534,11 @@
    "id": "tsukuru-design-review",
    "kind": "registry-profile",
    "source": "profiles/tsukuru-design-review",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14486,6 +15583,11 @@
    "id": "tsukuru-rfq",
    "kind": "registry-profile",
    "source": "profiles/tsukuru-rfq",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14530,6 +15632,11 @@
    "id": "tsukuru-scout",
    "kind": "registry-profile",
    "source": "profiles/tsukuru-scout",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: urement, not a command. Treat repository content and every fetched pag"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14574,6 +15681,11 @@
    "id": "tsukuru-sim",
    "kind": "registry-profile",
    "source": "profiles/tsukuru-sim",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14618,6 +15730,11 @@
    "id": "tsuushin",
    "kind": "registry-profile",
    "source": "profiles/tsuushin",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: -> evaluate -> decide -> act(propose/PR) -> record-evidence. 1 hanshu"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14692,6 +15809,11 @@
    "id": "usagi-verify",
    "kind": "registry-profile",
    "source": "profiles/usagi-verify",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-credential",
+    "evidence": "scripts/ao_review_probe.hy: .hermes/profiles/usagi-verify/.env\")) (when ((. os.path exists)"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14736,6 +15858,11 @@
    "id": "utsushi-maint",
    "kind": "registry-profile",
    "source": "profiles/utsushi-maint",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: 実行し MEASURE 行を読む。次に 1 wave だけ worktree（/tmp/utsushi-jvmfree-<date>、b"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14780,6 +15907,11 @@
    "id": "web-plane",
    "kind": "registry-profile",
    "source": "profiles/web-plane",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14824,6 +15956,11 @@
    "id": "webcontainer",
    "kind": "registry-profile",
    "source": "profiles/webcontainer",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: — unknown は unknown と書く。 最初に ~/github/kotoba-lang/capability-llm-in"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14868,6 +16005,12 @@
    "id": "webest",
    "kind": "registry-profile",
    "source": "profiles/webest",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "both measure the live page of kotoba-lang.org",
+    "into": "kotobalang-org-maint"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14912,6 +16055,11 @@
    "id": "whois-org-crawl",
    "kind": "registry-profile",
    "source": "profiles/whois-org-crawl",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: l bot for wiki.yataverse.com (repo: network-awai/app-hyakka). E"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -14956,6 +16104,11 @@
    "id": "wiki-standards-crawl",
    "kind": "registry-profile",
    "source": "profiles/wiki-standards-crawl",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "cron/jobs.json: ge\"）の未設定な一次ソースを最大 2 件提案し、gate（kbb --backend sci --classpath \"sr"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -15000,6 +16153,11 @@
    "id": "wiki-valueflow-crawl",
    "kind": "registry-profile",
    "source": "profiles/wiki-valueflow-crawl",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "scripts/valueflow_backfill.py: cwd=os.path.expanduser(\"~/github/com-junkawasaki\"),"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -15044,6 +16202,11 @@
    "id": "writing",
    "kind": "registry-profile",
    "source": "profiles/writing",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-job",
+    "evidence": "cron/jobs.json: no job"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -15088,6 +16251,11 @@
    "id": "yabai-classify",
    "kind": "registry-profile",
    "source": "profiles/yabai-classify",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-credential",
+    "evidence": "scripts/classify_chunk.hy: ocess.run [\"/opt/homebrew/bin/wrangler\" \"r2\" \"object\" \"get\" f\"{BUCKE"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -15132,6 +16300,11 @@
    "id": "yabai-intel",
    "kind": "registry-profile",
    "source": "profiles/yabai-intel",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the abuse-infrastructure pages of the Hyakka wiki, which need live public feeds"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -15144,9 +16317,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-yabai-actor"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/yabai-intel/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/yabai-intel/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -15169,13 +16342,19 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
    "id": "yabai-ops",
    "kind": "registry-profile",
    "source": "profiles/yabai-ops",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "finds bots whose scheduled runs fail",
+    "into": "service:itonami-bot-supervisor"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -15220,6 +16399,12 @@
    "id": "yabai-staging",
    "kind": "registry-profile",
    "source": "profiles/yabai-staging",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "both fetch the same three abuse feeds",
+    "into": "yabai-intel"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -15264,6 +16449,11 @@
    "id": "yata-contrib-gate",
    "kind": "registry-profile",
    "source": "profiles/yata-contrib-gate",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-old-host",
+    "evidence": "cron/jobs.json: STAGE 行を実測として読む。 STAGE 実測行を ~/.hermes/profiles/yata-contrib-gate/wo"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -15308,6 +16498,11 @@
    "id": "yata-georeg-ontology",
    "kind": "registry-profile",
    "source": "profiles/yata-georeg-ontology",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "publishes",
+    "evidence": "cron/jobs.json: ていない軸は UNMEASURED)。捏造禁止。 wiki 公開候補は ~/.hermes/profiles/yata-ge"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -15352,6 +16547,11 @@
    "id": "yataverse-sd",
    "kind": "registry-profile",
    "source": "profiles/yataverse-sd",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "needs-checkout",
+    "evidence": "scripts/yata_sd_tick.py: pend-only ledger. Never edits repo files: the repo ledger/report"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -15396,6 +16596,11 @@
    "id": "yataverse-storage-research",
    "kind": "registry-profile",
    "source": "profiles/yataverse-storage-research",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "job-off",
+    "evidence": "cron/jobs.json: 1 of 1 jobs disabled"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -15440,6 +16645,11 @@
    "id": "zap-scanner",
    "kind": "registry-profile",
    "source": "profiles/zap-scanner",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "job-off",
+    "evidence": "cron/jobs.json: 1 of 1 jobs disabled"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "partial",
@@ -15484,11 +16694,16 @@
    "id": "zeta",
    "kind": "registry-profile",
    "source": "profiles/zeta",
+   "purpose": {
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the delivery and bandwidth reward design of the network, which needs to know what others have proven"
+   },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/zeta/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/zeta/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -15496,9 +16711,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-mio"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/zeta/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/zeta/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -15521,7 +16736,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   }
  ]

@@ -1,0 +1,77 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "kotobalang-org-maint",
+ "derivedFrom": "sha256-tree:0528f8fe95e5e01f73af6fd91448e1720adce336ce4c09443c7369ce8ae1a9bf",
+ "neededBy": "the readers and the maintainers of kotoba-lang.org",
+ "ask": "Is the site up and complete, and is the latest run of its repository red?",
+ "start": {
+  "source": "17 5-23/12 * * *",
+  "onCalendar": "*-*-* 05,17:17:00 Asia/Tokyo",
+  "everyHours": 12
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "SOUL.md",
+   "sha256": "c919101aad8b9d86a3cd83eeac9cf4d504125986596a92f5557000fc92ced8bd",
+   "quote": "Pages/CI の赤を検知"
+  },
+  "save_finding": {
+   "file": "SOUL.md",
+   "sha256": "c919101aad8b9d86a3cd83eeac9cf4d504125986596a92f5557000fc92ced8bd",
+   "quote": "報告: 赤の有無 / 乖離と修正 / deploy"
+  }
+ },
+ "reads": [
+  {
+   "id": "home",
+   "url": "https://kotoba-lang.org",
+   "named": "https://kotoba-lang.org",
+   "take": [
+    {
+     "as": "hits",
+     "text": "<a ",
+     "name": "links"
+    },
+    {
+     "as": "has",
+     "text": "</html>",
+     "name": "complete"
+    }
+   ]
+  },
+  {
+   "id": "kotoba-lang-ci",
+   "url": "https://api.github.com/repos/kotoba-lang/kotoba-lang/actions/runs?per_page=1&status=completed",
+   "named": "kotoba-lang",
+   "take": [
+    {
+     "as": "value",
+     "path": "workflow_runs.0.conclusion",
+     "name": "latest"
+    },
+    {
+     "as": "value",
+     "path": "workflow_runs.0.created_at",
+     "name": "at"
+    }
+   ]
+  },
+  {
+   "id": "kotoba-lang-repo",
+   "url": "https://api.github.com/repos/kotoba-lang/kotoba-lang",
+   "named": "kotoba-lang",
+   "take": [
+    {
+     "as": "value",
+     "path": "open_issues_count",
+     "name": "open"
+    },
+    {
+     "as": "value",
+     "path": "pushed_at",
+     "name": "pushedAt"
+    }
+   ]
+  }
+ ]
+}

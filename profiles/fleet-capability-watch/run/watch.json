@@ -1,0 +1,103 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "fleet-capability-watch",
+ "derivedFrom": "sha256-tree:7abd81cc58340324e427dc7b5bc1edbe20522dd39cf2d218541bfffc801fb434",
+ "neededBy": "the operators of api.murakumo.cloud, who choose which models the fleet serves",
+ "ask": "Did a model appear, vanish or change its state on the gateway, or did a candidate become unavailable? Downloads are a trend, not a finding.",
+ "start": {
+  "source": "13 */6 * * *",
+  "onCalendar": "*-*-* 00/6:13:00 Asia/Tokyo",
+  "everyHours": 6
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "SOUL.md",
+   "sha256": "f93490fb8d0589a3a65472102293d7d18de725a38b0274b799d6765459f7b95b",
+   "quote": "A serving-state change on the murakumo gateway faces"
+  },
+  "save_finding": {
+   "file": "SOUL.md",
+   "sha256": "f93490fb8d0589a3a65472102293d7d18de725a38b0274b799d6765459f7b95b",
+   "quote": "report at most 2 findings"
+  }
+ },
+ "reads": [
+  {
+   "id": "gateway",
+   "url": "https://api.murakumo.cloud/v1/models",
+   "named": "/v1/models",
+   "take": [
+    {
+     "as": "count",
+     "path": "data",
+     "name": "models"
+    },
+    {
+     "as": "hits",
+     "text": "\"is_ready\":false",
+     "name": "notReady"
+    }
+   ]
+  },
+  {
+   "id": "catalog",
+   "url": "https://api.murakumo.cloud/infer/models",
+   "named": "/infer/models",
+   "take": [
+    {
+     "as": "hits",
+     "text": "\"id\":",
+     "name": "entries"
+    }
+   ]
+  },
+  {
+   "id": "holo",
+   "url": "https://huggingface.co/api/models/Hcompany/Holo-3.1-35B-A3B-GGUF",
+   "named": "Hcompany/Holo-3.1-35B-A3B-GGUF",
+   "take": [
+    {
+     "as": "value",
+     "path": "downloads",
+     "name": "downloads"
+    }
+   ]
+  },
+  {
+   "id": "ui-mate",
+   "url": "https://huggingface.co/api/models/bartowski/tencent_UI-Mate-27B-GGUF",
+   "named": "bartowski/tencent_UI-Mate-27B-GGUF",
+   "take": [
+    {
+     "as": "value",
+     "path": "downloads",
+     "name": "downloads"
+    }
+   ]
+  },
+  {
+   "id": "z-image",
+   "url": "https://huggingface.co/api/models/Tongyi-MAI/Z-Image-Turbo",
+   "named": "Tongyi-MAI/Z-Image-Turbo",
+   "take": [
+    {
+     "as": "value",
+     "path": "downloads",
+     "name": "downloads"
+    }
+   ]
+  },
+  {
+   "id": "wan22",
+   "url": "https://huggingface.co/api/models/QuantStack/Wan2.2-TI2V-5B-GGUF",
+   "named": "QuantStack/Wan2.2-TI2V-5B-GGUF",
+   "take": [
+    {
+     "as": "value",
+     "path": "downloads",
+     "name": "downloads"
+    }
+   ]
+  }
+ ]
+}

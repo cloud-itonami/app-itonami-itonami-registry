@@ -135,6 +135,9 @@ function build(manifests: readonly PinnedManifest[], opt: Record<"goals" | "runs
       }));
     }
   }
+  // Purposes come from scripts/bot-purpose.mts; run it after this when a pin changed.
+  const purposes = new Map((read(OUT) as BotRecords).records.map((r) => [r.id, r.purpose]));
+  for (const [i, r] of records.entries()) { const purpose = purposes.get(r.id); if (purpose) records[i] = { ...r, purpose }; }
   records.sort((a, b) => (a.id < b.id ? -1 : 1));
   return {
     schemaVersion: BOT_RECORDS_SCHEMA, observedAt,
@@ -148,11 +151,11 @@ const { values } = parseArgs({ options: {
   timers: { type: "string" }, sources: { type: "string" }, "observed-at": { type: "string" },
 } });
 const manifests: PinnedManifest[] = readdirSync(join(ROOT, "profiles")).sort()
-  .filter((id) => existsSync(join(ROOT, "profiles", id, "manifest.json"))).map((id) => read(join(ROOT, "profiles", id, "manifest.json")));
+  .filter((id) => existsSync(join(ROOT, "profiles", id, "manifest.json"))).map((id) => ({ ...read(join(ROOT, "profiles", id, "manifest.json")), generatedRun: existsSync(join(ROOT, "profiles", id, "run")) }));
 if (!values.check) {
   for (const k of ["goals", "runs", "dots", "timers", "sources", "observed-at"] as const) if (!values[k]) throw new Error(`--${k} is required`);
   writeFileSync(OUT, JSON.stringify(build(manifests, values as never), null, 1) + "\n");
 }
 const doc: BotRecords = read(OUT);
 validateBotRecords(doc, manifests);
-console.log(JSON.stringify({ observedAt: doc.observedAt, bots: doc.summary.bots, goals: doc.summary.goals }));
+console.log(JSON.stringify({ observedAt: doc.observedAt, bots: doc.summary.bots, purposes: doc.summary.purposes, goals: doc.summary.goals }));

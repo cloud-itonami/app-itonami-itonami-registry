@@ -1,0 +1,55 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "kotoba-cloud-maint",
+ "derivedFrom": "sha256-tree:aaccadb57423b16a423ae62b91c1087582aa337f68e6d98b05d55494dda08d9c",
+ "neededBy": "the visitors and the maintainers of kotoba.cloud",
+ "ask": "Is the site up, does an unknown page answer as not found, and did the page change?",
+ "start": {
+  "source": "38 */6 * * *",
+  "onCalendar": "*-*-* 00/6:38:00 Asia/Tokyo",
+  "everyHours": 6
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "cron/jobs.json",
+   "sha256": "1a0d65cbd58635997087b0321c467bef859470280d93acbdd95a75951f77a664",
+   "quote": "https://kotoba.cloud の健全性確認"
+  },
+  "save_finding": {
+   "file": "cron/jobs.json",
+   "sha256": "1a0d65cbd58635997087b0321c467bef859470280d93acbdd95a75951f77a664",
+   "quote": "deploy/rollback は実行せず報告まで"
+  }
+ },
+ "reads": [
+  {
+   "id": "home",
+   "url": "https://kotoba.cloud",
+   "named": "https://kotoba.cloud",
+   "take": [
+    {
+     "as": "hits",
+     "text": "<a ",
+     "name": "links"
+    },
+    {
+     "as": "has",
+     "text": "</html>",
+     "name": "complete"
+    }
+   ]
+  },
+  {
+   "id": "missing-page",
+   "url": "https://kotoba.cloud/404-page",
+   "named": "/404-page",
+   "take": []
+  },
+  {
+   "id": "graph",
+   "url": "https://graph.kotoba.cloud",
+   "named": "https://kotoba.cloud",
+   "take": []
+  }
+ ]
+}

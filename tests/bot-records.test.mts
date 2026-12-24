@@ -7,7 +7,7 @@ import { fromManifest, lastRun, score, sourceFiles, summarize, validateBotRecord
 const ROOT = join(import.meta.dirname, "..");
 const read = (p: string) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 const manifests: PinnedManifest[] = readdirSync(join(ROOT, "profiles")).filter((id) => existsSync(join(ROOT, "profiles", id, "manifest.json")))
-  .map((id) => read(`profiles/${id}/manifest.json`));
+  .map((id) => ({ ...read(`profiles/${id}/manifest.json`), generatedRun: existsSync(join(ROOT, "profiles", id, "run")) }));
 const published = (): BotRecords => read("catalogs/bot-records.json");
 /** Changes one record and rebuilds what is derived, so only the rule under test can refuse it. */
 function edit(id: string, change: (r: any) => void): BotRecords {

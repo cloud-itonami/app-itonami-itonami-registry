@@ -1,0 +1,128 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "kotobalang-maint",
+ "derivedFrom": "sha256-tree:1300a7dc87339c352627006152b48bbd7b0aefc15f9828e15dc4bdefd04b7792",
+ "neededBy": "the maintainers of the kotoba-lang repositories",
+ "ask": "Which repository has a red latest run, and which one collects open issues without a push?",
+ "start": {
+  "source": "35 */6 * * *",
+  "onCalendar": "*-*-* 00/6:35:00 Asia/Tokyo",
+  "everyHours": 6
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "SOUL.md",
+   "sha256": "f1462f455ba375be622eb22a75d4ec59554900070629e794afe16ccc5d0992e2",
+   "quote": "`gh run list --repo kotoba-lang/<repo> --limit 1` を主要 repo"
+  },
+  "save_finding": {
+   "file": "SOUL.md",
+   "sha256": "f1462f455ba375be622eb22a75d4ec59554900070629e794afe16ccc5d0992e2",
+   "quote": "報告: 赤リスト / 健全性サマリ"
+  }
+ },
+ "reads": [
+  {
+   "id": "kotoba-ci",
+   "url": "https://api.github.com/repos/kotoba-lang/kotoba/actions/runs?per_page=1&status=completed",
+   "named": "kotoba",
+   "take": [
+    {
+     "as": "value",
+     "path": "workflow_runs.0.conclusion",
+     "name": "latest"
+    },
+    {
+     "as": "value",
+     "path": "workflow_runs.0.created_at",
+     "name": "at"
+    }
+   ]
+  },
+  {
+   "id": "kotoba-repo",
+   "url": "https://api.github.com/repos/kotoba-lang/kotoba",
+   "named": "kotoba",
+   "take": [
+    {
+     "as": "value",
+     "path": "open_issues_count",
+     "name": "open"
+    },
+    {
+     "as": "value",
+     "path": "pushed_at",
+     "name": "pushedAt"
+    }
+   ]
+  },
+  {
+   "id": "amu-ci",
+   "url": "https://api.github.com/repos/kotoba-lang/amu/actions/runs?per_page=1&status=completed",
+   "named": "amu",
+   "take": [
+    {
+     "as": "value",
+     "path": "workflow_runs.0.conclusion",
+     "name": "latest"
+    },
+    {
+     "as": "value",
+     "path": "workflow_runs.0.created_at",
+     "name": "at"
+    }
+   ]
+  },
+  {
+   "id": "amu-repo",
+   "url": "https://api.github.com/repos/kotoba-lang/amu",
+   "named": "amu",
+   "take": [
+    {
+     "as": "value",
+     "path": "open_issues_count",
+     "name": "open"
+    },
+    {
+     "as": "value",
+     "path": "pushed_at",
+     "name": "pushedAt"
+    }
+   ]
+  },
+  {
+   "id": "artifact-ci",
+   "url": "https://api.github.com/repos/kotoba-lang/artifact/actions/runs?per_page=1&status=completed",
+   "named": "artifact",
+   "take": [
+    {
+     "as": "value",
+     "path": "workflow_runs.0.conclusion",
+     "name": "latest"
+    },
+    {
+     "as": "value",
+     "path": "workflow_runs.0.created_at",
+     "name": "at"
+    }
+   ]
+  },
+  {
+   "id": "artifact-repo",
+   "url": "https://api.github.com/repos/kotoba-lang/artifact",
+   "named": "artifact",
+   "take": [
+    {
+     "as": "value",
+     "path": "open_issues_count",
+     "name": "open"
+    },
+    {
+     "as": "value",
+     "path": "pushed_at",
+     "name": "pushedAt"
+    }
+   ]
+  }
+ ]
+}
