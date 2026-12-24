@@ -19,3 +19,27 @@ candidate-reviews.json records the separately dated review of previously pending
 `bot-records.json` holds one record per bot: seven measured dimensions of its maturity and, where it has one, its goal (ADR 0021). It grants no authority and starts nothing. Check with `node scripts/bot-records.mts --check`.
 
 `repository-roles.json` lists every public repository of the cloud-itonami organization once, with the commit that was read, the files that decided (`markers`), the rule, the role and the owner's term of 2026-11-21: Itonami dapp, Awai app or neither. Private repositories are counted, not named. The rules are in `ontology/repository-role.mts`; a repository's name decides nothing, and what no rule recognises is `unresolved` with its issue. A role is not a release, a licence review or a qualification; that stays in `network-awai/cloud-itonami` `resources/itonami-dapp-qualification.v1.json`, whose class is repeated as `reviewed`. `node scripts/repository-roles.mts --check` works offline, `--compare` refuses gaps, duplicates and names that no longer exist, `--write` reads everything again (about 8 minutes). It replaces the role part of `apps.json`, `blueprints.json` and `actors.json`, which stay as observed on 2026-11-17.
+
+## When a pinned dataset source moves
+
+`scripts/build_municipality_knowledge.py` reads every file from the `archive` pin at the top of `datasets/municipality.json`:
+
+| Field | Meaning | Now |
+|---|---|---|
+| `archive.repository` | the repository that holds the files | this registry |
+| `archive.commit` | a 40-digit commit in which all files exist | the commit that carried them in (#100) |
+| `archive.path` | their directory; a file is at `<path>/<city id>/<file name>` | `skills/knowledge/municipal-ordinance-knowledge/references/municipality` |
+
+After moving the files:
+
+1. Merge the move first, then change the changed `archive` fields. `commit` must be on the default branch of `archive.repository`.
+2. Leave each entry's `repository`, `commit` and `sha256` as they are. They record where the data came from, and
+   `sources.json`, `inventory.json` and the skill's `sourceRefs` name the same commits. A `sha256` that no longer matches
+   means the content changed: that is new data, not a move.
+3. Try one city, which writes nothing: `python scripts/build_municipality_knowledge.py --check are-abu-dhabi`.
+4. Rebuild over the network, `python scripts/build_municipality_knowledge.py`, then from the local copies with
+   `--from-copies`. Both must exit 0 and leave `git status` with no change outside your edit.
+5. If the skill directory itself moved, also change `SK` in the script and in `tests/test_municipality_knowledge.py`.
+6. Run `python scripts/validate.py` and `python -m unittest tests.test_municipality_knowledge tests.test_dataset_catalog`.
+
+`scripts/build_dataset_catalog.py` leaves `municipality.json` alone, because its listing of the deleted repositories would be empty.

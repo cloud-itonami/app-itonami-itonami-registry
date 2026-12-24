@@ -9,6 +9,21 @@
     "observedOn": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
     "method": {"type": "string", "minLength": 1},
     "count": {"type": "integer", "minimum": 0},
+    "archive": {
+      "description": "Where the payload files are read now, when the entry repositories no longer serve them. A file is at <path>/<entry key>/<payload file name>. Entry repository and commit stay as provenance.",
+      "type": "object",
+      "required": ["repository", "commit", "path"],
+      "additionalProperties": false,
+      "properties": {
+        "repository": {"type": "string", "pattern": "^cloud-itonami/[A-Za-z0-9_.-]+$"},
+        "commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "path": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_][A-Za-z0-9_./-]*[A-Za-z0-9_]$",
+          "not": {"pattern": "(^|/)\\.\\.?(/|$)"}
+        }
+      }
+    },
     "entries": {
       "type": "array",
       "items": {
