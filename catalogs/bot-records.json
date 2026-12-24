@@ -1,7 +1,7 @@
 {
  "schemaVersion": "itonami.bot-records.v1",
  "observedAt": "2026-12-24T13:27:00Z",
- "note": "Measured state per bot; grants no authority and starts nothing. Source repositories read at 2026-12-24T13:40:45Z. Model and rules: ontology/bot-record.mts. How goals are tracked: docs/adr/0021-bot-records.md.",
+ "note": "Measured state per bot; grants no authority and starts nothing. Source repositories read at 2026-12-24T13:56:26Z. Model and rules: ontology/bot-record.mts. How goals are tracked: docs/adr/0021-bot-records.md.",
  "decision": "docs/evidence/awai-4687-bot-goal-tracking-decision.json",
  "summary": {
   "bots": {
@@ -192,7 +192,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotoba"
     },
     "authority": {
@@ -236,7 +236,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/network-awai/app-itonami-adserver"
     },
     "authority": {
@@ -280,7 +280,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/network-awai/app-itonami-adserver"
     },
     "authority": {
@@ -324,7 +324,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/network-awai/app-itonami-adserver"
     },
     "authority": {
@@ -368,7 +368,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/aiueos"
     },
     "authority": {
@@ -439,7 +439,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/aiueos"
     },
     "authority": {
@@ -512,7 +512,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
@@ -556,7 +556,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
@@ -600,7 +600,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
@@ -644,7 +644,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
@@ -718,7 +718,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
@@ -778,7 +778,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
@@ -822,7 +822,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
@@ -896,7 +896,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
@@ -1058,7 +1058,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-render"
     },
     "authority": {
@@ -1102,7 +1102,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-arbitrage"
     },
     "authority": {
@@ -1146,7 +1146,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/itonami-agent"
     },
     "authority": {
@@ -1264,7 +1264,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/network-awai/awai-os"
     },
     "authority": {
@@ -1308,7 +1308,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-bim"
     },
     "authority": {
@@ -1484,7 +1484,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/browser"
     },
     "authority": {
@@ -1528,7 +1528,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cad"
     },
     "authority": {
@@ -1572,7 +1572,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cad-registry"
     },
     "authority": {
@@ -1852,7 +1852,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -2013,7 +2013,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-wvme"
     },
     "authority": {
@@ -2084,7 +2084,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-loop-data-source"
     },
     "authority": {
@@ -2128,7 +2128,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-loop-data-source"
     },
     "authority": {
@@ -2202,7 +2202,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-loop-data-source"
     },
     "authority": {
@@ -4581,7 +4581,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-dougaka-actor"
     },
     "authority": {
@@ -4625,7 +4625,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-egov"
     },
     "authority": {
@@ -4669,7 +4669,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-egov"
     },
     "authority": {
@@ -4713,7 +4713,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-egov"
     },
     "authority": {
@@ -4757,7 +4757,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-dynamics"
     },
     "authority": {
@@ -5067,8 +5067,8 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
-     "evidence": "https://github.com/cloud-itonami/app-itonami-gameka"
+     "detail": "pinned commit readable in the public source repository",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-gameka-business"
     },
     "authority": {
      "status": "partial",
@@ -5155,7 +5155,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-giemon"
     },
     "authority": {
@@ -5199,7 +5199,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-giemon"
     },
     "authority": {
@@ -5243,7 +5243,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-giemon"
     },
     "authority": {
@@ -5287,7 +5287,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-giemon"
     },
     "authority": {
@@ -5331,7 +5331,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-giemon"
     },
     "authority": {
@@ -5449,7 +5449,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
@@ -5537,7 +5537,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
@@ -5581,7 +5581,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-hakobi"
     },
     "authority": {
@@ -5757,7 +5757,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-bpmn"
     },
     "authority": {
@@ -5801,7 +5801,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/inga"
     },
     "authority": {
@@ -5845,7 +5845,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -5889,7 +5889,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -5933,7 +5933,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kami-engine"
     },
     "authority": {
@@ -6021,7 +6021,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -6092,7 +6092,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-onion"
     },
     "authority": {
@@ -6136,7 +6136,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -6180,7 +6180,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -6224,7 +6224,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -6649,7 +6649,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -6693,7 +6693,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -6737,7 +6737,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -6781,7 +6781,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -6825,7 +6825,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -6869,7 +6869,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -6913,7 +6913,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -6957,7 +6957,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -7001,7 +7001,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -7045,7 +7045,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -7089,7 +7089,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -7133,7 +7133,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -7177,7 +7177,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -7221,7 +7221,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -7265,7 +7265,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -7309,7 +7309,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -7353,7 +7353,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -7397,7 +7397,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -7441,7 +7441,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -7485,7 +7485,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -7529,7 +7529,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-isic"
     },
     "authority": {
@@ -7573,7 +7573,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -7647,7 +7647,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -7721,7 +7721,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -7765,7 +7765,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -7809,7 +7809,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -7853,7 +7853,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -7897,7 +7897,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -7941,7 +7941,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-souji"
     },
     "authority": {
@@ -7985,7 +7985,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -8029,7 +8029,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -8073,7 +8073,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -8147,7 +8147,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotoba"
     },
     "authority": {
@@ -8191,7 +8191,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
@@ -8265,7 +8265,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
@@ -8309,7 +8309,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-kagi"
     },
     "authority": {
@@ -8353,7 +8353,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-kaikei"
     },
     "authority": {
@@ -8397,7 +8397,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-kaisya"
     },
     "authority": {
@@ -8441,7 +8441,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotoba"
     },
     "authority": {
@@ -8485,7 +8485,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-keiei"
     },
     "authority": {
@@ -8529,7 +8529,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-kekkai-node"
     },
     "authority": {
@@ -8573,7 +8573,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-kenchi"
     },
     "authority": {
@@ -8617,7 +8617,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-banking"
     },
     "authority": {
@@ -8661,7 +8661,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
@@ -8793,7 +8793,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
@@ -8867,7 +8867,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotoba-lang"
     },
     "authority": {
@@ -8911,7 +8911,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
@@ -8999,7 +8999,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotoba-lang"
     },
     "authority": {
@@ -9043,7 +9043,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-shell"
     },
     "authority": {
@@ -9131,7 +9131,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/network-awai/app-wallet"
     },
     "authority": {
@@ -9175,7 +9175,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
@@ -9249,7 +9249,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
@@ -9293,7 +9293,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
@@ -9337,7 +9337,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
@@ -9411,7 +9411,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
@@ -9455,7 +9455,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotobase-peer"
     },
     "authority": {
@@ -9499,7 +9499,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
@@ -9543,7 +9543,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
@@ -9587,7 +9587,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
@@ -9631,7 +9631,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820"
     },
     "authority": {
@@ -9675,7 +9675,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820"
     },
     "authority": {
@@ -9763,7 +9763,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/aiueos"
     },
     "authority": {
@@ -9807,7 +9807,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-machi-hub"
     },
     "authority": {
@@ -9851,7 +9851,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-mail-relay"
     },
     "authority": {
@@ -10043,7 +10043,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
@@ -10131,7 +10131,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
@@ -10205,7 +10205,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/network-awai/app-itonami-adserver"
     },
     "authority": {
@@ -10249,7 +10249,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
@@ -10322,7 +10322,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
@@ -10396,7 +10396,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
@@ -10440,7 +10440,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
@@ -10484,8 +10484,8 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
-     "evidence": "https://github.com/cloud-itonami/app-itonami-otent"
+     "detail": "pinned commit readable in the public source repository",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-otent-r2"
     },
     "authority": {
      "status": "partial",
@@ -10528,7 +10528,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-cofog-03.2"
     },
     "authority": {
@@ -10599,7 +10599,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-cofog-04.5"
     },
     "authority": {
@@ -10672,7 +10672,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-cofog-05.1"
     },
     "authority": {
@@ -10716,7 +10716,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-cofog-06.3"
     },
     "authority": {
@@ -10760,7 +10760,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-cofog-07.4"
     },
     "authority": {
@@ -11294,7 +11294,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isco-2423"
     },
     "authority": {
@@ -11338,7 +11338,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isco-3333"
     },
     "authority": {
@@ -12222,7 +12222,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6810"
     },
     "authority": {
@@ -12266,7 +12266,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-7810"
     },
     "authority": {
@@ -12450,7 +12450,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-jsic-3914"
     },
     "authority": {
@@ -12494,7 +12494,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-jsic-4113"
     },
     "authority": {
@@ -12538,7 +12538,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-jsic-4721"
     },
     "authority": {
@@ -12582,7 +12582,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-marketplace-fulfillment"
     },
     "authority": {
@@ -12626,7 +12626,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-souji"
     },
     "authority": {
@@ -12670,7 +12670,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-unspsc-10"
     },
     "authority": {
@@ -12714,7 +12714,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-unspsc-27"
     },
     "authority": {
@@ -12758,7 +12758,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-unspsc-39"
     },
     "authority": {
@@ -12802,7 +12802,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-unspsc-43"
     },
     "authority": {
@@ -12846,7 +12846,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-unspsc-73"
     },
     "authority": {
@@ -13008,7 +13008,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -13082,7 +13082,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
@@ -13126,7 +13126,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-rasen"
     },
     "authority": {
@@ -13170,7 +13170,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
@@ -13450,7 +13450,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/sahai"
     },
     "authority": {
@@ -13494,7 +13494,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-8121"
     },
     "authority": {
@@ -13538,7 +13538,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotoba"
     },
     "authority": {
@@ -13612,7 +13612,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotoba"
     },
     "authority": {
@@ -13686,7 +13686,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-security-toolkit"
     },
     "authority": {
@@ -13818,7 +13818,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-shinshi-growth"
     },
     "authority": {
@@ -13906,8 +13906,8 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
-     "evidence": "https://github.com/cloud-itonami/app-itonami-suji"
+     "detail": "pinned commit readable in the public source repository",
+     "evidence": "https://github.com/cloud-itonami/app-itonami-suji-instrument"
     },
     "authority": {
      "status": "partial",
@@ -13950,7 +13950,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami"
     },
     "authority": {
@@ -13994,7 +13994,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-grammar"
     },
     "authority": {
@@ -14038,7 +14038,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-vmm"
     },
     "authority": {
@@ -14156,7 +14156,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-mail-relay"
     },
     "authority": {
@@ -14230,7 +14230,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/torihiki"
     },
     "authority": {
@@ -14274,7 +14274,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/torihiki"
     },
     "authority": {
@@ -14318,7 +14318,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/torihiki"
     },
     "authority": {
@@ -14362,7 +14362,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/torihiki"
     },
     "authority": {
@@ -14406,7 +14406,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-4920"
     },
     "authority": {
@@ -14450,7 +14450,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-tsukuru"
     },
     "authority": {
@@ -14494,7 +14494,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-tsukuru"
     },
     "authority": {
@@ -14538,7 +14538,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-tsukuru-aozora"
     },
     "authority": {
@@ -14582,7 +14582,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-tsukuru"
     },
     "authority": {
@@ -14626,7 +14626,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-telecom"
     },
     "authority": {
@@ -14700,7 +14700,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-ao"
     },
     "authority": {
@@ -14744,7 +14744,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-utsushi"
     },
     "authority": {
@@ -14788,7 +14788,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
@@ -14876,7 +14876,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/kotoba-lang"
     },
     "authority": {
@@ -15008,7 +15008,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-ws-valueflo-algorithms"
     },
     "authority": {
@@ -15096,7 +15096,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-yabai-actor"
     },
     "authority": {
@@ -15140,7 +15140,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-yabai-actor"
     },
     "authority": {
@@ -15184,7 +15184,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-yabai-actor"
     },
     "authority": {
@@ -15228,7 +15228,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-yabai-actor"
     },
     "authority": {
@@ -15272,7 +15272,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-kenchi-identity"
     },
     "authority": {
@@ -15316,7 +15316,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-kenchi-identity"
     },
     "authority": {
@@ -15360,7 +15360,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-loop-system-dynamics"
     },
     "authority": {
@@ -15404,7 +15404,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/kotoba-lang/yataverse-distribution"
     },
     "authority": {
@@ -15492,7 +15492,7 @@
     },
     "sourceFiles": {
      "status": "pass",
-     "detail": "public source repository readable",
+     "detail": "pinned commit readable in the public source repository",
      "evidence": "https://github.com/cloud-itonami/app-itonami-mio"
     },
     "authority": {

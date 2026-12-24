@@ -40757,7 +40757,7 @@
       "registrations": []
     },
     {
-      "repository": "cloud-itonami/app-itonami-gameka",
+      "repository": "cloud-itonami/app-itonami-gameka-business",
       "defaultBranch": "main",
       "commit": "0ad8cc8d2c5e97903a02d851c7ff0cdc655684ef",
       "archived": false,
@@ -44930,7 +44930,7 @@
       "registrations": []
     },
     {
-      "repository": "cloud-itonami/app-itonami-otent",
+      "repository": "cloud-itonami/app-itonami-otent-r2",
       "defaultBranch": "main",
       "commit": "883ef73ec26f0c86f28b805e9b3576750022c3d8",
       "archived": false,
@@ -45958,7 +45958,7 @@
       "registrations": []
     },
     {
-      "repository": "cloud-itonami/app-itonami-suji",
+      "repository": "cloud-itonami/app-itonami-suji-instrument",
       "defaultBranch": "main",
       "commit": "3cde24cd3837e9c9146cd80bb270388b62ba4fc4",
       "archived": false,

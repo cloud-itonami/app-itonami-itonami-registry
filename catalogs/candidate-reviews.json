@@ -686,7 +686,7 @@
       "profilesModified": false
     },
     {
-      "repository": "cloud-itonami/app-itonami-suji",
+      "repository": "cloud-itonami/app-itonami-suji-instrument",
       "commit": "3cde24cd3837e9c9146cd80bb270388b62ba4fc4",
       "reviewedOn": "2026-10-11",
       "scope": "Current public default tree, root documentation, relevant native entrypoints/tool definitions and selected operational skill contracts; no exhaustive runtime or security qualification.",
@@ -696,12 +696,12 @@
         {
           "path": "README.md",
           "sha256": "4134163a14334d86b59f438e6b39a5f21ce7a0ef964d17071bc2e2c529e34f23",
-          "url": "https://github.com/cloud-itonami/app-itonami-suji/blob/3cde24cd3837e9c9146cd80bb270388b62ba4fc4/README.md"
+          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/3cde24cd3837e9c9146cd80bb270388b62ba4fc4/README.md"
         },
         {
           "path": "hermes/profiles/suji-anatomy/skills/suji-anatomy-tick/SKILL.md",
           "sha256": "0a9970df579282389016e8b4ea9dab9470bd29ba1d8642353d24a4939875a780",
-          "url": "https://github.com/cloud-itonami/app-itonami-suji/blob/3cde24cd3837e9c9146cd80bb270388b62ba4fc4/hermes/profiles/suji-anatomy/skills/suji-anatomy-tick/SKILL.md"
+          "url": "https://github.com/cloud-itonami/app-itonami-suji-instrument/blob/3cde24cd3837e9c9146cd80bb270388b62ba4fc4/hermes/profiles/suji-anatomy/skills/suji-anatomy-tick/SKILL.md"
         }
       ],
       "liveOperations": false,

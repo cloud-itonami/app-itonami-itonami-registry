@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1",
-  "generated": "2026-12-24T13:44:28.991343Z",
+  "generated": "2026-12-24T13:58:11.728530Z",
   "count": 1364,
   "entries": [
     {
@@ -229,14 +229,14 @@
       "version": "0.1.0",
       "description": "Review reproducible model measurements and selective regression-pin break evidence.",
       "author": "cloud-itonami",
-      "source": "https://github.com/cloud-itonami/app-itonami-suji/tree/3cde24cd3837e9c9146cd80bb270388b62ba4fc4",
+      "source": "https://github.com/cloud-itonami/app-itonami-suji-instrument/tree/3cde24cd3837e9c9146cd80bb270388b62ba4fc4",
       "compatibility": {
         "hermes": "*",
         "desktop": "*"
       },
       "license": "MIT",
       "path": "agents/simulation-pin-reviewer",
-      "checksum": "sha256:cf45ae4f1984c8c0091b4e40d80ead6108ddbb155e655aa8977a5ffd221d4344"
+      "checksum": "sha256:aa0ca53d3cde50282bca98893917bb5175faab3ed9fe3e7a87714dc2605bb948"
     },
     {
       "id": "source-ledger-curator",
@@ -23837,13 +23837,13 @@
       "version": "0.1.0",
       "description": "gameka: game creation bot for isekai.network. Builds playable browser games with kami engine libs and publishes to isekai.network / aozora.app.",
       "author": "cloud-itonami",
-      "source": "https://github.com/cloud-itonami/app-itonami-gameka/tree/e733d6f10f31ad906acaafef4e73f4bcc9ac49f8",
+      "source": "https://github.com/cloud-itonami/app-itonami-gameka-business/tree/e733d6f10f31ad906acaafef4e73f4bcc9ac49f8",
       "compatibility": {
         "hermes": "*",
         "itonami": "*"
       },
       "path": "profiles/gameka",
-      "checksum": "sha256:14ff68b04841f4a4bb29230aea2912d7946890289c65123cfa7af77b6e0d1fe0",
+      "checksum": "sha256:15a112bd038765a4fc1da3d80030820d5992c7985905f064241e0a11d66b491e",
       "profileChecksum": "sha256-tree:b0045d4359240af3d47ac2e7d56e360c6d8724f63d6e5a78f854d11037ce9a83"
     },
     {
@@ -25645,13 +25645,13 @@
       "version": "0.1.0",
       "description": "otent: geospatial ingest/vision bot. Runs cloud-itonami/app-itonami-otent feeds (satellites, quakes, aircraft, fires, vessels) into R2 Iceberg and feeds app-otent globe + hyakka claims.",
       "author": "cloud-itonami",
-      "source": "https://github.com/cloud-itonami/app-itonami-otent/tree/7120cc59820b7e032a6a1f70e320d4b5e0905006",
+      "source": "https://github.com/cloud-itonami/app-itonami-otent-r2/tree/7120cc59820b7e032a6a1f70e320d4b5e0905006",
       "compatibility": {
         "hermes": "*",
         "itonami": "*"
       },
       "path": "profiles/otent",
-      "checksum": "sha256:20fe5b4c2a8ed9cf8a598fc614d110a59568ebd2d68dfd3f5f1549f81eccf432",
+      "checksum": "sha256:ea6cfc70cbf1769105e3149a46ab2a18bc11b7ac88523ad3c98fbca4fe5b6f6a",
       "profileChecksum": "sha256-tree:bdc251e8eed6acbeb511fcab2c22deb32ebb6cd98b30e99d3e7fa315c024dcb6"
     },
     {
@@ -26269,13 +26269,13 @@
       "version": "0.1.0",
       "description": "suji-anatomy — 人体力学モデルの成熟度・カバレッジ bot — 役割: **姿勢が人体に作る負荷を計算する 3 repo** —— `cloud-itonami/app-itonami-suji`（物理）、",
       "author": "cloud-itonami",
-      "source": "https://github.com/cloud-itonami/app-itonami-suji/tree/3cde24cd3837e9c9146cd80bb270388b62ba4fc4",
+      "source": "https://github.com/cloud-itonami/app-itonami-suji-instrument/tree/3cde24cd3837e9c9146cd80bb270388b62ba4fc4",
       "compatibility": {
         "hermes": "*",
         "itonami": "*"
       },
       "path": "profiles/suji-anatomy",
-      "checksum": "sha256:82f5a254e68b369f28c11f0329d935a1149dd5ec75f61648ffee4e22f8688f94",
+      "checksum": "sha256:b15dc018ecd6beae16a3b7cafabd9165a4ff708a7d7b71db69bcaae1a91c42be",
       "profileChecksum": "sha256-tree:cdcaef26a7d67a587844e9778ebed8e6da8969ad243c31b3fde4d971ea403bea"
     },
     {
@@ -27545,7 +27545,7 @@
     {
       "version": "0.1.0",
       "author": "cloud-itonami",
-      "source": "https://github.com/cloud-itonami/app-itonami-suji/tree/3cde24cd3837e9c9146cd80bb270388b62ba4fc4",
+      "source": "https://github.com/cloud-itonami/app-itonami-suji-instrument/tree/3cde24cd3837e9c9146cd80bb270388b62ba4fc4",
       "compatibility": {
         "hermes": "*",
         "desktop": "*"
@@ -27556,7 +27556,7 @@
       "description": "Validate a simulation regression pin with reproducible inputs and targeted break checks rather than copied README measurements.",
       "category": "operations",
       "path": "skills/operations/itonami-selective-regression-pins",
-      "checksum": "sha256:e202d9ab3928ba8fae05d2c9f759076e953b26f3c3408e558013406a63595341"
+      "checksum": "sha256:43b521ae8e9ea0a5fa04b7670c409627528424233aa9e64abff496e83b508f04"
     },
     {
       "version": "0.1.0",
