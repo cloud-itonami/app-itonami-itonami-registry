@@ -11,6 +11,10 @@
         {
           "id": "unit",
           "run": "export PYTHONPATH=/w/.agent-output/py && python3 -m unittest -v tests/test_assoc_viewer.py tests/test_assoc_android.py"
+        },
+        {
+          "id": "repository-roles",
+          "run": "node --test tests/repository-roles.test.mts"
         }
       ]
     },

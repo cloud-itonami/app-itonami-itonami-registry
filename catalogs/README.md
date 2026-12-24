@@ -18,6 +18,8 @@ candidate-reviews.json records the separately dated review of previously pending
 
 `bot-records.json` holds one record per bot: seven measured dimensions of its maturity and, where it has one, its goal (ADR 0021). It grants no authority and starts nothing. Check with `node scripts/bot-records.mts --check`.
 
+`repository-roles.json` lists every public repository of the cloud-itonami organization once, with the commit that was read, the files that decided (`markers`), the rule, the role and the owner's term of 2026-11-21: Itonami dapp, Awai app or neither. Private repositories are counted, not named. The rules are in `ontology/repository-role.mts`; a repository's name decides nothing, and what no rule recognises is `unresolved` with its issue. A role is not a release, a licence review or a qualification; that stays in `network-awai/cloud-itonami` `resources/itonami-dapp-qualification.v1.json`, whose class is repeated as `reviewed`. `node scripts/repository-roles.mts --check` works offline, `--compare` refuses gaps, duplicates and names that no longer exist, `--write` reads everything again (about 8 minutes). It replaces the role part of `apps.json`, `blueprints.json` and `actors.json`, which stay as observed on 2026-11-17.
+
 ## When a pinned dataset source moves
 
 `scripts/build_municipality_knowledge.py` reads every file from the `archive` pin at the top of `datasets/municipality.json`:
