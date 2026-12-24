@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1",
-  "generated": "2026-12-24T20:47:55.749870Z",
+  "generated": "2026-12-24T20:54:59.267142Z",
   "count": 1364,
   "entries": [
     {
@@ -24979,7 +24979,7 @@
         "itonami": "*"
       },
       "path": "profiles/kaisya",
-      "checksum": "sha256:aba7e23b7b3ecce24cf0fccfd84830a80f65e75179475080d434fc9bab1472da",
+      "checksum": "sha256:28cf7fb0f81a4108a4ddd5fe92909553454b9cb2a6a4c9450c1f7d9272571a05",
       "profileChecksum": "sha256-tree:4a75ec39e9de3627caa612cf5ff80453b020bc14ad33d71da7274f67c3f4d719"
     },
     {

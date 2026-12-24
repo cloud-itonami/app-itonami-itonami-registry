@@ -262,7 +262,8 @@ export const WATCHES: Readonly<Record<string, Watch>> = {
     reads: [
       status("portal", "https://kaisya.itonami.cloud/", "kaisya.itonami.cloud", { as: "has", text: "</html>", name: "complete" }),
       status("entry", "https://raw.githubusercontent.com/cloud-itonami/app-itonami-kaisya/main/public/index.html", "cloud-itonami/kaisya", { as: "has", text: "</html>", name: "complete" }),
-      { ...repoOpen("cloud-itonami/app-itonami-kaisya"), id: "repo", named: "cloud-itonami/kaisya" },
+      // The question is about the two pages; the repository's numbers are kept as a trend and never asked about.
+      { ...repoOpen("cloud-itonami/app-itonami-kaisya"), id: "repo", named: "cloud-itonami/kaisya", take: repoOpen("").take.map((t) => ({ ...t, trend: true })) },
     ],
     rights: { read_public_source: "kaisya repo evidence. read-only.", save_finding: "最も重大な差分 1 件を findings に落とす" },
     start: { source: "0 3 * * *", onCalendar: "*-*-* 03:00:00 Asia/Tokyo", everyHours: 24 },

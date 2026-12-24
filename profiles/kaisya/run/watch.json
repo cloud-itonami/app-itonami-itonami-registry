@@ -54,7 +54,8 @@
     {
      "as": "value",
      "path": "open_issues_count",
-     "name": "open"
+     "name": "open",
+     "trend": true
     },
     {
      "as": "value",
