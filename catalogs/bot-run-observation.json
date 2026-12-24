@@ -1,0 +1,149 @@
+{
+ "schemaVersion": "itonami.bot-run-observation.v1",
+ "observedAt": "2026-12-24T18:13:39Z",
+ "runner": "https://github.com/cloud-itonami/itonami/tree/3a75559cdd3f9711976464b754c33a5d84c298fc",
+ "bots": {
+  "awai-arb": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 3,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T18:02:41.489Z",
+     "lastReceiptCid": "bafkreigatwysb5f4ebe3qrr4elmhanbydzgx3x3zxteq5mqndgl5fucdia"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T17:28:08.546Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 4,
+    "of": 4,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   }
+  },
+  "fleet-capability-watch": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 3,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T18:09:07.923Z",
+     "lastReceiptCid": "bafkreicd5m5zkzf7w4ix36lg53vkqrdq3ab2i7g6us5xhm44odivf34jba"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T17:28:08.546Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 3,
+    "of": 4,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   }
+  },
+  "global-infra-capacity": {
+   "jobs": [
+    {
+     "jobId": "infra-capacity-measure",
+     "timerActive": true,
+     "timerRuns": 4,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T17:57:08.800Z",
+     "lastReceiptCid": "bafkreiduuxnn6l5cbylwyrs6a5tvoajo33zzt7jilbmvw66waiophdfuae",
+     "stop": {
+      "at": "2026-12-24T17:36:38.508Z",
+      "receiptCid": "bafkreib4qhnkmtp4vjbg4x3qisxmgx56fdystlar5m4uwzh7izyv6s4rg4"
+     }
+    },
+    {
+     "jobId": "self-org-tick",
+     "timerActive": true,
+     "timerRuns": 5,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T18:01:22.171Z",
+     "lastReceiptCid": "bafkreiebcg4p7rglsswsykqz5sgfiiat4dpgdtlsuj4giyohhnkpu7tzmu"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T17:28:08.546Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 5,
+    "of": 5,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   }
+  },
+  "kumiai-sources": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 3,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T17:59:07.817Z",
+     "lastReceiptCid": "bafkreierd5ajkamn5ysqqjy2l6l75hlmp5pozwm6oz7uywrgb4qc2pb534"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T17:28:08.546Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 4,
+    "of": 4,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   },
+   "outcome": {
+    "measure": "statutes that the bot can read, of the 5 it watches (HTTP 200 and the marker text found)",
+    "before": {
+     "at": "2026-12-24T17:59:02.806Z",
+     "value": 3,
+     "receiptCid": "bafkreierd5ajkamn5ysqqjy2l6l75hlmp5pozwm6oz7uywrgb4qc2pb534"
+    },
+    "change": "https://github.com/cloud-itonami/app-itonami-itonami-registry/pull/155",
+    "after": {
+     "at": "2026-12-24T18:14:13.504Z",
+     "value": 4,
+     "receiptCid": "bafkreifv2yyrxw5giscdkeqexn7ystm5rimdgxdhhzlf66exjygpp3vobq"
+    },
+    "target": 5,
+    "note": "Before: a timer run with the old source list (JPN, DEU, ESP). After: one manual run on the same host with the merged runner and the new source list (JPN, DEU, ESP, CHN), in its own state folder; the timer runs with the new list follow with the next install. An agent found and made the change, not the bot. Singapore refuses the honest user agent with 403."
+   }
+  },
+  "murakumo-adnetwork": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 3,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T18:11:49.911Z",
+     "lastReceiptCid": "bafkreifixluh3a4o7evncziyckgobnaot5zurk2wsyrkxuipyneifqeuda"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T17:28:08.546Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 4,
+    "of": 4,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   }
+  },
+  "public-bots-registrar": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 3,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T18:05:44.955Z",
+     "lastReceiptCid": "bafkreiafbqylehe4pmeciacfpe6ln74evs72yswo2r2fwvup3csvxlvdcm"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T17:28:08.546Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 4,
+    "of": 4,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   }
+  }
+ }
+}

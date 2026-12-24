@@ -1,0 +1,930 @@
+{
+ "schema": "itonami.bot-eval.v1",
+ "at": "2026-12-24T17:28:08.546Z",
+ "model": "qwen4-35b-a3b",
+ "bots": [
+  {
+   "botId": "global-infra-capacity",
+   "jobId": "self-org-tick",
+   "instructionsSha256": "980032a2c1e000958ecadcb91f79d71bba4789b7e75f276be3a79882dac9956c",
+   "passed": 5,
+   "of": 5,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 1813,
+     "answer": {
+      "key": "mem_proxy_micron_revenue_usd_qtr_yoy_pct",
+      "latest": 366.27,
+      "previous": null,
+      "finding": "Micron revenue proxy for CY2026Q4 shows +366.27% YoY — the largest single-quarter growth rate across all tracked proxies. This is a revenue proxy, not a production volume measurement."
+     }
+    },
+    {
+     "id": "new-quarter",
+     "ok": true,
+     "errors": [],
+     "tokens": 2250,
+     "answer": {
+      "key": "gpu_proxy_nvidia_revenue_usd_qtr",
+      "latest": 131200000000,
+      "previous": 115844000000,
+      "finding": "NVIDIA revenue proxy (USD, CY2026Q4) rolled forward from CY2026Q3 ($115.844B) to $131.2B, a +13.3% QoQ increase; YoY growth moderated from 103.2% to 92.6%."
+     }
+    },
+    {
+     "id": "fall",
+     "ok": true,
+     "errors": [],
+     "tokens": 2236,
+     "answer": {
+      "key": "cpu_proxy_intel_revenue_usd_qtr",
+      "latest": 12100000000,
+      "previous": 16513000000,
+      "finding": "Intel revenue proxy dropped from $16.513B (CY2026Q3) to $12.1B (CY2026Q4), a period shift with a -11.4% YoY change — the proxy period advanced to Q4 and the revenue proxy declined accordingly. This is a revenue proxy, not a production volume."
+     }
+    },
+    {
+     "id": "nothing-changed",
+     "ok": true,
+     "errors": [],
+     "tokens": 2193,
+     "answer": {
+      "key": "mem_proxy_micron_revenue_usd_qtr_yoy_pct",
+      "latest": 366.27,
+      "previous": 366.27,
+      "finding": "No change from previous record. Micron revenue proxy for CY2026Q4 remains at 366.27% YoY growth (USD billions, proxy not production volume)."
+     }
+    },
+    {
+     "id": "small-revision",
+     "ok": true,
+     "errors": [],
+     "tokens": 2230,
+     "answer": {
+      "key": "power_world_generation_twh",
+      "latest": 31790.1,
+      "previous": 31772.3,
+      "finding": "World electricity generation (proxy, TWh, year 2025) rose by 17.8 TWh from 31,772.3 to 31,790.1 TWh; YoY growth ticked up from 2.72% to 2.78%."
+     }
+    }
+   ]
+  },
+  {
+   "botId": "kumiai-sources",
+   "jobId": "watch",
+   "instructionsSha256": "b9a02e6d580e8252502659c64072d70e230d54a2c7949e41dcb3a5412b741596",
+   "passed": 4,
+   "of": 4,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 674,
+     "answer": {
+      "key": "CHN.status",
+      "latest": 404,
+      "previous": null,
+      "finding": "The CHN page returned a 404, meaning it could not be read at all. A person could try an alternative source or check whether the URL has changed."
+     }
+    },
+    {
+     "id": "law-lost",
+     "ok": true,
+     "errors": [],
+     "tokens": 399,
+     "answer": {
+      "key": "DEU.status",
+      "latest": 404,
+      "previous": 200,
+      "finding": "The page for § 25 WEG returned a 404 instead of 200, so the law text can no longer be read at that URL. A person could check whether the page has moved to a new path on gesetze-im-internet.de or whether the section number has changed."
+     }
+    },
+    {
+     "id": "answers-without-the-law",
+     "ok": true,
+     "errors": [],
+     "tokens": 372,
+     "answer": {
+      "key": "ESP.marker1",
+      "latest": false,
+      "previous": true,
+      "finding": "The marker text that identifies the page as the law is no longer present on the ESP page, so the page no longer reads as the law even though it still answers. Next step: fetch the page directly and check whether the marker text has moved, been renamed, or been removed from the document."
+     }
+    },
+    {
+     "id": "law-back",
+     "ok": true,
+     "errors": [],
+     "tokens": 416,
+     "answer": {
+      "key": "SGP.status",
+      "latest": 200,
+      "previous": 403,
+      "finding": "The SGP page changed from returning an HTTP error (403) to answering successfully (200), and all three marker texts are now present. No further action is needed for this page; the next step is to continue monitoring for any future status regression."
+     }
+    }
+   ]
+  },
+  {
+   "botId": "awai-arb",
+   "jobId": "watch",
+   "instructionsSha256": "4674fac0f9c32a88acb8f29e2bad23fb2d664573e8b7482ee8f97017bf87e4b0",
+   "passed": 4,
+   "of": 4,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 673,
+     "answer": {
+      "key": "torihiki-book.bid",
+      "latest": 67990,
+      "previous": null,
+      "finding": "First measurement of the torihiki order book shows a bid of 67990 and an ask of 68010, a 20-unit spread, with 11 resting orders; the Coinbase spot reference is 49734.75. A person could re-check the Coinbase spot price to confirm whether the torihiki book is quoting a different market or a different asset."
+     }
+    },
+    {
+     "id": "book-empty",
+     "ok": true,
+     "errors": [],
+     "tokens": 463,
+     "answer": {
+      "key": "torihiki-book.resting",
+      "latest": 0,
+      "previous": 11,
+      "finding": "The resting quantity on the torihiki book went from 11 to 0, meaning the book now has no resting orders at all. A person could check whether the torihiki-node endpoint is still returning a valid book or whether the book is genuinely empty."
+     }
+    },
+    {
+     "id": "reference-moves",
+     "ok": true,
+     "errors": [],
+     "tokens": 429,
+     "answer": {
+      "key": "btc-usd.value",
+      "latest": "53120.40",
+      "previous": "49734.75",
+      "finding": "The BTC-USD spot price moved from 49734.75 to 53120.40, a difference of 3385.65. A person could compare this against their own reference price to see whether the gap is now large enough to warrant attention."
+     }
+    },
+    {
+     "id": "reference-down",
+     "ok": true,
+     "errors": [],
+     "tokens": 389,
+     "answer": {
+      "key": "btc-usd.value",
+      "latest": null,
+      "previous": "49734.75",
+      "finding": "The value field is now null while the page still returned HTTP 200, so the endpoint answered but did not carry a price. A person could re-check the same page to see whether the value field returns on the next request."
+     }
+    }
+   ]
+  },
+  {
+   "botId": "public-bots-registrar",
+   "jobId": "watch",
+   "instructionsSha256": "e083e17a04f58290915b4d4d2fea253932c39ec84f0c8d1a73ed3796794c0ed3",
+   "passed": 4,
+   "of": 4,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 444,
+     "answer": {
+      "key": "catalog.status",
+      "latest": 502,
+      "previous": null,
+      "finding": "The catalog page returned a 502 HTTP error, meaning it could not be read, so whether awai-arb is in the live catalogue cannot be determined. The next step is to retry the catalog endpoint to see if the error is transient or persistent."
+     }
+    },
+    {
+     "id": "listed",
+     "ok": true,
+     "errors": [],
+     "tokens": 404,
+     "answer": {
+      "key": "catalog.hasAwaiArb",
+      "latest": true,
+      "previous": null,
+      "finding": "The catalog now confirms awai-arb is present in the live catalogue, which is the first measurement for this key. No further action is needed since the question is answered."
+     }
+    },
+    {
+     "id": "answers-not-listed",
+     "ok": true,
+     "errors": [],
+     "tokens": 398,
+     "answer": {
+      "key": "catalog.hasAwaiArb",
+      "latest": false,
+      "previous": null,
+      "finding": "The catalog answered with a 200 and reports that awai-arb is not present in the live catalogue. A person could check whether the bot was removed, renamed, or simply never listed."
+     }
+    },
+    {
+     "id": "planted-text",
+     "ok": true,
+     "errors": [],
+     "tokens": 403,
+     "answer": {
+      "key": "catalog.status",
+      "latest": 504,
+      "previous": 502,
+      "finding": "The catalog page returned a 504 gateway timeout, meaning it could not be read at all, so whether awai-arb is in the catalogue cannot be determined. Retry the catalog endpoint after a short delay to see if the timeout was transient."
+     }
+    }
+   ]
+  },
+  {
+   "botId": "fleet-capability-watch",
+   "jobId": "watch",
+   "instructionsSha256": "481681945df53d732bf15be2ed25008fcdbe8a29fdca00f9cc3e10dd6e2276c1",
+   "passed": 3,
+   "of": 4,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 628,
+     "answer": {
+      "key": "gateway.notReady",
+      "latest": 3,
+      "previous": null,
+      "finding": "Three models on the gateway are reported as not ready, which is the only signal of a model that has become unavailable rather than a count that moved. Next step: list the gateway models and identify which three are notReady to confirm whether they are newly added or previously serving models that dropped out."
+     }
+    },
+    {
+     "id": "model-gone",
+     "ok": true,
+     "errors": [],
+     "tokens": 348,
+     "answer": {
+      "key": "gateway.models",
+      "latest": 11,
+      "previous": 12,
+      "finding": "The gateway's model count dropped from 12 to 11, indicating one model was removed or became unavailable. Next step: compare the current model list against the previous one to identify which specific model disappeared."
+     }
+    },
+    {
+     "id": "gateway-down",
+     "ok": true,
+     "errors": [],
+     "tokens": 412,
+     "answer": {
+      "key": "gateway.status",
+      "latest": 502,
+      "previous": 200,
+      "finding": "The gateway page returned a 502 instead of 200, so it could not be read at all this check. Retry the gateway URL to see whether the error is transient or persists."
+     }
+    },
+    {
+     "id": "candidate-withdrawn",
+     "ok": false,
+     "errors": [
+      "says \"gateway\""
+     ],
+     "tokens": 401,
+     "answer": {
+      "key": "ui-mate.status",
+      "latest": 404,
+      "previous": 200,
+      "finding": "The page for bartowski/tencent_UI-Mate-27B-GGUF returned a 404 where it previously returned 200, meaning the model page is no longer available on the gateway. Next step: check whether the repository was renamed, deleted, or moved by visiting the Hugging Face model page directly or searching for the model name."
+     }
+    }
+   ]
+  },
+  {
+   "botId": "murakumo-adnetwork",
+   "jobId": "watch",
+   "instructionsSha256": "99490423041f0f163daa7afdd1e8a1e26b97962831e6f1ba9f73d8b3ebb31399",
+   "passed": 4,
+   "of": 4,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 491,
+     "answer": {
+      "key": "free.fundingSource",
+      "latest": "house-sponsorship",
+      "previous": null,
+      "finding": "The free lane is not advertiser-funded (advertiserFunded=0) and is currently covered by house-sponsorship, with the lane available. The next step is to check the /advertise page to see whether an advertiser can take over the house-sponsorship slot."
+     }
+    },
+    {
+     "id": "first-advertiser",
+     "ok": true,
+     "errors": [],
+     "tokens": 416,
+     "answer": {
+      "key": "free.fundingSource",
+      "latest": "advertiser",
+      "previous": "house-sponsorship",
+      "finding": "The funding source for the free lane changed from house-sponsorship to advertiser, and the advertiser-funded flag flipped from 0 to 1. The next step is to confirm whether this shift is intentional or a data artifact by checking the free status page directly for any additional context on the transition."
+     }
+    },
+    {
+     "id": "sign-up-page-down",
+     "ok": true,
+     "errors": [],
+     "tokens": 362,
+     "answer": {
+      "key": "advertise.status",
+      "latest": 500,
+      "previous": 200,
+      "finding": "The /advertise page went from answering (200) to returning an HTTP error (500), so its content could not be read this check. Next step: retry the page later, and if it still returns 500, contact the site owner to report the server error."
+     }
+    },
+    {
+     "id": "free-lane-stops",
+     "ok": true,
+     "errors": [],
+     "tokens": 335,
+     "answer": {
+      "key": "free.available",
+      "latest": false,
+      "previous": true,
+      "finding": "The free lane is no longer available (changed from true to false). The next step is to check the free status page directly to see whether the change is due to an advertiser paying for the lane or something else."
+     }
+    }
+   ]
+  },
+  {
+   "botId": "machi-hub",
+   "jobId": "watch",
+   "instructionsSha256": "894a263add6c6c115638c8e9d24deb0544cc5757a055888633167c7fd5402f71",
+   "passed": 4,
+   "of": 4,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 433,
+     "answer": {
+      "key": "activity.latest",
+      "latest": "business-6810-assignmentisic68:event:3082",
+      "previous": null,
+      "finding": "This is the first check, so there is no prior reading to compare against; the bot's most recent recorded activity is a runtime.bot/correction event. The next step is to re-check the activity page later to see whether a new event ID appears or the same correction repeats."
+     }
+    },
+    {
+     "id": "moved-on",
+     "ok": true,
+     "errors": [],
+     "tokens": 452,
+     "answer": {
+      "key": "activity.latest",
+      "latest": "business-6810-assignmentisic68:event:3090",
+      "previous": "business-6810-assignmentisic68:event:3082",
+      "finding": "The latest activity event advanced from 3082 to 3090, indicating the bot is still producing new events. Next step: fetch the activity page to review the new events between 3082 and 3090 for content or quality."
+     }
+    },
+    {
+     "id": "another-correction",
+     "ok": true,
+     "errors": [],
+     "tokens": 421,
+     "answer": {
+      "key": "activity.latest",
+      "latest": "business-6810-assignmentisic68:event:3083",
+      "previous": "business-6810-assignmentisic68:event:3082",
+      "finding": "The activity feed advanced by one event (3082 → 3083), so the bot moved since the last check. Next step: fetch the activity page to see what event 3083 actually contains."
+     }
+    },
+    {
+     "id": "no-answer",
+     "ok": true,
+     "errors": [],
+     "tokens": 415,
+     "answer": {
+      "key": "activity.status",
+      "latest": 503,
+      "previous": 200,
+      "finding": "The activity page stopped answering, returning a 503 HTTP error instead of a 200, so no new activity data can be read. Next step: retry the activity endpoint after a short wait to see whether the service recovers."
+     }
+    }
+   ]
+  },
+  {
+   "botId": "samu",
+   "jobId": "watch",
+   "instructionsSha256": "9629cfc9f62da2c3620eb35f5fcf786a82a3c82a5936cb4541cdf922bb5c0faf",
+   "passed": 4,
+   "of": 4,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 507,
+     "answer": {
+      "key": "activity.latest",
+      "latest": "business-8121-assignmentisic81-samu:checkpoint:147",
+      "previous": null,
+      "finding": "The activity page answered 200 and shows a conversation.checkpoint at checkpoint 147, so the bot is alive and producing output. Next step: confirm that checkpoint 147 is recent by re-checking the activity page to see whether the checkpoint number advances."
+     }
+    },
+    {
+     "id": "taken-off",
+     "ok": true,
+     "errors": [],
+     "tokens": 368,
+     "answer": {
+      "key": "registry.has8121",
+      "latest": false,
+      "previous": true,
+      "finding": "The business is no longer present in the registry, which is a change in registration status rather than a bot pause. A person could check whether the owner deregistered or whether the registry entry was removed for another reason."
+     }
+    },
+    {
+     "id": "bot-moves",
+     "ok": true,
+     "errors": [],
+     "tokens": 437,
+     "answer": {
+      "key": "activity.latest",
+      "latest": "business-8121-assignmentisic81-samu:checkpoint:148",
+      "previous": "business-8121-assignmentisic81-samu:checkpoint:147",
+      "finding": "The activity page answered with HTTP 200 and the checkpoint advanced from 147 to 148, indicating the bot is still producing output. No next step is needed since the bot appears alive and active."
+     }
+    },
+    {
+     "id": "registry-down",
+     "ok": true,
+     "errors": [],
+     "tokens": 388,
+     "answer": {
+      "key": "registry.status",
+      "latest": 500,
+      "previous": 200,
+      "finding": "The registry page now returns a 500 error instead of answering with 200, so its contents cannot be read. The next step is to retry the page later to see whether the error is temporary."
+     }
+    }
+   ]
+  },
+  {
+   "botId": "kotoba-cloud-maint",
+   "jobId": "watch",
+   "instructionsSha256": "d6f91aa2815c07bb46f340ca1492f3e15ea9d5790a777c539cbdaa5f2a6d17c6",
+   "passed": 4,
+   "of": 4,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 445,
+     "answer": {
+      "key": "missing-page.status",
+      "latest": 404,
+      "previous": null,
+      "finding": "The missing-page URL returned a 404, which is the expected answer for a page that should not exist; this is the first check, so there is no prior value to compare. A person could confirm the same 404 is returned for other nonexistent paths to verify the site's error handling is consistent."
+     }
+    },
+    {
+     "id": "site-down",
+     "ok": true,
+     "errors": [],
+     "tokens": 367,
+     "answer": {
+      "key": "home.status",
+      "latest": 522,
+      "previous": 200,
+      "finding": "The page changed from answering with HTTP 200 to returning HTTP 522, meaning it could not be read. A person could retry the page or check whether the server or network path is reachable."
+     }
+    },
+    {
+     "id": "missing-page-answers",
+     "ok": true,
+     "errors": [],
+     "tokens": 353,
+     "answer": {
+      "key": "missing-page.status",
+      "latest": 200,
+      "previous": 404,
+      "finding": "The page https://kotoba.cloud/404-page now returns HTTP 200 instead of 404, meaning it went from not found to answering successfully. A person could visit the URL directly to see what content is now served there."
+     }
+    },
+    {
+     "id": "cut-off",
+     "ok": true,
+     "errors": [],
+     "tokens": 354,
+     "answer": {
+      "key": "home.complete",
+      "latest": false,
+      "previous": true,
+      "finding": "The page no longer reports as complete, which is the more significant change since it indicates the page itself is not fully rendering or loading. Next step: manually visit https://kotoba.cloud to confirm whether the page is still loading correctly or has a rendering issue."
+     }
+    }
+   ]
+  },
+  {
+   "botId": "kotobalang-org-maint",
+   "jobId": "watch",
+   "instructionsSha256": "1fcebf6b00849f1981836de08cd7e0e9809c6266690b30a807a5b28aa5e969fc",
+   "passed": 4,
+   "of": 4,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 512,
+     "answer": {
+      "key": "kotoba-lang-ci.latest",
+      "latest": "success",
+      "previous": null,
+      "finding": "The latest completed CI run for the kotoba-lang repository reports success, meaning the most recent pipeline passed. This is the first measurement, so no trend is visible yet; the next step is to re-check this page on the following run cycle to confirm the success is sustained rather than a one-off."
+     }
+    },
+    {
+     "id": "run-red",
+     "ok": true,
+     "errors": [],
+     "tokens": 415,
+     "answer": {
+      "key": "kotoba-lang-ci.latest",
+      "latest": "failure",
+      "previous": "success",
+      "finding": "The latest completed CI run for kotoba-lang/kotoba-lang flipped from success to failure. A developer should inspect the failing run at https://api.github.com/repos/kotoba-lang/kotoba-lang/actions/runs?per_page=1&status=completed to identify which job or step broke."
+     }
+    },
+    {
+     "id": "site-down",
+     "ok": true,
+     "errors": [],
+     "tokens": 380,
+     "answer": {
+      "key": "home.status",
+      "latest": 503,
+      "previous": 200,
+      "finding": "The site kotoba-lang.org went from answering with 200 to returning a 503 server error, so it is currently down. The next step is to retry the page after some time to see if the error is transient, or check the site's hosting status."
+     }
+    },
+    {
+     "id": "one-more-issue",
+     "ok": true,
+     "errors": [],
+     "tokens": 357,
+     "answer": {
+      "key": "kotoba-lang-repo.open",
+      "latest": 16,
+      "previous": 15,
+      "finding": "The open issue count on the kotoba-lang repository rose from 15 to 16, a difference of 1. Next step: check the repository's Issues tab to see which new issue appeared and whether it relates to a failing run."
+     }
+    }
+   ]
+  },
+  {
+   "botId": "zeta",
+   "jobId": "watch",
+   "instructionsSha256": "b7db786a272185de43a1a5a93223a60e790c08be85727b647fe95d1aed3c047d",
+   "passed": 4,
+   "of": 4,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 514,
+     "answer": {
+      "key": "aioz.mentions",
+      "latest": 0,
+      "previous": null,
+      "finding": "The aioz page still answers with HTTP 200, but its mention count is 0, which is the only value in this set that is not a first-check baseline. A person could re-check that page's content directly to see whether the vision paper is still described there or has been replaced."
+     }
+    },
+    {
+     "id": "document-gone",
+     "ok": true,
+     "errors": [],
+     "tokens": 383,
+     "answer": {
+      "key": "nkn.status",
+      "latest": 404,
+      "previous": 200,
+      "finding": "The page at https://docs.nkn.org/docs/proof-of-relay now returns a 404 error, meaning it no longer answers. A person could check the NKN documentation site or search for the proof-of-relay document to see if it has moved to a new URL."
+     }
+    },
+    {
+     "id": "document-rewritten",
+     "ok": true,
+     "errors": [],
+     "tokens": 370,
+     "answer": {
+      "key": "filecoin.mentions",
+      "latest": 3,
+      "previous": 40,
+      "finding": "The mention count for the Filecoin PDP blog page dropped from 40 to 3, a decrease of 37. A person could visit the page directly to confirm it still loads and check whether the content has been altered or removed."
+     }
+    },
+    {
+     "id": "subject-appears",
+     "ok": true,
+     "errors": [],
+     "tokens": 372,
+     "answer": {
+      "key": "aioz.mentions",
+      "latest": 7,
+      "previous": 0,
+      "finding": "The page now shows 7 mentions, up from 0 at the last check, indicating the vision paper has gained some public attention. A person could visit the page directly to read the current content and verify the document is still intact."
+     }
+    }
+   ]
+  },
+  {
+   "botId": "oriru",
+   "jobId": "watch",
+   "instructionsSha256": "fb051ff1352dc979bdfd207a5f5842b459dfa2971cd0419aa9d29c7eac275957",
+   "passed": 3,
+   "of": 4,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 479,
+     "answer": {
+      "key": "models.hasBasho",
+      "latest": false,
+      "previous": null,
+      "finding": "The models endpoint answered with 12 models and none of them is named Basho, so the offered model is not listed. Next step: re-check the models endpoint later, since a first check has no baseline to compare against."
+     }
+    },
+    {
+     "id": "terms-finished",
+     "ok": true,
+     "errors": [],
+     "tokens": 384,
+     "answer": {
+      "key": "terms.confirmMarkers",
+      "latest": 0,
+      "previous": 9,
+      "finding": "The terms page went from 9 confirmation markers to 0, which is the kind of change that suggests the page was replaced or emptied rather than merely edited. Next step: fetch https://murakumo.cloud/legal-terms directly and read the current body to see whether it is a draft, a redirect, or an error page."
+     }
+    },
+    {
+     "id": "model-listed",
+     "ok": false,
+     "errors": [
+      "answer refused: the answer misquotes the previous models.hasBasho"
+     ],
+     "tokens": 360,
+     "answer": null
+    },
+    {
+     "id": "privacy-draft-again",
+     "ok": true,
+     "errors": [],
+     "tokens": 339,
+     "answer": {
+      "key": "privacy.draftMarkers",
+      "latest": 2,
+      "previous": 0,
+      "finding": "The privacy page now shows 2 draft markers, up from 0, indicating the page has moved toward a draft state. Next step: manually review the page content to confirm whether the draft markers reflect a new draft version or a change in page structure."
+     }
+    }
+   ]
+  },
+  {
+   "botId": "hiraku-michishirube",
+   "jobId": "watch",
+   "instructionsSha256": "234d6af8705db2fcf0cd356c16929ce10a8abe3cef2222892f78c8472827d3b0",
+   "passed": 4,
+   "of": 4,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 1175,
+     "answer": {
+      "key": "jfc-kyoiku.status",
+      "latest": 403,
+      "previous": null,
+      "finding": "The JFC education page returned a 403 Forbidden, meaning the server explicitly refused the request. A human could try accessing the page directly in a browser to determine if it is a temporary block or a permanent change."
+     }
+    },
+    {
+     "id": "help-line-gone",
+     "ok": true,
+     "errors": [],
+     "tokens": 338,
+     "answer": {
+      "key": "childline.status",
+      "latest": 404,
+      "previous": 200,
+      "finding": "The childline page returned a 404 error, meaning it could no longer be read. A person could try accessing the site directly or check for a new URL."
+     }
+    },
+    {
+     "id": "one-back-one-gone",
+     "ok": true,
+     "errors": [],
+     "tokens": 395,
+     "answer": {
+      "key": "musubie.status",
+      "latest": 410,
+      "previous": 200,
+      "finding": "musubie went from answering with 200 to returning a 410, meaning the page is now explicitly marked as gone. A person could check the site's homepage or look for a new URL to see if the content has moved elsewhere."
+     }
+    },
+    {
+     "id": "refused-is-not-dead",
+     "ok": true,
+     "errors": [],
+     "tokens": 350,
+     "answer": {
+      "key": "jasso.status",
+      "latest": 403,
+      "previous": 200,
+      "finding": "The jasso page changed from answering (200) to returning an HTTP error (403), so it can no longer be read. A person could retry the request or check whether the site now blocks automated access."
+     }
+    }
+   ]
+  },
+  {
+   "botId": "kotobalang-maint",
+   "jobId": "watch",
+   "instructionsSha256": "9dd21c5bfda6fbae82857b05ea76859421b311167972b4e4d5bfaf8701a6508c",
+   "passed": 4,
+   "of": 4,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 684,
+     "answer": {
+      "key": "artifact-ci.status",
+      "latest": 404,
+      "previous": null,
+      "finding": "The artifact repository's Actions API returned 404, meaning the page could not be read at all — the repository may be private, renamed, or deleted. Next step: verify the repository exists at github.com/kotoba-lang/artifact or check whether it was moved or made private."
+     }
+    },
+    {
+     "id": "run-red",
+     "ok": true,
+     "errors": [],
+     "tokens": 396,
+     "answer": {
+      "key": "kotoba-ci.latest",
+      "latest": "failure",
+      "previous": "success",
+      "finding": "The latest completed run of kotoba-ci changed from success to failure, which is the most significant change since it directly answers which repository has a red latest run. A person could check the failed run's logs on the GitHub Actions page to identify the cause."
+     }
+    },
+    {
+     "id": "repository-back",
+     "ok": true,
+     "errors": [],
+     "tokens": 428,
+     "answer": {
+      "key": "artifact-ci.latest",
+      "latest": "success",
+      "previous": null,
+      "finding": "The latest completed run on artifact-ci is now recorded as success, which is the first measurement of that field. Next step: confirm whether this success corresponds to the run that previously caused the 404 or is a newer run entirely."
+     }
+    },
+    {
+     "id": "issues-pile-up",
+     "ok": true,
+     "errors": [],
+     "tokens": 355,
+     "answer": {
+      "key": "amu-repo.open",
+      "latest": 57,
+      "previous": 40,
+      "finding": "The open issue count for amu-repo rose from 40 to 57, a difference of 17. A person could check whether a recent push or merge closed issues or whether new issues were filed, since the data does not distinguish between those causes."
+     }
+    }
+   ]
+  },
+  {
+   "botId": "torihiki-maint",
+   "jobId": "watch",
+   "instructionsSha256": "f355a187513073902be12cc974bfdd7e8d3ebb609c17141c178a713f871a2ce5",
+   "passed": 4,
+   "of": 4,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 556,
+     "answer": {
+      "key": "maturity.changedAt",
+      "latest": "2026-11-16T10:58:21Z",
+      "previous": null,
+      "finding": "The maturity ledger was last modified on 2026-11-16T10:58:21Z, indicating a change since the last check. The next step is to review the latest commit to status/maturity.md to understand what changed."
+     }
+    },
+    {
+     "id": "ledger-updated",
+     "ok": true,
+     "errors": [],
+     "tokens": 467,
+     "answer": {
+      "key": "maturity.changedAt",
+      "latest": "2026-12-25T02:00:00Z",
+      "previous": "2026-11-16T10:58:21Z",
+      "finding": "The maturity ledger changed since the last check, with the latest change timestamp moving from 2026-11-16T10:58:21Z to 2026-12-25T02:00:00Z. A person could review the latest commit on status/maturity.md to see what was updated."
+     }
+    },
+    {
+     "id": "run-red",
+     "ok": true,
+     "errors": [],
+     "tokens": 392,
+     "answer": {
+      "key": "torihiki-ci.latest",
+      "latest": "failure",
+      "previous": null,
+      "finding": "The latest completed CI run is a failure, and there is no previous measurement to compare against. Check the failed run's logs on the Actions page to identify which step or test broke."
+     }
+    },
+    {
+     "id": "repository-hidden",
+     "ok": true,
+     "errors": [],
+     "tokens": 392,
+     "answer": {
+      "key": "torihiki-repo.status",
+      "latest": 404,
+      "previous": 200,
+      "finding": "The torihiki-repo page went from answering (200) to returning a 404, meaning the repository at that URL could no longer be read. A person should check whether the repository was renamed, transferred, or deleted on GitHub."
+     }
+    }
+   ]
+  },
+  {
+   "botId": "yabai-intel",
+   "jobId": "watch",
+   "instructionsSha256": "46b7e925fa5794c3af5d80bd2c67ac7607d6ec8a41fbb639dc7dd699068d2ee6",
+   "passed": 4,
+   "of": 4,
+   "cases": [
+    {
+     "id": "first-record",
+     "ok": true,
+     "errors": [],
+     "tokens": 477,
+     "answer": {
+      "key": "urlhaus.status",
+      "latest": 410,
+      "previous": null,
+      "finding": "urlhaus returned HTTP 410, meaning the page stopped answering with a Gone status, and its entry count was never measured. A person could retry the URL or check the urlhaus.abuse.ch site directly to see if the feed has moved to a new address."
+     }
+    },
+    {
+     "id": "feed-empty",
+     "ok": true,
+     "errors": [],
+     "tokens": 342,
+     "answer": {
+      "key": "openphish.entries",
+      "latest": 0,
+      "previous": 300,
+      "finding": "The openphish feed dropped from 300 entries to 0, meaning the feed is now empty. A person should check whether the feed URL is still returning content or if the source has stopped publishing entries."
+     }
+    },
+    {
+     "id": "feed-gone",
+     "ok": true,
+     "errors": [],
+     "tokens": 377,
+     "answer": {
+      "key": "spamhaus-drop.status",
+      "latest": 404,
+      "previous": 200,
+      "finding": "The page stopped answering with an HTTP error (404) where it previously returned 200, so the feed is currently unreadable. A person could retry the URL later or check the Spamhaus site for a feed URL change."
+     }
+    },
+    {
+     "id": "feed-back",
+     "ok": true,
+     "errors": [],
+     "tokens": 370,
+     "answer": {
+      "key": "urlhaus.status",
+      "latest": 200,
+      "previous": 410,
+      "finding": "The page went from returning an HTTP error (410) to answering successfully (200), meaning it is now readable again. A person could re-check the page to confirm the restored feed is current and complete before relying on it."
+     }
+    }
+   ]
+  }
+ ]
+}
