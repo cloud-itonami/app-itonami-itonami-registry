@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1",
-  "generated": "2026-12-24T20:54:59.267142Z",
+  "generated": "2026-12-24T21:04:28.378958Z",
   "count": 1364,
   "entries": [
     {
@@ -26267,16 +26267,16 @@
       "type": "profile",
       "name": "suji-anatomy",
       "version": "0.1.0",
-      "description": "suji-anatomy — 人体力学モデルの成熟度・カバレッジ bot — 役割: **姿勢が人体に作る負荷を計算する 3 repo** —— `cloud-itonami/app-itonami-suji`（物理）、",
+      "description": "suji-anatomy — 人体力学モデルの成熟度・カバレッジ bot — 役割: **姿勢が人体に作る負荷を計算する 3 repo** —— `cloud-itonami/suji`（物理）、",
       "author": "cloud-itonami",
-      "source": "https://github.com/cloud-itonami/app-itonami-suji-instrument/tree/3cde24cd3837e9c9146cd80bb270388b62ba4fc4",
+      "source": "https://github.com/cloud-itonami/app-itonami-suji-instrument/tree/b2c1be7a0e858f8dff2d9dd815d9162197c4469f",
       "compatibility": {
         "hermes": "*",
         "itonami": "*"
       },
       "path": "profiles/suji-anatomy",
-      "checksum": "sha256:b15dc018ecd6beae16a3b7cafabd9165a4ff708a7d7b71db69bcaae1a91c42be",
-      "profileChecksum": "sha256-tree:cdcaef26a7d67a587844e9778ebed8e6da8969ad243c31b3fde4d971ea403bea"
+      "checksum": "sha256:98395869640d2cb64fee3a53cdfa5c6b2aec36f37b6d36f8e1170b4879388387",
+      "profileChecksum": "sha256-tree:d5b8b6810f146a0a4cc19e183893a96552fe5ac6161183d05bccb311c08b96c9"
     },
     {
       "id": "svelte-to-cljs",

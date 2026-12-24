@@ -12,8 +12,8 @@
   "byDimension": {
    "registry-profile": {
     "typedProfile": {
-     "pass": 52,
-     "partial": 187,
+     "pass": 53,
+     "partial": 186,
      "fail": 0,
      "unmeasured": 0,
      "not-applicable": 0
@@ -26,8 +26,8 @@
      "not-applicable": 0
     },
     "authority": {
-     "pass": 27,
-     "partial": 212,
+     "pass": 28,
+     "partial": 211,
      "fail": 0,
      "unmeasured": 0,
      "not-applicable": 0
@@ -14964,13 +14964,13 @@
    "source": "profiles/suji-anatomy",
    "purpose": {
     "kind": "definition-only",
-    "reason": "needs-checkout",
-    "evidence": "cron/jobs.json: rmes/profiles/suji-anatomy && nbb scripts/anatomy_evidence.cljs"
+    "reason": "job-off",
+    "evidence": "cron/jobs.json: 1 of 1 jobs disabled"
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
+     "status": "pass",
+     "detail": "itonami.edn pinned",
      "evidence": "profiles/suji-anatomy/manifest.json"
     },
     "sourceFiles": {
@@ -14979,9 +14979,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-suji-instrument"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/suji-anatomy/itonami.json"
+     "status": "pass",
+     "detail": "role authority in yakuwari.edn",
+     "evidence": "profiles/suji-anatomy/manifest.json"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -15004,7 +15004,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
