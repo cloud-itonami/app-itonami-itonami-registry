@@ -63,7 +63,8 @@
     {
      "as": "value",
      "path": "height",
-     "name": "height"
+     "name": "height",
+     "trend": true
     }
    ]
   },

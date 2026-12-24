@@ -59,7 +59,8 @@
     {
      "as": "value",
      "path": "downloads",
-     "name": "downloads"
+     "name": "downloads",
+     "trend": true
     }
    ]
   },
@@ -71,7 +72,8 @@
     {
      "as": "value",
      "path": "downloads",
-     "name": "downloads"
+     "name": "downloads",
+     "trend": true
     }
    ]
   },
@@ -83,7 +85,8 @@
     {
      "as": "value",
      "path": "downloads",
-     "name": "downloads"
+     "name": "downloads",
+     "trend": true
     }
    ]
   },
@@ -95,7 +98,8 @@
     {
      "as": "value",
      "path": "downloads",
-     "name": "downloads"
+     "name": "downloads",
+     "trend": true
     }
    ]
   }

@@ -57,7 +57,8 @@
     {
      "as": "value",
      "path": "data.0.occurred_at",
-     "name": "at"
+     "name": "at",
+     "trend": true
     }
    ]
   }

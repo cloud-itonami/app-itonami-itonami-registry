@@ -36,11 +36,12 @@ export interface PurposeRecord {
   readonly into?: string;
 }
 
-export type Take =
+/** `trend`: a value that moves at every check. The runner records it, but it never asks for a finding. */
+export type Take = { readonly trend?: true } & (
   | { readonly as: "count" | "value"; readonly path: string; readonly name?: string }
   | { readonly as: "lines"; readonly name?: string }
   /** Whether, or how often, the page contains this text. */
-  | { readonly as: "has" | "hits"; readonly text: string; readonly name?: string };
+  | { readonly as: "has" | "hits"; readonly text: string; readonly name?: string });
 
 /** One public GET. `named` is the text of the pinned files that names this source. */
 export interface Read { readonly id: string; readonly url: string; readonly named: string; readonly take: readonly Take[] }
@@ -66,18 +67,18 @@ const law = (iso: string, url: string, markers: string[]): Read =>
   ({ id: iso, url, named: url, take: markers.map((text, i) => ({ as: "has", text, name: `marker${i + 1}` })) });
 const repoRuns = (repo: string): Read => ({
   id: `${repo.split("/")[1]}-ci`, url: `https://api.github.com/repos/${repo}/actions/runs?per_page=1&status=completed`, named: repo.split("/")[1]!,
-  take: [{ as: "value", path: "workflow_runs.0.conclusion", name: "latest" }, { as: "value", path: "workflow_runs.0.created_at", name: "at" }],
+  take: [{ as: "value", path: "workflow_runs.0.conclusion", name: "latest" }, { as: "value", path: "workflow_runs.0.created_at", name: "at", trend: true }],
 });
 const repoOpen = (repo: string): Read => ({
   id: `${repo.split("/")[1]}-repo`, url: `https://api.github.com/repos/${repo}`, named: repo.split("/")[1]!,
-  take: [{ as: "value", path: "open_issues_count", name: "open" }, { as: "value", path: "pushed_at", name: "pushedAt" }],
+  take: [{ as: "value", path: "open_issues_count", name: "open" }, { as: "value", path: "pushed_at", name: "pushedAt", trend: true }],
 });
 const activity = (bot: string): Read => ({
   id: "activity", url: `https://itonami.cloud/api/v1/grok-bots/bots/${bot}/activity`, named: `/api/v1/grok-bots/bots/${bot}/activity`,
-  take: [{ as: "value", path: "data.0.activity_id", name: "latest" }, { as: "value", path: "data.0.type", name: "type" }, { as: "value", path: "data.0.occurred_at", name: "at" }],
+  take: [{ as: "value", path: "data.0.activity_id", name: "latest" }, { as: "value", path: "data.0.type", name: "type" }, { as: "value", path: "data.0.occurred_at", name: "at", trend: true }],
 });
 const model = (id: string, repo: string): Read =>
-  ({ id, url: `https://huggingface.co/api/models/${repo}`, named: repo, take: [{ as: "value", path: "downloads", name: "downloads" }] });
+  ({ id, url: `https://huggingface.co/api/models/${repo}`, named: repo, take: [{ as: "value", path: "downloads", name: "downloads", trend: true }] });
 
 export const WATCHES: Readonly<Record<string, Watch>> = {
   "kumiai-sources": {
@@ -100,7 +101,7 @@ export const WATCHES: Readonly<Record<string, Watch>> = {
       status("btc-usd", "https://api.coinbase.com/v2/prices/BTC-USD/spot", "Coinbase BTC-USD", { as: "value", path: "data.amount" }),
       status("torihiki-book", "https://torihiki-node.04-feasts-minded.workers.dev/book", "https://torihiki-node.04-feasts-minded.workers.dev/head|/book",
         { as: "value", path: "bids.0.level", name: "bid" }, { as: "value", path: "asks.0.level", name: "ask" }, { as: "value", path: "resting", name: "resting" }),
-      status("torihiki-head", "https://torihiki-node.04-feasts-minded.workers.dev/head", "https://torihiki-node.04-feasts-minded.workers.dev/head|/book", { as: "value", path: "height", name: "height" }),
+      status("torihiki-head", "https://torihiki-node.04-feasts-minded.workers.dev/head", "https://torihiki-node.04-feasts-minded.workers.dev/head|/book", { as: "value", path: "height", name: "height", trend: true }),
       status("x402", "https://x402.nexus/catalog", "x402.nexus", { as: "value", path: "count", name: "items" }),
       status("models", "https://api.murakumo.cloud/v1/models", "https://api.murakumo.cloud/v1/models", { as: "count", path: "data", name: "offered" }),
     ],
