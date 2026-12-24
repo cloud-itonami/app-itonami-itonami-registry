@@ -23,6 +23,10 @@ jobs:
           cache: pnpm
       - name: EDN <-> .osdk.mts lossless parity
         run: pnpm osdk:parity
+      - name: Bot records follow the model and the manifests
+        run: |
+          node scripts/bot-records.mts --check
+          node --test tests/bot-records.test.mts
       - name: Install @osdk/maker
         run: pnpm install --frozen-lockfile
       - name: Compile ontology.mts with @osdk/maker

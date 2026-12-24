@@ -15,3 +15,5 @@ candidate-reviews.json records the separately dated review of previously pending
 `actors.json` indexes public Kotoba actor repositories by pinned commit and identity-file sha256 (ADR 0011). It is a reference, not a copy, is not in `index.json`, grants no authority, and changes no owning repository. Regenerate with `scripts/build_actor_catalog.py`.
 
 `datasets/lei.json` (185 entries) and `datasets/municipality.json` (62 entries): their repositories were deleted on 2026-11-17 after the substance moved into `skills/knowledge/corporate-entity-knowledge` (ADR 0017) and `skills/knowledge/municipal-ordinance-knowledge` (ADR 0018). The pins and digests stay as historical provenance of those skills; the repository URLs no longer resolve. Read the data from the skills, not from these catalogs.
+
+`bot-records.json` holds one record per bot: seven measured dimensions of its maturity and, where it has one, its goal (ADR 0021). It grants no authority and starts nothing. Check with `node scripts/bot-records.mts --check`.
