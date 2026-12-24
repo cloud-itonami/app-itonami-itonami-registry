@@ -13,15 +13,24 @@ APP = ROOT / 'android/assoc'
 RUNTIME_COMMIT = '05fc7c5c62ca0e44fc9d7539fe9834ec9a6b0b14'
 RUNTIME_PATH = 'lib/kotoba.wasmWebcomponent/src/kotoba-client-runtime.js'
 RUNTIME_SHA256 = '5a950051c484a992caba0ad9edff780938648f9cade0b18f2d016812742ee6fb'
+PINNED = APP / 'pinned'
 SCRIPT = '<script src="./assoc.js" defer></script>'
 
 
 def pinned_source(path, expected_sha256):
+    """Return the pinned file. A copy named by its digest is kept, so a later build works without network."""
+    kept = PINNED / expected_sha256
+    if kept.is_file():
+        data = kept.read_bytes()
+        if hashlib.sha256(data).hexdigest() == expected_sha256:
+            return data
     url = f'https://raw.githubusercontent.com/kotoba-lang/kotoba/{RUNTIME_COMMIT}/{path}'
     with urlopen(url, timeout=30) as response:
         data = response.read()
     if hashlib.sha256(data).hexdigest() != expected_sha256:
         raise ValueError(f'Kotoba source SHA-256 mismatch: {path}')
+    PINNED.mkdir(parents=True, exist_ok=True)
+    kept.write_bytes(data)
     return data
 
 

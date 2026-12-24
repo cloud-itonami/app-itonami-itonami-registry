@@ -4,6 +4,7 @@
   "scripts": {
     "android:init": "tauri android init --ci && python3 configure-android.py",
     "android:apk": "tauri android build --apk --debug --ci",
+    "android:apk:release": "tauri android build --apk --ci --target aarch64 --target x86_64",
     "tauri": "tauri"
   },
   "devDependencies": {
