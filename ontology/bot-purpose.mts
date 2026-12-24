@@ -21,7 +21,7 @@ export const REASONS = {
   "no-job": "the profile pins no repeated job; it only answers when someone asks",
   "job-off": "every pinned job is switched off in the source",
   "no-recipient": "nothing exists yet that takes the result",
-  "needs-checkout": "its job works in a local checkout or needs a build tool the bot host does not have",
+  "needs-checkout": "its job works in a local checkout, or runs a build or script tool the runner does not offer",
   "needs-credential": "its job needs a key, a mailbox or a private store",
   "publishes": "its job is to publish or deploy, which stays a step of its own",
   "needs-old-host": "its job reads files or private addresses of the retired bot host",

@@ -106,7 +106,7 @@ export function fromManifest(m: PinnedManifest): Pick<Record<Dimension, Measurem
   const files = new Set(m.profile.files.map((f) => f.path));
   const evidence = `profiles/${m.id}/manifest.json`;
   if (m.generatedRun) return {
-    typedProfile: { status: "pass", detail: "itonami.edn generated from the pinned files", evidence: `profiles/${m.id}/run/itonami.edn` },
+    typedProfile: files.has("itonami.edn") ? { status: "pass", detail: "itonami.edn pinned", evidence } : { status: "pass", detail: "itonami.edn generated from the pinned files", evidence: `profiles/${m.id}/run/itonami.edn` },
     authority: { status: "pass", detail: "role authority generated, each right quoted from the source", evidence: `profiles/${m.id}/run/yakuwari.edn` },
   };
   return {

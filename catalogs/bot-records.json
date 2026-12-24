@@ -11022,8 +11022,8 @@
    "dimensions": {
     "typedProfile": {
      "status": "pass",
-     "detail": "itonami.edn generated from the pinned files",
-     "evidence": "profiles/murakumo-adnetwork/run/itonami.edn"
+     "detail": "itonami.edn pinned",
+     "evidence": "profiles/murakumo-adnetwork/manifest.json"
     },
     "sourceFiles": {
      "status": "pass",
@@ -16308,8 +16308,8 @@
    "dimensions": {
     "typedProfile": {
      "status": "pass",
-     "detail": "itonami.edn generated from the pinned files",
-     "evidence": "profiles/yabai-intel/run/itonami.edn"
+     "detail": "itonami.edn pinned",
+     "evidence": "profiles/yabai-intel/manifest.json"
     },
     "sourceFiles": {
      "status": "pass",
