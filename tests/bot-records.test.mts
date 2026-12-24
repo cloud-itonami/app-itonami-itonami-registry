@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { test } from "node:test";
-import { fromManifest, lastRun, score, summarize, validateBotRecords, type BotRecord, type BotRecords, type PinnedManifest } from "../ontology/bot-record.mts";
+import { fromManifest, lastRun, score, sourceFiles, summarize, validateBotRecords, type BotRecord, type BotRecords, type PinnedManifest } from "../ontology/bot-record.mts";
 
 const ROOT = join(import.meta.dirname, "..");
 const read = (p: string) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
@@ -48,8 +48,15 @@ test("private data is refused", () => {
 });
 test("unmeasured lowers the coverage, not the score", () => {
   const m = (status: any) => ({ status, detail: "x", evidence: "y" });
-  const d = { typedProfile: m("pass"), authority: m("unmeasured"), scheduler: m("fail"), lastRun: m("partial"), evaluation: m("unmeasured"), boundApp: m("not-applicable"), disclosure: m("unmeasured") };
+  const d = { typedProfile: m("pass"), sourceFiles: m("not-applicable"), authority: m("unmeasured"), scheduler: m("fail"), lastRun: m("partial"), evaluation: m("unmeasured"), boundApp: m("not-applicable"), disclosure: m("unmeasured") };
   assert.deepEqual(score(d), { score: 50, coveragePct: 50 });
+});
+test("a profile whose repository is gone fails unless the registry keeps its files", () => {
+  const m = (storage?: "registry"): PinnedManifest => ({ id: "x", profile: { repository: "o/r", files: [], ...(storage ? { storage } : {}) } });
+  assert.deepEqual((["readable", "private", "gone", undefined] as const).map((r) => sourceFiles(m(), r).status), ["pass", "fail", "fail", "unmeasured"]);
+  assert.equal(sourceFiles(m("registry"), "gone").status, "pass");
+  const kept = manifests.find((x) => x.profile.storage === "registry")!;
+  assert.throws(() => validateBotRecords(edit(kept.id, (r) => { r.dimensions.sourceFiles = sourceFiles(m(), "gone"); }), manifests), /disagree on the kept copy/);
 });
 test("a run older than seven days is only partial", () => {
   assert.equal(lastRun("2026-12-24T00:00:00Z", "2026-12-24T12:00:00Z", "x").status, "pass");

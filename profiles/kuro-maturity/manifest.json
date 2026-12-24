@@ -38,6 +38,7 @@
         "sha256": "4303fe039e758cb9c97b63f9057180d64516ab8c35a7afba6e39c185ed82e3ac",
         "bytes": 123
       }
-    ]
+    ],
+    "storage": "registry"
   }
 }
