@@ -10,6 +10,7 @@ from build_index import ROOT, entries, frontmatter
 from profile_tree import allowed, tree_checksum
 from profile_status import load_declared
 import repo_redirects
+import secret_scan
 
 
 def read(path):
@@ -67,6 +68,7 @@ def validate(root=ROOT):
             raise ValueError(f'Symlink refused: {p}')
         if p.is_file() and (p.name.startswith('._') or p.name == '.env' or p.suffix in ['.db', '.sqlite', '.jsonl']):
             raise ValueError(f'Runtime/secret/cache artifact refused: {p}')
+    secret_scan.check(root)
     schemas = [read(p) for p in sorted((root / 'schemas/hermes').glob('*.json')) if p.name != 'provenance.json']
     registry = Registry().with_resources((s['$id'], Resource.from_contents(s)) for s in schemas)
     for schema in schemas:
