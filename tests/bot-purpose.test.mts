@@ -37,6 +37,18 @@ test("a right or a source that no pinned file names is refused", () => {
   const w = WATCHES.samu!;
   assert.match(watchErrors("samu", w, job()).join("\n"), /no pinned file names the right read_public_source[\s\S]*no pinned file names/);
 });
+test("a peer that the source does not name is refused", () => {
+  const w = WATCHES["public-bots-registrar"]!;
+  const files = { "SOUL.md": Object.values(w.rights).concat(w.start.source, w.peer!.named, ...w.reads.map((r) => r.named)).join("\n") };
+  assert.deepEqual(watchErrors("public-bots-registrar", w, files), []);
+  assert.match(watchErrors("public-bots-registrar", { ...w, peer: { ...w.peer!, botId: "samu" } }, files).join(), /does not name another bot/);
+  assert.match(watchErrors("public-bots-registrar", { ...w, peer: { ...w.peer!, named: "awai-arb says so" } }, files).join(), /no pinned file names the peer/);
+});
+test("a dot that is switched off says why", () => {
+  const doc = published() as any;
+  delete doc.records.find((r: any) => r.id === "dot-honne-shushu").purpose;
+  assert.match(problems(doc, all).join("\n"), /dot-honne-shushu: the record does not say why/);
+});
 test("a profile is merged only into a bot that runs", () => {
   const doc = published() as any;
   const [id, [into]] = Object.entries(SAME_JOB).find(([, [t]]) => t in WATCHES)!;
@@ -47,10 +59,10 @@ test("a new pin makes the generated files stale", () => {
   const moved = all.map((m) => (m.id === "samu" ? { ...m, profile: { ...m.profile, checksum: "sha256-tree:0" } } : m));
   assert.match(problems(published(), moved).join("\n"), /samu: run files come from an older pin/);
 });
-test("run files grant two rights and block the rest", () => {
+test("run files grant two rights, a third only for a named peer, and block the rest", () => {
   for (const id of Object.keys(WATCHES)) {
     const files = runFiles(JSON.parse(readFileSync(join(ROOT, "profiles", id, "run/watch.json"), "utf8")) as WatchFile);
-    assert.equal(files["yakuwari.edn"]!.match(/:decision :autonomous/g)!.length, 2, id);
+    assert.equal(files["yakuwari.edn"]!.match(/:decision :autonomous/g)!.length, WATCHES[id]!.peer ? 3 : 2, id);
     for (const c of ["publish", "send_message", "spend_or_trade", "use_credential", "use_paid_inference", "external_write"]) assert.ok(files["yakuwari.edn"]!.includes(`{:capability :${c} :decision :blocked}`), `${id} ${c}`);
   }
 });

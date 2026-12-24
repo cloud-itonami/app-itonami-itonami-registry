@@ -1,0 +1,73 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "kaikei",
+ "derivedFrom": "sha256-tree:008f91b43f37af820a3c35d556a401bc75b63aadd4789d0c89353e5707209ec9",
+ "neededBy": "the users of the bookkeeping app Kaikei, which runs in the browser from itonami.cloud/sites/app/kaikei/",
+ "ask": "Is the bookkeeping app served complete, with its trial balance and balance sheet, and did its repository change?",
+ "start": {
+  "source": "40 2 * * *",
+  "onCalendar": "*-*-* 02:40:00 Asia/Tokyo",
+  "everyHours": 24
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "scripts/kaikei_evidence.py",
+   "sha256": "5fda6b6938f189f89f8613d08417eb76cfc8a7dc8010b1da8ccf00c50f4c8dc8",
+   "quote": "kaikei repo evidence. read-only."
+  },
+  "save_finding": {
+   "file": "SOUL.md",
+   "sha256": "f2c3a87e858c7758b911a393f9604554ece9783368f6a53b7c18d2b55b58c44e",
+   "quote": "最も重大な差分 1 件を findings に落とす"
+  }
+ },
+ "reads": [
+  {
+   "id": "app",
+   "url": "https://itonami.cloud/sites/app/kaikei/",
+   "named": "kaikei",
+   "take": [
+    {
+     "as": "has",
+     "text": "app.cljs",
+     "name": "loadsTheApp"
+    }
+   ]
+  },
+  {
+   "id": "core",
+   "url": "https://itonami.cloud/sites/app/kaikei/kaikei/core.cljs",
+   "named": "kaikei",
+   "take": [
+    {
+     "as": "has",
+     "text": "trial-balance",
+     "name": "trialBalance"
+    },
+    {
+     "as": "has",
+     "text": "balance-sheet",
+     "name": "balanceSheet"
+    }
+   ]
+  },
+  {
+   "id": "repo",
+   "url": "https://api.github.com/repos/cloud-itonami/app-itonami-kaikei",
+   "named": "cloud-itonami/kaikei",
+   "take": [
+    {
+     "as": "value",
+     "path": "open_issues_count",
+     "name": "open"
+    },
+    {
+     "as": "value",
+     "path": "pushed_at",
+     "name": "pushedAt",
+     "trend": true
+    }
+   ]
+  }
+ ]
+}

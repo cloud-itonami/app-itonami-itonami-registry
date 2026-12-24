@@ -25,6 +25,7 @@ export const REASONS = {
   "needs-credential": "its job needs a key, a mailbox or a private store",
   "publishes": "its job is to publish or deploy, which stays a step of its own",
   "needs-old-host": "its job reads files or private addresses of the retired bot host",
+  "no-public-input": "its real input would be what people say, and no public source gives that without personal data",
 } as const;
 export type Reason = keyof typeof REASONS;
 
@@ -52,6 +53,8 @@ export interface Watch {
   readonly reads: readonly Read[];
   /** The sentences of the pinned files that name the two rights a watch needs. */
   readonly rights: { readonly read_public_source: string; readonly save_finding: string };
+  /** Another bot whose newest receipt this bot uses for a shared goal; `named` is the sentence that names that bot. */
+  readonly peer?: { readonly botId: string; readonly jobId: string; readonly goal: string; readonly named: string };
   /** Schedule as the pinned job states it, and as a systemd calendar expression. */
   readonly start: { readonly source: string; readonly onCalendar: string; readonly everyHours: number };
 }
@@ -110,7 +113,7 @@ export const WATCHES: Readonly<Record<string, Watch>> = {
   },
   "fleet-capability-watch": {
     neededBy: "the operators of api.murakumo.cloud, who choose which models the fleet serves",
-    ask: "Did a model appear, vanish or change its state on the gateway, or did a candidate become unavailable? Downloads are a trend, not a finding.",
+    ask: "Did a model appear, vanish or change its state on our gateway (pages gateway and catalog)? Or is a candidate gone from Hugging Face (the other pages)? A candidate is not on our gateway. Downloads are a trend, not a finding.",
     reads: [
       status("gateway", "https://api.murakumo.cloud/v1/models", "/v1/models", { as: "count", path: "data", name: "models" }, { as: "hits", text: "\"is_ready\":false", name: "notReady" }),
       status("catalog", "https://api.murakumo.cloud/infer/models", "/infer/models", { as: "hits", text: "\"id\":", name: "entries" }),
@@ -140,6 +143,7 @@ export const WATCHES: Readonly<Record<string, Watch>> = {
         { as: "value", path: "tenants.registryEntries", name: "entries" }, { as: "value", path: "version", name: "appVersion" }),
       status("catalog", "https://itonami.cloud/api/marketplace/public-bots/catalog", "`GET /catalog`", { as: "has", text: "awai-arb", name: "hasAwaiArb" }),
     ],
+    peer: { botId: "awai-arb", jobId: "watch", goal: "Whoever finds awai-arb in the catalogue should get a bot that works. Is it listed, and did it really read its sources in its last run?", named: "`awai-arb` を itonami.cloud の public bots live registry に登録するまで担当する。" },
     rights: { read_public_source: "`GET /api/marketplace/public-bots/metrics`", save_finding: "Report the live public-bots registry state" },
     start: { source: "every 1440m", onCalendar: "*-*-* 08:20:00 Asia/Tokyo", everyHours: 24 },
   },
@@ -230,6 +234,39 @@ export const WATCHES: Readonly<Record<string, Watch>> = {
     rights: { read_public_source: "Inspect evidence freshness, maturity-ledger drift", save_finding: "Report exact timestamps and evidence" },
     start: { source: "23 0-23/6 * * *", onCalendar: "*-*-* 00/6:23:00 Asia/Tokyo", everyHours: 6 },
   },
+  "tobari": {
+    neededBy: "the mail relay of itonami.cloud (cloud-itonami/app-itonami-mail-relay) and the design of the network relay",
+    ask: "Do the relay and the two mail entrances answer, and did one of them change since the last check?",
+    reads: [
+      status("relay", "https://relay.itonami.cloud/health", "https://relay.itonami.cloud/health"),
+      status("mail-ingest", "https://mail-ingest.kotobase.net/health", "https://mail-ingest.kotobase.net/health"),
+      status("smtp", "https://smtp.kotobase.net/", "https://smtp.kotobase.net/"),
+    ],
+    rights: { read_public_source: "curl -sS -o /dev/null -w '%{http_code}' --max-time 8 https://relay.itonami.cloud/health", save_finding: "結果を 3 行以内で" },
+    start: { source: "19 6 * * *", onCalendar: "*-*-* 06:19:00 Asia/Tokyo", everyHours: 24 },
+  },
+  "kaikei": {
+    neededBy: "the users of the bookkeeping app Kaikei, which runs in the browser from itonami.cloud/sites/app/kaikei/",
+    ask: "Is the bookkeeping app served complete, with its trial balance and balance sheet, and did its repository change?",
+    reads: [
+      status("app", "https://itonami.cloud/sites/app/kaikei/", "kaikei", { as: "has", text: "app.cljs", name: "loadsTheApp" }),
+      status("core", "https://itonami.cloud/sites/app/kaikei/kaikei/core.cljs", "kaikei", { as: "has", text: "trial-balance", name: "trialBalance" }, { as: "has", text: "balance-sheet", name: "balanceSheet" }),
+      { ...repoOpen("cloud-itonami/app-itonami-kaikei"), id: "repo", named: "cloud-itonami/kaikei" },
+    ],
+    rights: { read_public_source: "kaikei repo evidence. read-only.", save_finding: "最も重大な差分 1 件を findings に落とす" },
+    start: { source: "40 2 * * *", onCalendar: "*-*-* 02:40:00 Asia/Tokyo", everyHours: 24 },
+  },
+  "kaisya": {
+    neededBy: "the visitors of the company portal kaisya.itonami.cloud",
+    ask: "Does the company portal answer, and is its public entry page still in the repository?",
+    reads: [
+      status("portal", "https://kaisya.itonami.cloud/", "kaisya.itonami.cloud", { as: "has", text: "</html>", name: "complete" }),
+      status("entry", "https://raw.githubusercontent.com/cloud-itonami/app-itonami-kaisya/main/public/index.html", "cloud-itonami/kaisya", { as: "has", text: "</html>", name: "complete" }),
+      { ...repoOpen("cloud-itonami/app-itonami-kaisya"), id: "repo", named: "cloud-itonami/kaisya" },
+    ],
+    rights: { read_public_source: "kaisya repo evidence. read-only.", save_finding: "最も重大な差分 1 件を findings に落とす" },
+    start: { source: "0 3 * * *", onCalendar: "*-*-* 03:00:00 Asia/Tokyo", everyHours: 24 },
+  },
   "yabai-intel": {
     neededBy: "the abuse-infrastructure pages of the Hyakka wiki, which need live public feeds",
     ask: "Which feed grew, shrank or stopped answering? Counts only, never a single address or person.",
@@ -265,6 +302,13 @@ export const SAME_JOB: Readonly<Record<string, readonly [string, string]>> = {
 
 export const NO_RECIPIENT: Readonly<Record<string, string>> = {
   "hiraku-kyozai": "公開はしない。`ready/` に入った教材を公開するかは operator が決める。",
+};
+
+const EXAMPLE_ONLY: PurposeRecord = { kind: "definition-only", reason: "no-public-input", evidence: "cloud-itonami/itonami ontology/bot-jobs.mts NO_SOURCE: it could only read a bundled example" };
+/** Dots whose timer is switched off for good, by the same rule. No owner step holds one of them. */
+export const STOPPED_DOTS: Readonly<Record<string, PurposeRecord>> = {
+  "dot-otaku-mokuroku": { kind: "merged", reason: "same-job", evidence: "it measured the same catalogue that the market, medical, company and payment dots measure together", into: "dot-shijo-chishiki-mokuroku" },
+  "dot-honne-shushu": EXAMPLE_ONLY, "dot-honne-bunseki": EXAMPLE_ONLY, "dot-dokushinjutsu-shushu": EXAMPLE_ONLY, "dot-dokushinjutsu-bunseki": EXAMPLE_ONLY,
 };
 
 export interface Job { readonly enabled?: boolean; readonly script?: string | null; readonly prompt?: string | null; readonly schedule?: unknown }
@@ -321,6 +365,8 @@ export function watchErrors(id: string, w: Watch, files: PinnedText): string[] {
   if (!quotedIn(files, w.start.source)) e.push(`${id}: no pinned job has the schedule ${w.start.source}`);
   if (w.reads.length === 0 || w.reads.length > 40) e.push(`${id}: a watch needs 1 to 40 reads`);
   if (new Set(w.reads.map((r) => r.id)).size !== w.reads.length) e.push(`${id}: duplicate read id`);
+  if (w.peer && !quotedIn(files, w.peer.named)) e.push(`${id}: no pinned file names the peer ${w.peer.botId}`);
+  if (w.peer && (w.peer.botId === id || !w.peer.named.includes(w.peer.botId))) e.push(`${id}: the quote does not name another bot`);
   for (const r of w.reads) {
     if (!/^[A-Za-z0-9-]+$/.test(r.id)) e.push(`${id}.${r.id}: id`);
     if (!r.url.startsWith("https://")) e.push(`${id}.${r.id}: only https`);
@@ -341,7 +387,7 @@ export interface WatchFile extends Omit<Watch, "rights"> {
   readonly id: string;
   /** Tree checksum of the pinned profile this was generated from; a new pin needs a new file. */
   readonly derivedFrom: string;
-  readonly rights: Readonly<Record<keyof Watch["rights"], Quote>>;
+  readonly rights: Readonly<Record<keyof Watch["rights"], Quote> & { read_peer_receipt?: Quote }>;
 }
 
 export function watchFile(id: string, w: Watch, files: PinnedText, manifest: { readonly checksum: string; readonly files: readonly { path: string; sha256: string }[] }): WatchFile {
@@ -350,8 +396,8 @@ export function watchFile(id: string, w: Watch, files: PinnedText, manifest: { r
     return { file, sha256: manifest.files.find((f) => f.path === file)!.sha256, quote };
   };
   return {
-    schemaVersion: "itonami.bot-watch.v1", id, derivedFrom: manifest.checksum, neededBy: w.neededBy, ask: w.ask, start: w.start,
-    rights: { read_public_source: right(w.rights.read_public_source), save_finding: right(w.rights.save_finding) }, reads: w.reads,
+    schemaVersion: "itonami.bot-watch.v1", id, derivedFrom: manifest.checksum, neededBy: w.neededBy, ask: w.ask, start: w.start, ...(w.peer ? { peer: w.peer } : {}),
+    rights: { read_public_source: right(w.rights.read_public_source), save_finding: right(w.rights.save_finding), ...(w.peer ? { read_peer_receipt: right(w.peer.named) } : {}) }, reads: w.reads,
   };
 }
 

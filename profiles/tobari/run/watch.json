@@ -1,0 +1,44 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "tobari",
+ "derivedFrom": "sha256-tree:5a495f005df3289a185e7a9cf495b6712cfe3e8ad27486068f61b967b5254f9f",
+ "neededBy": "the mail relay of itonami.cloud (cloud-itonami/app-itonami-mail-relay) and the design of the network relay",
+ "ask": "Do the relay and the two mail entrances answer, and did one of them change since the last check?",
+ "start": {
+  "source": "19 6 * * *",
+  "onCalendar": "*-*-* 06:19:00 Asia/Tokyo",
+  "everyHours": 24
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "cron/jobs.json",
+   "sha256": "b05d588ae7f37f2e2fcff8edec9ab8a05fed7cb585928e50ee9a602d8709e095",
+   "quote": "curl -sS -o /dev/null -w '%{http_code}' --max-time 8 https://relay.itonami.cloud/health"
+  },
+  "save_finding": {
+   "file": "cron/jobs.json",
+   "sha256": "b05d588ae7f37f2e2fcff8edec9ab8a05fed7cb585928e50ee9a602d8709e095",
+   "quote": "結果を 3 行以内で"
+  }
+ },
+ "reads": [
+  {
+   "id": "relay",
+   "url": "https://relay.itonami.cloud/health",
+   "named": "https://relay.itonami.cloud/health",
+   "take": []
+  },
+  {
+   "id": "mail-ingest",
+   "url": "https://mail-ingest.kotobase.net/health",
+   "named": "https://mail-ingest.kotobase.net/health",
+   "take": []
+  },
+  {
+   "id": "smtp",
+   "url": "https://smtp.kotobase.net/",
+   "named": "https://smtp.kotobase.net/",
+   "take": []
+  }
+ ]
+}

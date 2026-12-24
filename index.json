@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1",
-  "generated": "2026-12-24T17:16:17.973293Z",
+  "generated": "2026-12-24T20:47:55.749870Z",
   "count": 1364,
   "entries": [
     {
@@ -23779,7 +23779,7 @@
         "itonami": "*"
       },
       "path": "profiles/fleet-capability-watch",
-      "checksum": "sha256:529534e83b50c5044763969bf96de9248814a5369a5ccbd6cd067b741c498da0",
+      "checksum": "sha256:cb9f08edce33c7d08a283b851f9374bd576efc2560771f71ba4183d4c227f7a8",
       "profileChecksum": "sha256-tree:7abd81cc58340324e427dc7b5bc1edbe20522dd39cf2d218541bfffc801fb434"
     },
     {
@@ -24963,7 +24963,7 @@
         "itonami": "*"
       },
       "path": "profiles/kaikei",
-      "checksum": "sha256:441c499712dc4510e0c8e80f6c7f37895661a6e9d974c851ecc82a46b053279e",
+      "checksum": "sha256:30aae6864f0ec25049ea19feb94101af9453b5bf2e1cf21d2324c78f7fbca5cc",
       "profileChecksum": "sha256-tree:008f91b43f37af820a3c35d556a401bc75b63aadd4789d0c89353e5707209ec9"
     },
     {
@@ -24979,7 +24979,7 @@
         "itonami": "*"
       },
       "path": "profiles/kaisya",
-      "checksum": "sha256:2609efaad7a67f5a4d1bc380cd702a8437faa0da05ff0d756af7959fb39d98b9",
+      "checksum": "sha256:aba7e23b7b3ecce24cf0fccfd84830a80f65e75179475080d434fc9bab1472da",
       "profileChecksum": "sha256-tree:4a75ec39e9de3627caa612cf5ff80453b020bc14ad33d71da7274f67c3f4d719"
     },
     {
@@ -26003,7 +26003,7 @@
         "itonami": "*"
       },
       "path": "profiles/public-bots-registrar",
-      "checksum": "sha256:8df9f7466fabc89b1d29ea7ad21e712d61fe1a13a4310a2d4d78616ff45c2746",
+      "checksum": "sha256:4fa7e6e0bbcbc4d7d1f32233e91fe251990319038c1061e0ed01cba7cf8f575a",
       "profileChecksum": "sha256-tree:d69677d1b0a2d4521da1131dca197425c39769bf7e6fccd912ccd0cdaf1a5bc5"
     },
     {
@@ -26355,7 +26355,7 @@
         "itonami": "*"
       },
       "path": "profiles/tobari",
-      "checksum": "sha256:ccefad0e4acff1aeebb60e662a4049547c1f43c7e7925fb2ad3ae1b8a44b52b6",
+      "checksum": "sha256:10e8acc58fc0b21417d0391a7c2922091ca60ce9d41e9e318857161bea3249db",
       "profileChecksum": "sha256-tree:5a495f005df3289a185e7a9cf495b6712cfe3e8ad27486068f61b967b5254f9f"
     },
     {

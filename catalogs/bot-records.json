@@ -7,13 +7,13 @@
   "bots": {
    "registry-profile": 239,
    "retired-profile": 21,
-   "manimani-dot": 49
+   "manimani-dot": 51
   },
   "byDimension": {
    "registry-profile": {
     "typedProfile": {
-     "pass": 49,
-     "partial": 190,
+     "pass": 52,
+     "partial": 187,
      "fail": 0,
      "unmeasured": 0,
      "not-applicable": 0
@@ -26,8 +26,8 @@
      "not-applicable": 0
     },
     "authority": {
-     "pass": 24,
-     "partial": 215,
+     "pass": 27,
+     "partial": 212,
      "fail": 0,
      "unmeasured": 0,
      "not-applicable": 0
@@ -70,7 +70,7 @@
    },
    "manimani-dot": {
     "typedProfile": {
-     "pass": 49,
+     "pass": 51,
      "partial": 0,
      "fail": 0,
      "unmeasured": 0,
@@ -81,56 +81,56 @@
      "partial": 0,
      "fail": 0,
      "unmeasured": 0,
-     "not-applicable": 49
+     "not-applicable": 51
     },
     "authority": {
      "pass": 0,
      "partial": 0,
      "fail": 0,
-     "unmeasured": 49,
+     "unmeasured": 51,
      "not-applicable": 0
     },
     "scheduler": {
-     "pass": 35,
+     "pass": 32,
      "partial": 0,
      "fail": 0,
      "unmeasured": 0,
-     "not-applicable": 14
+     "not-applicable": 19
     },
     "lastRun": {
      "pass": 29,
      "partial": 0,
      "fail": 5,
-     "unmeasured": 15,
+     "unmeasured": 17,
      "not-applicable": 0
     },
     "evaluation": {
      "pass": 0,
      "partial": 0,
      "fail": 0,
-     "unmeasured": 49,
+     "unmeasured": 51,
      "not-applicable": 0
     },
     "boundApp": {
      "pass": 46,
      "partial": 0,
      "fail": 0,
-     "unmeasured": 3,
+     "unmeasured": 5,
      "not-applicable": 0
     },
     "disclosure": {
      "pass": 0,
      "partial": 0,
      "fail": 0,
-     "unmeasured": 49,
+     "unmeasured": 51,
      "not-applicable": 0
     }
    }
   },
   "purposes": {
-   "run": 16,
+   "run": 19,
    "merged": 15,
-   "definition-only": 208
+   "definition-only": 205
   },
   "goals": {
    "total": 63,
@@ -3165,6 +3165,11 @@
    "id": "dot-dokushinjutsu-bunseki",
    "kind": "manimani-dot",
    "source": "https://github.com/cloud-itonami/itonami",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-public-input",
+    "evidence": "cloud-itonami/itonami ontology/bot-jobs.mts NO_SOURCE: it could only read a bundled example"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -3180,9 +3185,8 @@
      "detail": "the receipt does not state the dot's authority"
     },
     "scheduler": {
-     "status": "pass",
-     "detail": "timer active: itonami-dokushinjutsu-dot@bunseki",
-     "evidence": "systemctl --user list-timers (2026-12-24T13:27:00Z)"
+     "status": "not-applicable",
+     "detail": "timer switched off: no-public-input"
     },
     "lastRun": {
      "status": "unmeasured",
@@ -3202,12 +3206,17 @@
     }
    },
    "score": 100,
-   "coveragePct": 28
+   "coveragePct": 16
   },
   {
    "id": "dot-dokushinjutsu-shushu",
    "kind": "manimani-dot",
    "source": "https://github.com/cloud-itonami/itonami",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-public-input",
+    "evidence": "cloud-itonami/itonami ontology/bot-jobs.mts NO_SOURCE: it could only read a bundled example"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -3223,9 +3232,8 @@
      "detail": "the receipt does not state the dot's authority"
     },
     "scheduler": {
-     "status": "pass",
-     "detail": "timer active: itonami-dokushinjutsu-dot@shushu",
-     "evidence": "systemctl --user list-timers (2026-12-24T13:27:00Z)"
+     "status": "not-applicable",
+     "detail": "timer switched off: no-public-input"
     },
     "lastRun": {
      "status": "unmeasured",
@@ -3245,7 +3253,7 @@
     }
    },
    "score": 100,
-   "coveragePct": 28
+   "coveragePct": 16
   },
   {
    "id": "dot-dokushinjutsu-toko",
@@ -4402,6 +4410,12 @@
    "id": "dot-otaku-mokuroku",
    "kind": "manimani-dot",
    "source": "https://github.com/cloud-itonami/itonami",
+   "purpose": {
+    "kind": "merged",
+    "reason": "same-job",
+    "evidence": "it measured the same catalogue that the market, medical, company and payment dots measure together",
+    "into": "dot-shijo-chishiki-mokuroku"
+   },
    "dimensions": {
     "typedProfile": {
      "status": "pass",
@@ -4417,9 +4431,8 @@
      "detail": "the receipt does not state the dot's authority"
     },
     "scheduler": {
-     "status": "pass",
-     "detail": "timer active: itonami-otaku-dot@mokuroku",
-     "evidence": "systemctl --user list-timers (2026-12-24T13:27:00Z)"
+     "status": "not-applicable",
+     "detail": "timer switched off: same-job"
     },
     "lastRun": {
      "status": "pass",
@@ -4441,7 +4454,7 @@
     }
    },
    "score": 100,
-   "coveragePct": 57
+   "coveragePct": 50
   },
   {
    "id": "dot-otaku-sabun",
@@ -8978,15 +8991,15 @@
    "kind": "registry-profile",
    "source": "profiles/kaikei",
    "purpose": {
-    "kind": "definition-only",
-    "reason": "needs-checkout",
-    "evidence": "scripts/kaikei_evidence.py: usr/bin/env python3 \"\"\"kaikei repo evidence. read-only. MEASURE<"
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the users of the bookkeeping app Kaikei, which runs in the browser from itonami.cloud/sites/app/kaikei/"
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/kaikei/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/kaikei/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -8994,9 +9007,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-kaikei"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/kaikei/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/kaikei/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -9019,7 +9032,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -9027,15 +9040,15 @@
    "kind": "registry-profile",
    "source": "profiles/kaisya",
    "purpose": {
-    "kind": "definition-only",
-    "reason": "needs-checkout",
-    "evidence": "scripts/kaisya_evidence.py: usr/bin/env python3 \"\"\"kaisya repo evidence. read-only. MEASURE<"
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the visitors of the company portal kaisya.itonami.cloud"
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/kaisya/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/kaisya/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -9043,9 +9056,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-kaisya"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/kaisya/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/kaisya/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -9068,7 +9081,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -15225,15 +15238,15 @@
    "kind": "registry-profile",
    "source": "profiles/tobari",
    "purpose": {
-    "kind": "definition-only",
-    "reason": "needs-checkout",
-    "evidence": "cron/jobs.json: elay.itonami.cloud (3) 変化があれば nbb scripts/repo-search.cljs ohtt"
+    "kind": "run",
+    "reason": "needed-and-reachable",
+    "evidence": "needed by the mail relay of itonami.cloud (cloud-itonami/app-itonami-mail-relay) and the design of the network relay"
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/tobari/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files",
+     "evidence": "profiles/tobari/run/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -15241,9 +15254,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-mail-relay"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/tobari/itonami.json"
+     "status": "pass",
+     "detail": "role authority generated, each right quoted from the source",
+     "evidence": "profiles/tobari/run/yakuwari.edn"
     },
     "scheduler": {
      "status": "fail",
@@ -15268,7 +15281,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
+   "score": 70,
    "coveragePct": 62,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
@@ -16752,6 +16765,100 @@
    },
    "score": 100,
    "coveragePct": 37
+  },
+  {
+   "id": "dot-honne-shushu",
+   "kind": "manimani-dot",
+   "source": "https://github.com/cloud-itonami/itonami",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-public-input",
+    "evidence": "cloud-itonami/itonami ontology/bot-jobs.mts NO_SOURCE: it could only read a bundled example"
+   },
+   "dimensions": {
+    "typedProfile": {
+     "status": "pass",
+     "detail": "typed job in ontology/bot-jobs.mts of the itonami app",
+     "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
+    "authority": {
+     "status": "unmeasured",
+     "detail": "the receipt does not state the dot's authority"
+    },
+    "scheduler": {
+     "status": "not-applicable",
+     "detail": "timer switched off: no-public-input"
+    },
+    "lastRun": {
+     "status": "unmeasured",
+     "detail": "the receipt records no run"
+    },
+    "evaluation": {
+     "status": "unmeasured",
+     "detail": "no evaluation result read"
+    },
+    "boundApp": {
+     "status": "unmeasured",
+     "detail": "the receipt names no app"
+    },
+    "disclosure": {
+     "status": "unmeasured",
+     "detail": "no public account known"
+    }
+   },
+   "score": 100,
+   "coveragePct": 16
+  },
+  {
+   "id": "dot-honne-bunseki",
+   "kind": "manimani-dot",
+   "source": "https://github.com/cloud-itonami/itonami",
+   "purpose": {
+    "kind": "definition-only",
+    "reason": "no-public-input",
+    "evidence": "cloud-itonami/itonami ontology/bot-jobs.mts NO_SOURCE: it could only read a bundled example"
+   },
+   "dimensions": {
+    "typedProfile": {
+     "status": "pass",
+     "detail": "typed job in ontology/bot-jobs.mts of the itonami app",
+     "evidence": "https://github.com/cloud-itonami/itonami"
+    },
+    "sourceFiles": {
+     "status": "not-applicable",
+     "detail": "its code is part of the itonami app"
+    },
+    "authority": {
+     "status": "unmeasured",
+     "detail": "the receipt does not state the dot's authority"
+    },
+    "scheduler": {
+     "status": "not-applicable",
+     "detail": "timer switched off: no-public-input"
+    },
+    "lastRun": {
+     "status": "unmeasured",
+     "detail": "the receipt records no run"
+    },
+    "evaluation": {
+     "status": "unmeasured",
+     "detail": "no evaluation result read"
+    },
+    "boundApp": {
+     "status": "unmeasured",
+     "detail": "the receipt names no app"
+    },
+    "disclosure": {
+     "status": "unmeasured",
+     "detail": "no public account known"
+    }
+   },
+   "score": 100,
+   "coveragePct": 16
   }
  ]
 }

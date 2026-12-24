@@ -31,3 +31,7 @@ in a checkout on the retired host (JUN-1525).
 - CI decides again only for profiles whose files the registry holds. For the others it checks the tables, the
   checksum and the sha256 of each quoted file; the full run needs the pinned sources (`--sources`).
 - A `definition-only` profile becomes `run` when its condition changes, for example when its app exists.
+- 2026-12-25: `tobari`, `kaikei` and `kaisya` changed to `run`, because the pages and repositories they ask about are
+  public now. A watch may name one `peer`: its yakuwari.edn then grants `read_peer_receipt`, with the sentence of the
+  source that names the other bot. Five dots of the itonami app are switched off for good and carry a purpose too:
+  one is merged, four have no public input (`STOPPED_DOTS`). No owner step holds any of them.

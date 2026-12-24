@@ -1,0 +1,68 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "kaisya",
+ "derivedFrom": "sha256-tree:4a75ec39e9de3627caa612cf5ff80453b020bc14ad33d71da7274f67c3f4d719",
+ "neededBy": "the visitors of the company portal kaisya.itonami.cloud",
+ "ask": "Does the company portal answer, and is its public entry page still in the repository?",
+ "start": {
+  "source": "0 3 * * *",
+  "onCalendar": "*-*-* 03:00:00 Asia/Tokyo",
+  "everyHours": 24
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "scripts/kaisya_evidence.py",
+   "sha256": "962d95f598f55d29e56337bee1df36feb29940973c93c63dd985b31bbac6a172",
+   "quote": "kaisya repo evidence. read-only."
+  },
+  "save_finding": {
+   "file": "SOUL.md",
+   "sha256": "b75c6e726d4307f77298b9d0bc87cd0f57cce010fac58112ccfee96a66cad181",
+   "quote": "最も重大な差分 1 件を findings に落とす"
+  }
+ },
+ "reads": [
+  {
+   "id": "portal",
+   "url": "https://kaisya.itonami.cloud/",
+   "named": "kaisya.itonami.cloud",
+   "take": [
+    {
+     "as": "has",
+     "text": "</html>",
+     "name": "complete"
+    }
+   ]
+  },
+  {
+   "id": "entry",
+   "url": "https://raw.githubusercontent.com/cloud-itonami/app-itonami-kaisya/main/public/index.html",
+   "named": "cloud-itonami/kaisya",
+   "take": [
+    {
+     "as": "has",
+     "text": "</html>",
+     "name": "complete"
+    }
+   ]
+  },
+  {
+   "id": "repo",
+   "url": "https://api.github.com/repos/cloud-itonami/app-itonami-kaisya",
+   "named": "cloud-itonami/kaisya",
+   "take": [
+    {
+     "as": "value",
+     "path": "open_issues_count",
+     "name": "open"
+    },
+    {
+     "as": "value",
+     "path": "pushed_at",
+     "name": "pushedAt",
+     "trend": true
+    }
+   ]
+  }
+ ]
+}

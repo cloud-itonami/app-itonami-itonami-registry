@@ -62,7 +62,7 @@ export interface BotRecord {
   readonly id: string;
   readonly kind: Kind;
   readonly source: string;
-  /** What the profile is for (ADR 0022); only registered profiles have one. */
+  /** What the profile is for (ADR 0022); registered profiles have one, and dots that are switched off. */
   readonly purpose?: PurposeRecord;
   readonly dimensions: Readonly<Record<Dimension, Measurement>>;
   readonly score: number | "unmeasured";
@@ -146,7 +146,7 @@ export function summarize(records: readonly BotRecord[]): Summary {
   return {
     bots: Object.fromEntries(KINDS.map((k) => [k, records.filter((r) => r.kind === k).length])) as Record<Kind, number>,
     byDimension: { "registry-profile": count("registry-profile"), "manimani-dot": count("manimani-dot") },
-    purposes: Object.fromEntries(PURPOSES.map((p) => [p, records.filter((r) => r.purpose?.kind === p).length])) as Record<Purpose, number>,
+    purposes: Object.fromEntries(PURPOSES.map((p) => [p, records.filter((r) => r.kind === "registry-profile" && r.purpose?.kind === p).length])) as Record<Purpose, number>,
     goals: {
       total: goals.length, unitReached: goals.filter((g) => g === "reached").length,
       noPeerInput: goals.filter((g) => g === "no-peer-input").length, noRun: goals.filter((g) => g === "no-run").length,
@@ -173,7 +173,9 @@ export function validateBotRecords(doc: BotRecords, manifests: readonly PinnedMa
       if (!STATUSES.includes(m.status) || !m.detail) fail(`${r.id}.${d}: status or detail`);
       if (m.status in VALUE && !m.evidence) fail(`${r.id}.${d}: ${m.status} without evidence`);
     }
-    if ((r.kind === "registry-profile") !== (r.purpose !== undefined)) fail(`${r.id}: purpose`);
+    // A dot has a purpose only when its timer is switched off for good; it can never say that it runs.
+    const switchedOff = r.id.startsWith("dot-") && r.purpose !== undefined && r.purpose.kind !== "run" && r.dimensions.scheduler.status === "not-applicable";
+    if ((r.kind === "registry-profile" || switchedOff) !== (r.purpose !== undefined)) fail(`${r.id}: purpose`);
     if (r.purpose && !(PURPOSES.includes(r.purpose.kind) && r.purpose.reason in REASONS && r.purpose.evidence && (r.purpose.kind === "merged") === (r.purpose.into !== undefined))) fail(`${r.id}: purpose without its reason`);
     const s = score(r.dimensions);
     if (s.score !== r.score || s.coveragePct !== r.coveragePct) fail(`${r.id}: score is not derived from its dimensions`);

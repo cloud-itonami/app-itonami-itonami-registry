@@ -9,6 +9,12 @@
   "onCalendar": "*-*-* 08:20:00 Asia/Tokyo",
   "everyHours": 24
  },
+ "peer": {
+  "botId": "awai-arb",
+  "jobId": "watch",
+  "goal": "Whoever finds awai-arb in the catalogue should get a bot that works. Is it listed, and did it really read its sources in its last run?",
+  "named": "`awai-arb` を itonami.cloud の public bots live registry に登録するまで担当する。"
+ },
  "rights": {
   "read_public_source": {
    "file": "SOUL.md",
@@ -19,6 +25,11 @@
    "file": "cron/jobs.json",
    "sha256": "48c38bbc651035930025f7f89c8ac2420378f8d45a11a28b9e2da60cafe0327b",
    "quote": "Report the live public-bots registry state"
+  },
+  "read_peer_receipt": {
+   "file": "SOUL.md",
+   "sha256": "250af52981328ddc897f51cf5c310635ba4db63628431c66d45518345db99261",
+   "quote": "`awai-arb` を itonami.cloud の public bots live registry に登録するまで担当する。"
   }
  },
  "reads": [
