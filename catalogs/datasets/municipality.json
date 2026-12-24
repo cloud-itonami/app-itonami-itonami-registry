@@ -4,6 +4,11 @@
   "observedOn": "2026-10-25",
   "method": "GitHub GraphQL default-branch commit + license; payload sha256 read from the pinned commit in a local clone when its object is present, else unverified. Repository content is not copied.",
   "count": 62,
+  "archive": {
+    "repository": "cloud-itonami/app-itonami-itonami-registry",
+    "commit": "3c602db7adf9e6ee8023be7356cefe5039f936ee",
+    "path": "skills/knowledge/municipal-ordinance-knowledge/references/municipality"
+  },
   "entries": [
     {
       "id": "municipality/are-abu-dhabi",

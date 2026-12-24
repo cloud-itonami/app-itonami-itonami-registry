@@ -42,6 +42,20 @@ class OrdinanceCountTests(unittest.TestCase):
                 self.assertEqual(build.ordinance_count(text), m['ordinances'])
 
 
+class ArchivePinTests(unittest.TestCase):
+    catalog = json.loads((ROOT / 'catalogs/datasets/municipality.json').read_text())
+
+    def test_files_are_read_from_the_registry_archive(self):
+        self.assertEqual(
+            ('cloud-itonami/app-itonami-itonami-registry', self.catalog['archive']['commit'],
+             'skills/knowledge/municipal-ordinance-knowledge/references/municipality/are-abu-dhabi/datascript-tx.edn'),
+            build.archive_url_parts(self.catalog['archive'], 'municipality/are-abu-dhabi', 'data/datascript-tx.edn'))
+
+    def test_archive_path_holds_every_pinned_file(self):
+        self.assertEqual(str(SK.relative_to(ROOT) / 'references/municipality'), self.catalog['archive']['path'])
+        self.assertEqual(186, sum(len(files) for files in build.local_copies(self.catalog['entries']).values()))
+
+
 class FromCopiesTests(unittest.TestCase):
     def test_digest_mismatch_stops_the_rebuild(self):
         with tempfile.TemporaryDirectory() as d:
