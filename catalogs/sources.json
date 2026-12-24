@@ -32986,6 +32986,38 @@
           "url": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-unspsc-73/blob/b1b0cbedf6be8cbdf7412dbdf3b4462d5d36eb56/hermes/profiles/physai-unspsc-73/scripts/physai_measure.hy"
         }
       ]
+    },
+    {
+      "id": "isic-6820-0be385f",
+      "repository": "cloud-itonami/app-itonami-cloud-itonami-isic-6820",
+      "commit": "0be385f743e46c02b66b735300633b059ded9a07",
+      "files": [
+        {
+          "path": "hermes/profiles/kumiai-sources/SOUL.md",
+          "sha256": "80c0e9834e1fed934d275f1cc062883f30bed8ed63d24a1eebe73d553f549c3b",
+          "url": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820/blob/0be385f743e46c02b66b735300633b059ded9a07/hermes/profiles/kumiai-sources/SOUL.md"
+        },
+        {
+          "path": "hermes/profiles/kumiai-sources/config.yaml",
+          "sha256": "116c2f1a74dafabb0bb874368f04a2c27938350cab2a43514facc12650fe8da5",
+          "url": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820/blob/0be385f743e46c02b66b735300633b059ded9a07/hermes/profiles/kumiai-sources/config.yaml"
+        },
+        {
+          "path": "hermes/profiles/kumiai-sources/cron/jobs.json",
+          "sha256": "71426137f147f9a56456b344536a3350a2e6c102b4e690b0d14ff7afd2e35c93",
+          "url": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820/blob/0be385f743e46c02b66b735300633b059ded9a07/hermes/profiles/kumiai-sources/cron/jobs.json"
+        },
+        {
+          "path": "hermes/profiles/kumiai-sources/scripts/probe_kumiai_sources.py",
+          "sha256": "508f81151a596bae0951fe85d8322eff9e5256b0fba23cd1baf8b0454cc92aec",
+          "url": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820/blob/0be385f743e46c02b66b735300633b059ded9a07/hermes/profiles/kumiai-sources/scripts/probe_kumiai_sources.py"
+        },
+        {
+          "path": "hermes/profiles/kumiai-sources/scripts/sources.json",
+          "sha256": "0219c29a2b1f0c7c25e62d357248d5354d8c8e388681f3082133e5cd6a48d39f",
+          "url": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820/blob/0be385f743e46c02b66b735300633b059ded9a07/hermes/profiles/kumiai-sources/scripts/sources.json"
+        }
+      ]
     }
   ]
 }

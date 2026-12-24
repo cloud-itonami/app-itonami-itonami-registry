@@ -1,7 +1,7 @@
 {
   "schemaVersion": "itonami.entry.v1",
   "sourceRefs": [
-    "isic-6820-fd70908"
+    "isic-6820-0be385f"
   ],
   "useWhen": "Install as a Bot (Itonami profile) or as a Hermes profile: Agent workspace locations — <!-- managed-agent-workspace-locations -->",
   "avoidWhen": "Expecting credentials, accounts, memories or an enabled schedule to come with it.",
