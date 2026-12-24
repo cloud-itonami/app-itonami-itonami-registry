@@ -1,0 +1,72 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "oriru",
+ "derivedFrom": "sha256-tree:9be4f0e220bd28dcab5836fddace6a8c5564bf3580c8330e4544b83dc166ea98",
+ "neededBy": "the provider application of awai-network, which depends on a serving model list and a finished privacy page",
+ "ask": "Is the offered model listed, and is the privacy page still a draft?",
+ "start": {
+  "source": "17 19 * * *",
+  "onCalendar": "*-*-* 19:17:00 Asia/Tokyo",
+  "everyHours": 24
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "SOUL.md",
+   "sha256": "b0e40cc13890caa3d7963fd3036b498aff4972960916c5615e5d4085fb66847b",
+   "quote": "Probe https://api.murakumo.cloud/v1/models"
+  },
+  "save_finding": {
+   "file": "SOUL.md",
+   "sha256": "b0e40cc13890caa3d7963fd3036b498aff4972960916c5615e5d4085fb66847b",
+   "quote": "Owner-facing reports: Japanese, concise, lead with what changed."
+  }
+ },
+ "reads": [
+  {
+   "id": "models",
+   "url": "https://api.murakumo.cloud/v1/models",
+   "named": "https://api.murakumo.cloud/v1/models",
+   "take": [
+    {
+     "as": "count",
+     "path": "data",
+     "name": "count"
+    },
+    {
+     "as": "has",
+     "text": "awai-network/basho",
+     "name": "hasBasho"
+    }
+   ]
+  },
+  {
+   "id": "privacy",
+   "url": "https://murakumo.cloud/legal-privacy",
+   "named": "https://murakumo.cloud/legal-privacy",
+   "take": [
+    {
+     "as": "hits",
+     "text": "[CONFIRM",
+     "name": "confirmMarkers"
+    },
+    {
+     "as": "hits",
+     "text": "DRAFT",
+     "name": "draftMarkers"
+    }
+   ]
+  },
+  {
+   "id": "terms",
+   "url": "https://murakumo.cloud/legal-terms",
+   "named": "https://murakumo.cloud/legal-terms",
+   "take": [
+    {
+     "as": "hits",
+     "text": "[CONFIRM",
+     "name": "confirmMarkers"
+    }
+   ]
+  }
+ ]
+}

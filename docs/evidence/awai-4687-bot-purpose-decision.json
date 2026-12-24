@@ -1,0 +1,267 @@
+{
+  "schema": "design-decision.v1",
+  "scope": "codex:design-decision-scoring",
+  "version": "2026-12-18.1",
+  "decisionId": "awai-4687.bot-purpose",
+  "question": "Which registered profiles should run on gad: those a written rule finds from their pinned files, every profile with an enabled job, or only those that already pin a role file?",
+  "handanScope": "codex:AWAI-2864",
+  "criteriaSet": {
+    "id": "design-default",
+    "version": "2026-12-18.2",
+    "source": "codex:design-decision-scoring; owner directive 2026-12-18 (Bot item 1314 follow-up: measure the unknown costs, add a cost criterion, re-decide)",
+    "criteria": [
+      {
+        "id": "verified-goal-throughput",
+        "weight": 4,
+        "meaning": "more independently verified Goal units per week",
+        "source": "JUN-1841 Handan TOC Throughput"
+      },
+      {
+        "id": "reversibility",
+        "weight": 3,
+        "meaning": "easier and verified rollback",
+        "source": "handan-deploy-policy.mts rollback / owner-gates-policy.mts computeConsentScope (KOTOBA-164)"
+      },
+      {
+        "id": "canonical-source-alignment",
+        "weight": 3,
+        "meaning": "keeps one canonical .mts / Ontology SDK source and generated projections",
+        "source": "JUN-1823 / JUN-1841 canonical .mts governance"
+      },
+      {
+        "id": "impact-containment",
+        "weight": 2,
+        "meaning": "smaller impact scope (owned repo before owned org before public)",
+        "source": "owner-gates-policy.mts computeConsentScope (KOTOBA-164)"
+      },
+      {
+        "id": "operational-simplicity",
+        "weight": 1,
+        "meaning": "fewer moving parts and dependencies to operate",
+        "source": "owner-gates-policy.mts evaluateRuntimeDependency (KOTOBA-262)"
+      },
+      {
+        "id": "cost-performance",
+        "weight": 3,
+        "meaning": "lower monthly cost for the same verified work; scored by cost-performance-policy.mts costPerformanceScores from measured / public-listed intervals, and missing (owner decides) while the cost interval is indeterminate",
+        "source": "owner directive 2026-12-18 (Bot item 1314 follow-up); docs/research/cost-performance-1314-addendum-2026-12-18.md"
+      }
+    ],
+    "rationale": "Weight 3 puts cost in the second tier with reversibility and canonical-source alignment and below verified-goal-throughput (4): cost per unit of verified work matters, but cheaper unverified work is no gain (JUN-1841). The weight was fixed before the re-decision was scored; at 4 or more it can flip the 2026-12-18 CI plane decision (see the addendum), and that is recorded rather than hidden.",
+    "validation": "pending: set under the owner directive by the implementing agent, which earns no reward from the CI plane outcome; an independent verifier must confirm the weight against comparable decisions before it counts as an adopted trial weight (JUN-1841); until then it is the canonical default with this note",
+    "supersedes": "design-default@2026-12-18.1"
+  },
+  "options": [
+    {
+      "id": "rule-from-pinned-facts",
+      "title": "One rule over the pinned files: recipient, repeated job, reachable inputs, no other bot with the same job",
+      "gateClass": "a",
+      "gateRoute": "inside-existing-authority",
+      "requiresOwner": false,
+      "total": 144,
+      "breakdown": [
+        {
+          "criterionId": "verified-goal-throughput",
+          "weight": 4,
+          "score": 8,
+          "weighted": 32,
+          "evidence": [
+            "16 profiles have a named recipient and inputs gad can read; each can end in a receipt and a saved finding"
+          ]
+        },
+        {
+          "criterionId": "reversibility",
+          "weight": 3,
+          "score": 10,
+          "weighted": 30,
+          "evidence": [
+            "a purpose is a field of a record; no profile is deleted and the owner-pinned tree is unchanged"
+          ]
+        },
+        {
+          "criterionId": "canonical-source-alignment",
+          "weight": 3,
+          "score": 9,
+          "weighted": 27,
+          "evidence": [
+            "read from the pinned files, whose sha256 is checked; a new pin forces a new decision"
+          ]
+        },
+        {
+          "criterionId": "impact-containment",
+          "weight": 2,
+          "score": 9,
+          "weighted": 18,
+          "evidence": [
+            "two rights per bot, both quoted from its source; everything else is blocked"
+          ]
+        },
+        {
+          "criterionId": "operational-simplicity",
+          "weight": 1,
+          "score": 7,
+          "weighted": 7,
+          "evidence": [
+            "one rule and one table of 16 watches; the table needs a person or agent when a new reachable job appears"
+          ]
+        },
+        {
+          "criterionId": "cost-performance",
+          "weight": 3,
+          "score": 10,
+          "weighted": 30,
+          "evidence": [
+            "each option adds 0 USD per month of paid service: existing repository, existing host gad and Murakumo, no new host"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "run-every-enabled-cron",
+      "title": "Start every profile that has an enabled job",
+      "gateClass": "a",
+      "gateRoute": "inside-existing-authority",
+      "requiresOwner": false,
+      "total": 77,
+      "breakdown": [
+        {
+          "criterionId": "verified-goal-throughput",
+          "weight": 4,
+          "score": 2,
+          "weighted": 8,
+          "evidence": [
+            "143 of the 175 profiles with an enabled job need a checkout, a key, a publish right or the retired host and would fail at each start"
+          ]
+        },
+        {
+          "criterionId": "reversibility",
+          "weight": 3,
+          "score": 6,
+          "weighted": 18,
+          "evidence": [
+            "timers can be removed, but their jobs open pull requests and write to shared stores"
+          ]
+        },
+        {
+          "criterionId": "canonical-source-alignment",
+          "weight": 3,
+          "score": 5,
+          "weighted": 15,
+          "evidence": [
+            "follows the source schedule but ignores that the old host was retired (JUN-1525)"
+          ]
+        },
+        {
+          "criterionId": "impact-containment",
+          "weight": 2,
+          "score": 2,
+          "weighted": 4,
+          "evidence": [
+            "jobs that push, merge and publish would start without a named right"
+          ]
+        },
+        {
+          "criterionId": "operational-simplicity",
+          "weight": 1,
+          "score": 2,
+          "weighted": 2,
+          "evidence": [
+            "175 timers on one host with two Murakumo slots"
+          ]
+        },
+        {
+          "criterionId": "cost-performance",
+          "weight": 3,
+          "score": 10,
+          "weighted": 30,
+          "evidence": [
+            "each option adds 0 USD per month of paid service: existing repository, existing host gad and Murakumo, no new host"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "only-profiles-with-a-role-file",
+      "title": "Start only profiles that already pin yakuwari.edn",
+      "gateClass": "a",
+      "gateRoute": "inside-existing-authority",
+      "requiresOwner": false,
+      "total": 122,
+      "breakdown": [
+        {
+          "criterionId": "verified-goal-throughput",
+          "weight": 4,
+          "score": 3,
+          "weighted": 12,
+          "evidence": [
+            "9 of 239 profiles pin a role file and only global-infra-capacity also pins a job that can run"
+          ]
+        },
+        {
+          "criterionId": "reversibility",
+          "weight": 3,
+          "score": 10,
+          "weighted": 30,
+          "evidence": [
+            "no change"
+          ]
+        },
+        {
+          "criterionId": "canonical-source-alignment",
+          "weight": 3,
+          "score": 7,
+          "weighted": 21,
+          "evidence": [
+            "uses the owner's own role files, says nothing about the other 230 profiles"
+          ]
+        },
+        {
+          "criterionId": "impact-containment",
+          "weight": 2,
+          "score": 10,
+          "weighted": 20,
+          "evidence": [
+            "one bot"
+          ]
+        },
+        {
+          "criterionId": "operational-simplicity",
+          "weight": 1,
+          "score": 9,
+          "weighted": 9,
+          "evidence": [
+            "no generator"
+          ]
+        },
+        {
+          "criterionId": "cost-performance",
+          "weight": 3,
+          "score": 10,
+          "weighted": 30,
+          "evidence": [
+            "each option adds 0 USD per month of paid service: existing repository, existing host gad and Murakumo, no new host"
+          ]
+        }
+      ]
+    }
+  ],
+  "ranking": [
+    "rule-from-pinned-facts",
+    "only-profiles-with-a-role-file",
+    "run-every-enabled-cron"
+  ],
+  "winner": "rule-from-pinned-facts",
+  "outcome": "agent-executes",
+  "ownerReason": null,
+  "requiresOwner": false,
+  "autoExecute": true,
+  "ownerAsk": null,
+  "reasons": [
+    "winner 'rule-from-pinned-facts' total 144 is unique; its gate route is inside-existing-authority (requiresOwner: false)"
+  ],
+  "inputsDigest": "8ab5a61050d1d659eeaf65e2b4c14d3da922b8497b9f414531cc42b0d7b0790e",
+  "evaluatedAt": "2026-12-24T16:30:00.000Z",
+  "authority": "assessment-only",
+  "proposalOnly": true,
+  "grantsAuthority": false
+}

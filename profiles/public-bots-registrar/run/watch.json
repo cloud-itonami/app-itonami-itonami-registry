@@ -1,0 +1,55 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "public-bots-registrar",
+ "derivedFrom": "sha256-tree:d69677d1b0a2d4521da1131dca197425c39769bf7e6fccd912ccd0cdaf1a5bc5",
+ "neededBy": "the public bot registry of itonami.cloud, where awai-arb is still missing",
+ "ask": "Is awai-arb in the live catalogue, and does the catalogue answer? The job is finished when it is.",
+ "start": {
+  "source": "every 1440m",
+  "onCalendar": "*-*-* 08:20:00 Asia/Tokyo",
+  "everyHours": 24
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "SOUL.md",
+   "sha256": "250af52981328ddc897f51cf5c310635ba4db63628431c66d45518345db99261",
+   "quote": "`GET /api/marketplace/public-bots/metrics`"
+  },
+  "save_finding": {
+   "file": "cron/jobs.json",
+   "sha256": "48c38bbc651035930025f7f89c8ac2420378f8d45a11a28b9e2da60cafe0327b",
+   "quote": "Report the live public-bots registry state"
+  }
+ },
+ "reads": [
+  {
+   "id": "registry",
+   "url": "https://itonami.cloud/api/marketplace/public-bots/metrics",
+   "named": "/api/marketplace/public-bots/metrics",
+   "take": [
+    {
+     "as": "value",
+     "path": "tenants.registryEntries",
+     "name": "entries"
+    },
+    {
+     "as": "value",
+     "path": "version",
+     "name": "appVersion"
+    }
+   ]
+  },
+  {
+   "id": "catalog",
+   "url": "https://itonami.cloud/api/marketplace/public-bots/catalog",
+   "named": "`GET /catalog`",
+   "take": [
+    {
+     "as": "has",
+     "text": "awai-arb",
+     "name": "hasAwaiArb"
+    }
+   ]
+  }
+ ]
+}

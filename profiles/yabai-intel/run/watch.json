@@ -1,0 +1,59 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "yabai-intel",
+ "derivedFrom": "sha256-tree:49abe9f4dac7d51deeabf250c5365f6e0cb4d69eedadb0621bf95ca6eb801a45",
+ "neededBy": "the abuse-infrastructure pages of the Hyakka wiki, which need live public feeds",
+ "ask": "Which feed grew, shrank or stopped answering? Counts only, never a single address or person.",
+ "start": {
+  "source": "55 18 * * *",
+  "onCalendar": "*-*-* 18:55:00 Asia/Tokyo",
+  "everyHours": 24
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "SOUL.md",
+   "sha256": "63e1f0f82dcd4dd285c1cf76d002c6ad34f3c9f03e4cb216e6d353a4d1eb840d",
+   "quote": "feed は公開配布物の取得のみ"
+  },
+  "save_finding": {
+   "file": "SOUL.md",
+   "sha256": "63e1f0f82dcd4dd285c1cf76d002c6ad34f3c9f03e4cb216e6d353a4d1eb840d",
+   "quote": "既定は approval-required（提案まで）"
+  }
+ },
+ "reads": [
+  {
+   "id": "openphish",
+   "url": "https://openphish.com/feed.txt",
+   "named": "https://openphish.com/feed.txt",
+   "take": [
+    {
+     "as": "lines",
+     "name": "entries"
+    }
+   ]
+  },
+  {
+   "id": "spamhaus-drop",
+   "url": "https://www.spamhaus.org/drop/drop_v4.json",
+   "named": "https://www.spamhaus.org/drop/drop_v4.json",
+   "take": [
+    {
+     "as": "lines",
+     "name": "entries"
+    }
+   ]
+  },
+  {
+   "id": "urlhaus",
+   "url": "https://urlhaus.abuse.ch/downloads/text_recent",
+   "named": "https://urlhaus.abuse.ch/downloads/text_recent",
+   "take": [
+    {
+     "as": "lines",
+     "name": "entries"
+    }
+   ]
+  }
+ ]
+}

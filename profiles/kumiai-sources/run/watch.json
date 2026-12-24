@@ -1,0 +1,106 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "kumiai-sources",
+ "derivedFrom": "sha256-tree:ee5a97953bd4f84d68900c8507f85e78bad4805f97cd3da68fb41303e36322f9",
+ "neededBy": "the condominium-association rules of app-itonami-cloud-itonami-isic-6820, which quote these laws",
+ "ask": "Can each law still be read? A page that answers 200 without its marker text is not readable.",
+ "start": {
+  "source": "0 */6 * * *",
+  "onCalendar": "*-*-* 00/6:00:00 Asia/Tokyo",
+  "everyHours": 6
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "SOUL.md",
+   "sha256": "80c0e9834e1fed934d275f1cc062883f30bed8ed63d24a1eebe73d553f549c3b",
+   "quote": "各法域の一次資料が実際に読めるかどうかを測り続ける。"
+  },
+  "save_finding": {
+   "file": "SOUL.md",
+   "sha256": "80c0e9834e1fed934d275f1cc062883f30bed8ed63d24a1eebe73d553f549c3b",
+   "quote": "あなたは propose-only。"
+  }
+ },
+ "reads": [
+  {
+   "id": "JPN",
+   "url": "https://laws.e-gov.go.jp/api/1/lawdata/337AC0000000069",
+   "named": "https://laws.e-gov.go.jp/api/1/lawdata/337AC0000000069",
+   "take": [
+    {
+     "as": "has",
+     "text": "出席した区分所有者",
+     "name": "marker1"
+    },
+    {
+     "as": "has",
+     "text": "第三十九条",
+     "name": "marker2"
+    }
+   ]
+  },
+  {
+   "id": "DEU",
+   "url": "https://www.gesetze-im-internet.de/woeigg/__25.html",
+   "named": "https://www.gesetze-im-internet.de/woeigg/__25.html",
+   "take": [
+    {
+     "as": "has",
+     "text": "Mehrheit der abgegebenen Stimmen",
+     "name": "marker1"
+    }
+   ]
+  },
+  {
+   "id": "ESP",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906",
+   "named": "https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906",
+   "take": [
+    {
+     "as": "has",
+     "text": "tres quintas partes",
+     "name": "marker1"
+    },
+    {
+     "as": "has",
+     "text": "unanimidad del total de los propietarios",
+     "name": "marker2"
+    }
+   ]
+  },
+  {
+   "id": "SGP",
+   "url": "https://sso.agc.gov.sg/Act/BSMA2004",
+   "named": "https://sso.agc.gov.sg/Act/BSMA2004",
+   "take": [
+    {
+     "as": "has",
+     "text": "ordinary resolution",
+     "name": "marker1"
+    },
+    {
+     "as": "has",
+     "text": "special resolution",
+     "name": "marker2"
+    },
+    {
+     "as": "has",
+     "text": "90% resolution",
+     "name": "marker3"
+    }
+   ]
+  },
+  {
+   "id": "CHN",
+   "url": "https://www.gov.cn/xinwen/2020-06/01/content_5516649.htm",
+   "named": "https://www.gov.cn/xinwen/2020-06/01/content_5516649.htm",
+   "take": [
+    {
+     "as": "has",
+     "text": "业主共同决定",
+     "name": "marker1"
+    }
+   ]
+  }
+ ]
+}

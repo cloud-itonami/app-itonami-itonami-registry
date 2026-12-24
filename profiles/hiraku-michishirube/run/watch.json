@@ -1,0 +1,176 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "hiraku-michishirube",
+ "derivedFrom": "sha256-tree:4bf55a0308cf7d2a86da155ea616a7c0e841e8ecd90b7d749cf7975f2ddb47ce",
+ "neededBy": "the catalogue of free help for children and families in absorbed/hiraku, whose links must work",
+ "ask": "Which entry of the catalogue does not answer any more? A refused or timed-out request is unmeasured, not dead.",
+ "start": {
+  "source": "15 7 * * *",
+  "onCalendar": "*-*-* 07:15:00 Asia/Tokyo",
+  "everyHours": 24
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "SOUL.md",
+   "sha256": "4ea5dcbb1c418d5679f6d6fc04678fea11dc690c6d5d37d8ae3c67f12d532053",
+   "quote": "`PROBE` で dead / error が出たエントリ"
+  },
+  "save_finding": {
+   "file": "SOUL.md",
+   "sha256": "4ea5dcbb1c418d5679f6d6fc04678fea11dc690c6d5d37d8ae3c67f12d532053",
+   "quote": "1 反復 = 1 finding + 1 proposal"
+  }
+ },
+ "reads": [
+  {
+   "id": "childline",
+   "url": "https://childline.or.jp/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "nijiizu",
+   "url": "https://24zzz-lgbt.com/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "nhk-for-school",
+   "url": "https://www.nhk.or.jp/school/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "khan-ja",
+   "url": "https://ja.khanacademy.org/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "scratch",
+   "url": "https://scratch.mit.edu/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "code-org",
+   "url": "https://code.org/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "aozora",
+   "url": "https://www.aozora.gr.jp/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "ndl-digital",
+   "url": "https://dl.ndl.go.jp/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "gacco",
+   "url": "https://gacco.org/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "jmooc",
+   "url": "https://www.jmooc.jp/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "ouj",
+   "url": "https://www.ouj.ac.jp/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "mit-ocw",
+   "url": "https://ocw.mit.edu/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "rikochalle",
+   "url": "https://www.gender.go.jp/c-challenge/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "casta-net",
+   "url": "https://casta-net.mext.go.jp/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "isa-portal",
+   "url": "https://www.moj.go.jp/isa/support/portal/index.html",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "yasashii-guideline",
+   "url": "https://www.moj.go.jp/isa/support/portal/plainjapanese_guideline.html",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "heart-net",
+   "url": "https://www.nhk.or.jp/heart-net/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "jasso",
+   "url": "https://www.jasso.go.jp/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "mext-kyufu",
+   "url": "https://www.mext.go.jp/kyufu/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "jfc-kyoiku",
+   "url": "https://www.jfc.go.jp/n/finance/ippan/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "saposute",
+   "url": "https://saposute-net.mhlw.go.jp/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "hellowork",
+   "url": "https://www.hellowork.mhlw.go.jp/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "cfa-young-carer",
+   "url": "https://www.cfa.go.jp/policies/young-carer/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "musubie",
+   "url": "https://musubie.org/",
+   "named": "data/catalog.json",
+   "take": []
+  },
+  {
+   "id": "freeschool-net",
+   "url": "https://freeschoolnetwork.jp/",
+   "named": "data/catalog.json",
+   "take": []
+  }
+ ]
+}

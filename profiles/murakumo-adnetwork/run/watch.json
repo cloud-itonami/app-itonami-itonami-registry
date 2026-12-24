@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "murakumo-adnetwork",
+ "derivedFrom": "sha256-tree:1418e65346a2cd8c61f7e68ecb281ece81c3ad3ed21b52689acf1d66ec72610d",
+ "neededBy": "the free inference lane of murakumo.cloud, which is meant to be paid by advertisers",
+ "ask": "Is the free lane paid by an advertiser yet, and what is the next step towards the first one?",
+ "start": {
+  "source": "50 21 * * *",
+  "onCalendar": "*-*-* 21:50:00 Asia/Tokyo",
+  "everyHours": 24
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "SOUL.md",
+   "sha256": "cb30875710a5e91901ca21b1cc1b93a6462609c4df2e23e6cd51096e9873fb31",
+   "quote": "evidence script を実行して MEASURE 行を読む"
+  },
+  "save_finding": {
+   "file": "SOUL.md",
+   "sha256": "cb30875710a5e91901ca21b1cc1b93a6462609c4df2e23e6cd51096e9873fb31",
+   "quote": "次の 1 手を提案"
+  }
+ },
+ "reads": [
+  {
+   "id": "free",
+   "url": "https://murakumo.cloud/api/v1/free/status",
+   "named": "/api/v1/free/status",
+   "take": [
+    {
+     "as": "value",
+     "path": "advertiserFunded",
+     "name": "advertiserFunded"
+    },
+    {
+     "as": "value",
+     "path": "fundingSource",
+     "name": "fundingSource"
+    },
+    {
+     "as": "value",
+     "path": "available",
+     "name": "available"
+    }
+   ]
+  },
+  {
+   "id": "placement",
+   "url": "https://murakumo.cloud/api/v1/ads/placement?id=go-sidebar",
+   "named": "/api/v1/ads/placement?id=go-sidebar",
+   "take": [
+    {
+     "as": "hits",
+     "text": "\"kind\":\"house\"",
+     "name": "house"
+    }
+   ]
+  },
+  {
+   "id": "advertise",
+   "url": "https://murakumo.cloud/advertise",
+   "named": "`/advertise` live",
+   "take": []
+  }
+ ]
+}

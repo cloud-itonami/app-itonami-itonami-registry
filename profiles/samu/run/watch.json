@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "samu",
+ "derivedFrom": "sha256-tree:64a53dbd7e2e024f2851835e5517141a98432ebc2810dc6bbc9d7baf8636399a",
+ "neededBy": "the cleaning-robot business 8121 in the open-business registry of itonami.cloud",
+ "ask": "Is the business still registered, and is its bot alive? A paused bot stays paused; its budget is the owner's decision.",
+ "start": {
+  "source": "29 */6 * * *",
+  "onCalendar": "*-*-* 00/6:29:00 Asia/Tokyo",
+  "everyHours": 6
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "cron/jobs.json",
+   "sha256": "0b5aa59ab2a0a753c220d7dc8706d924b069023fcb3dc8a95b42c96302ca9195",
+   "quote": "GET https://itonami.cloud/api/v1/grok-bots/bots/business-8121-assignmentisic81-samu/activity"
+  },
+  "save_finding": {
+   "file": "cron/jobs.json",
+   "sha256": "0b5aa59ab2a0a753c220d7dc8706d924b069023fcb3dc8a95b42c96302ca9195",
+   "quote": "「次の一手」1 行"
+  }
+ },
+ "reads": [
+  {
+   "id": "registry",
+   "url": "https://itonami.cloud/api/open-business",
+   "named": "https://itonami.cloud/api/open-business",
+   "take": [
+    {
+     "as": "value",
+     "path": "registry.count",
+     "name": "count"
+    },
+    {
+     "as": "has",
+     "text": "\"isicRev5\":\"8121\"",
+     "name": "has8121"
+    }
+   ]
+  },
+  {
+   "id": "activity",
+   "url": "https://itonami.cloud/api/v1/grok-bots/bots/business-8121-assignmentisic81-samu/activity",
+   "named": "/api/v1/grok-bots/bots/business-8121-assignmentisic81-samu/activity",
+   "take": [
+    {
+     "as": "value",
+     "path": "data.0.activity_id",
+     "name": "latest"
+    },
+    {
+     "as": "value",
+     "path": "data.0.type",
+     "name": "type"
+    },
+    {
+     "as": "value",
+     "path": "data.0.occurred_at",
+     "name": "at"
+    }
+   ]
+  }
+ ]
+}

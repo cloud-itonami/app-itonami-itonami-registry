@@ -1,0 +1,48 @@
+{
+ "schemaVersion": "itonami.bot-watch.v1",
+ "id": "machi-hub",
+ "derivedFrom": "sha256-tree:4ef1aeccdf6177e71026340371971bd50984e3b9d55abbefb9b8d7129aa66fbb",
+ "neededBy": "the real-estate business bot 6810 on itonami.cloud, which this bot watches for a stop",
+ "ask": "Did the business bot move since the last check, or does it stand still or repeat corrections?",
+ "start": {
+  "source": "53 2 * * *",
+  "onCalendar": "*-*-* 02:53:00 Asia/Tokyo",
+  "everyHours": 24
+ },
+ "rights": {
+  "read_public_source": {
+   "file": "cron/jobs.json",
+   "sha256": "2cae0d89f7958d10798dbc3682030fb24dce76e462477d5437bb9d0e24f95b12",
+   "quote": "data[0].activity_id"
+  },
+  "save_finding": {
+   "file": "cron/jobs.json",
+   "sha256": "2cae0d89f7958d10798dbc3682030fb24dce76e462477d5437bb9d0e24f95b12",
+   "quote": "その状態を報告"
+  }
+ },
+ "reads": [
+  {
+   "id": "activity",
+   "url": "https://itonami.cloud/api/v1/grok-bots/bots/business-6810-assignmentisic68/activity",
+   "named": "/api/v1/grok-bots/bots/business-6810-assignmentisic68/activity",
+   "take": [
+    {
+     "as": "value",
+     "path": "data.0.activity_id",
+     "name": "latest"
+    },
+    {
+     "as": "value",
+     "path": "data.0.type",
+     "name": "type"
+    },
+    {
+     "as": "value",
+     "path": "data.0.occurred_at",
+     "name": "at"
+    }
+   ]
+  }
+ ]
+}
