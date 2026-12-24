@@ -1,0 +1,267 @@
+{
+  "schema": "design-decision.v1",
+  "scope": "codex:design-decision-scoring",
+  "version": "2026-12-18.1",
+  "decisionId": "awai-3490-cfd-bot-and-app",
+  "question": "Should a CFD bot or a CFD screen in the Awai app be built now on kotoba.kamiEngineCfd?",
+  "handanScope": "codex:AWAI-2864",
+  "criteriaSet": {
+    "id": "design-default",
+    "version": "2026-12-18.2",
+    "source": "codex:design-decision-scoring; owner directive 2026-12-18 (Bot item 1314 follow-up: measure the unknown costs, add a cost criterion, re-decide)",
+    "criteria": [
+      {
+        "id": "verified-goal-throughput",
+        "weight": 4,
+        "meaning": "more independently verified Goal units per week",
+        "source": "JUN-1841 Handan TOC Throughput"
+      },
+      {
+        "id": "reversibility",
+        "weight": 3,
+        "meaning": "easier and verified rollback",
+        "source": "handan-deploy-policy.mts rollback / owner-gates-policy.mts computeConsentScope (KOTOBA-164)"
+      },
+      {
+        "id": "canonical-source-alignment",
+        "weight": 3,
+        "meaning": "keeps one canonical .mts / Ontology SDK source and generated projections",
+        "source": "JUN-1823 / JUN-1841 canonical .mts governance"
+      },
+      {
+        "id": "impact-containment",
+        "weight": 2,
+        "meaning": "smaller impact scope (owned repo before owned org before public)",
+        "source": "owner-gates-policy.mts computeConsentScope (KOTOBA-164)"
+      },
+      {
+        "id": "operational-simplicity",
+        "weight": 1,
+        "meaning": "fewer moving parts and dependencies to operate",
+        "source": "owner-gates-policy.mts evaluateRuntimeDependency (KOTOBA-262)"
+      },
+      {
+        "id": "cost-performance",
+        "weight": 3,
+        "meaning": "lower monthly cost for the same verified work; scored by cost-performance-policy.mts costPerformanceScores from measured / public-listed intervals, and missing (owner decides) while the cost interval is indeterminate",
+        "source": "owner directive 2026-12-18 (Bot item 1314 follow-up); docs/research/cost-performance-1314-addendum-2026-12-18.md"
+      }
+    ],
+    "rationale": "Weight 3 puts cost in the second tier with reversibility and canonical-source alignment and below verified-goal-throughput (4): cost per unit of verified work matters, but cheaper unverified work is no gain (JUN-1841). The weight was fixed before the re-decision was scored; at 4 or more it can flip the 2026-12-18 CI plane decision (see the addendum), and that is recorded rather than hidden.",
+    "validation": "pending: set under the owner directive by the implementing agent, which earns no reward from the CI plane outcome; an independent verifier must confirm the weight against comparable decisions before it counts as an adopted trial weight (JUN-1841); until then it is the canonical default with this note",
+    "supersedes": "design-default@2026-12-18.1"
+  },
+  "options": [
+    {
+      "id": "not-now-library-stays",
+      "title": "Keep the solver as a library; build a bot or a screen when someone names a case and takes the result",
+      "gateClass": "a",
+      "gateRoute": "inside-existing-authority",
+      "requiresOwner": false,
+      "total": 145,
+      "breakdown": [
+        {
+          "criterionId": "verified-goal-throughput",
+          "weight": 4,
+          "score": 7,
+          "weighted": 28,
+          "evidence": [
+            "no issue, app or bot asks for a CFD result; GitHub code search finds 0 uses in cloud-itonami and network-awai"
+          ]
+        },
+        {
+          "criterionId": "reversibility",
+          "weight": 3,
+          "score": 10,
+          "weighted": 30,
+          "evidence": [
+            "nothing is removed; the decision can be taken again when a case is named"
+          ]
+        },
+        {
+          "criterionId": "canonical-source-alignment",
+          "weight": 3,
+          "score": 9,
+          "weighted": 27,
+          "evidence": [
+            "registry ADR 0022: a bot runs only when someone takes its result"
+          ]
+        },
+        {
+          "criterionId": "impact-containment",
+          "weight": 2,
+          "score": 10,
+          "weighted": 20,
+          "evidence": [
+            "no change"
+          ]
+        },
+        {
+          "criterionId": "operational-simplicity",
+          "weight": 1,
+          "score": 10,
+          "weighted": 10,
+          "evidence": [
+            "nothing to run"
+          ]
+        },
+        {
+          "criterionId": "cost-performance",
+          "weight": 3,
+          "score": 10,
+          "weighted": 30,
+          "evidence": [
+            "each option adds 0 USD per month of paid service"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-in-physai",
+      "title": "Add a CFD case to the physics.edn of a physai profile",
+      "gateClass": "a",
+      "gateRoute": "inside-existing-authority",
+      "requiresOwner": false,
+      "total": 98,
+      "breakdown": [
+        {
+          "criterionId": "verified-goal-throughput",
+          "weight": 4,
+          "score": 3,
+          "weighted": 12,
+          "evidence": [
+            "664 of 683 physai profiles were retired (AWAI-3561); the 19 left are definition-only because they need a checkout"
+          ]
+        },
+        {
+          "criterionId": "reversibility",
+          "weight": 3,
+          "score": 8,
+          "weighted": 24,
+          "evidence": [
+            "one profile file"
+          ]
+        },
+        {
+          "criterionId": "canonical-source-alignment",
+          "weight": 3,
+          "score": 4,
+          "weighted": 12,
+          "evidence": [
+            "physics.edn covers five lumped solvers, not a lattice solver"
+          ]
+        },
+        {
+          "criterionId": "impact-containment",
+          "weight": 2,
+          "score": 8,
+          "weighted": 16,
+          "evidence": [
+            "one repository"
+          ]
+        },
+        {
+          "criterionId": "operational-simplicity",
+          "weight": 1,
+          "score": 4,
+          "weighted": 4,
+          "evidence": [
+            "needs a job in a checkout on the bot host"
+          ]
+        },
+        {
+          "criterionId": "cost-performance",
+          "weight": 3,
+          "score": 10,
+          "weighted": 30,
+          "evidence": [
+            "each option adds 0 USD per month of paid service"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "screen-in-awai-app",
+      "title": "Show a CFD result in the Awai app",
+      "gateClass": "a",
+      "gateRoute": "inside-existing-authority",
+      "requiresOwner": false,
+      "total": 100,
+      "breakdown": [
+        {
+          "criterionId": "verified-goal-throughput",
+          "weight": 4,
+          "score": 4,
+          "weighted": 16,
+          "evidence": [
+            "a screen without a named user; run time and memory on a phone are not measured"
+          ]
+        },
+        {
+          "criterionId": "reversibility",
+          "weight": 3,
+          "score": 7,
+          "weighted": 21,
+          "evidence": [
+            "an app release"
+          ]
+        },
+        {
+          "criterionId": "canonical-source-alignment",
+          "weight": 3,
+          "score": 6,
+          "weighted": 18,
+          "evidence": [
+            "domain code exists as a library"
+          ]
+        },
+        {
+          "criterionId": "impact-containment",
+          "weight": 2,
+          "score": 6,
+          "weighted": 12,
+          "evidence": [
+            "app size and battery on user devices"
+          ]
+        },
+        {
+          "criterionId": "operational-simplicity",
+          "weight": 1,
+          "score": 3,
+          "weighted": 3,
+          "evidence": [
+            "needs WebGPU, which failed on the emulator and is open on the PC image (AWAI-3496)"
+          ]
+        },
+        {
+          "criterionId": "cost-performance",
+          "weight": 3,
+          "score": 10,
+          "weighted": 30,
+          "evidence": [
+            "each option adds 0 USD per month of paid service"
+          ]
+        }
+      ]
+    }
+  ],
+  "ranking": [
+    "not-now-library-stays",
+    "screen-in-awai-app",
+    "case-in-physai"
+  ],
+  "winner": "not-now-library-stays",
+  "outcome": "agent-executes",
+  "ownerReason": null,
+  "requiresOwner": false,
+  "autoExecute": true,
+  "ownerAsk": null,
+  "reasons": [
+    "winner 'not-now-library-stays' total 145 is unique; its gate route is inside-existing-authority (requiresOwner: false)"
+  ],
+  "inputsDigest": "14d2dd88ada83380ce31b50a2fd115034046210801ce633a6a8c344eb1396a07",
+  "evaluatedAt": "2026-12-24T16:45:00.000Z",
+  "authority": "assessment-only",
+  "proposalOnly": true,
+  "grantsAuthority": false
+}

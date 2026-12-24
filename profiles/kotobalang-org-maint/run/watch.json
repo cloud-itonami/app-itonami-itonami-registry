@@ -52,7 +52,8 @@
     {
      "as": "value",
      "path": "workflow_runs.0.created_at",
-     "name": "at"
+     "name": "at",
+     "trend": true
     }
    ]
   },
@@ -69,7 +70,8 @@
     {
      "as": "value",
      "path": "pushed_at",
-     "name": "pushedAt"
+     "name": "pushedAt",
+     "trend": true
     }
    ]
   }

@@ -1,0 +1,202 @@
+{
+  "schema": "design-decision.v1",
+  "scope": "codex:design-decision-scoring",
+  "version": "2026-12-18.1",
+  "decisionId": "awai-3262-manabi-certificate-bot",
+  "question": "Does CISA/CISSP study need its own education blueprint, or is Community Learning Support (ISIC 8569) with a subject pack enough?",
+  "handanScope": "codex:AWAI-2864",
+  "criteriaSet": {
+    "id": "design-default",
+    "version": "2026-12-18.2",
+    "source": "codex:design-decision-scoring; owner directive 2026-12-18 (Bot item 1314 follow-up: measure the unknown costs, add a cost criterion, re-decide)",
+    "criteria": [
+      {
+        "id": "verified-goal-throughput",
+        "weight": 4,
+        "meaning": "more independently verified Goal units per week",
+        "source": "JUN-1841 Handan TOC Throughput"
+      },
+      {
+        "id": "reversibility",
+        "weight": 3,
+        "meaning": "easier and verified rollback",
+        "source": "handan-deploy-policy.mts rollback / owner-gates-policy.mts computeConsentScope (KOTOBA-164)"
+      },
+      {
+        "id": "canonical-source-alignment",
+        "weight": 3,
+        "meaning": "keeps one canonical .mts / Ontology SDK source and generated projections",
+        "source": "JUN-1823 / JUN-1841 canonical .mts governance"
+      },
+      {
+        "id": "impact-containment",
+        "weight": 2,
+        "meaning": "smaller impact scope (owned repo before owned org before public)",
+        "source": "owner-gates-policy.mts computeConsentScope (KOTOBA-164)"
+      },
+      {
+        "id": "operational-simplicity",
+        "weight": 1,
+        "meaning": "fewer moving parts and dependencies to operate",
+        "source": "owner-gates-policy.mts evaluateRuntimeDependency (KOTOBA-262)"
+      },
+      {
+        "id": "cost-performance",
+        "weight": 3,
+        "meaning": "lower monthly cost for the same verified work; scored by cost-performance-policy.mts costPerformanceScores from measured / public-listed intervals, and missing (owner decides) while the cost interval is indeterminate",
+        "source": "owner directive 2026-12-18 (Bot item 1314 follow-up); docs/research/cost-performance-1314-addendum-2026-12-18.md"
+      }
+    ],
+    "rationale": "Weight 3 puts cost in the second tier with reversibility and canonical-source alignment and below verified-goal-throughput (4): cost per unit of verified work matters, but cheaper unverified work is no gain (JUN-1841). The weight was fixed before the re-decision was scored; at 4 or more it can flip the 2026-12-18 CI plane decision (see the addendum), and that is recorded rather than hidden.",
+    "validation": "pending: set under the owner directive by the implementing agent, which earns no reward from the CI plane outcome; an independent verifier must confirm the weight against comparable decisions before it counts as an adopted trial weight (JUN-1841); until then it is the canonical default with this note",
+    "supersedes": "design-default@2026-12-18.1"
+  },
+  "options": [
+    {
+      "id": "extend-8569-with-subject-pack",
+      "title": "Keep 8569 and add the exam outline as a subject pack of the app",
+      "gateClass": "a",
+      "gateRoute": "inside-existing-authority",
+      "requiresOwner": false,
+      "total": 140,
+      "breakdown": [
+        {
+          "criterionId": "verified-goal-throughput",
+          "weight": 4,
+          "score": 8,
+          "weighted": 32,
+          "evidence": [
+            "same learner, same governor and same operations; only the exam outline and the question source differ"
+          ]
+        },
+        {
+          "criterionId": "reversibility",
+          "weight": 3,
+          "score": 9,
+          "weighted": 27,
+          "evidence": [
+            "a data pack can be removed"
+          ]
+        },
+        {
+          "criterionId": "canonical-source-alignment",
+          "weight": 3,
+          "score": 9,
+          "weighted": 27,
+          "evidence": [
+            "one blueprint per activity; the profile in app-itonami-manabi-cert-prep already names 8569"
+          ]
+        },
+        {
+          "criterionId": "impact-containment",
+          "weight": 2,
+          "score": 8,
+          "weighted": 16,
+          "evidence": [
+            "one app"
+          ]
+        },
+        {
+          "criterionId": "operational-simplicity",
+          "weight": 1,
+          "score": 8,
+          "weighted": 8,
+          "evidence": [
+            "no second bot to run"
+          ]
+        },
+        {
+          "criterionId": "cost-performance",
+          "weight": 3,
+          "score": 10,
+          "weighted": 30,
+          "evidence": [
+            "each option adds 0 USD per month of paid service"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-certificate-blueprint",
+      "title": "Write a separate certificate-study blueprint",
+      "gateClass": "a",
+      "gateRoute": "inside-existing-authority",
+      "requiresOwner": false,
+      "total": 94,
+      "breakdown": [
+        {
+          "criterionId": "verified-goal-throughput",
+          "weight": 4,
+          "score": 4,
+          "weighted": 16,
+          "evidence": [
+            "8569 is not yet used by anyone (AWAI-3200 is blocked), so a second blueprint adds work before a result"
+          ]
+        },
+        {
+          "criterionId": "reversibility",
+          "weight": 3,
+          "score": 6,
+          "weighted": 18,
+          "evidence": [
+            "a new registry entry and a new bot to retire"
+          ]
+        },
+        {
+          "criterionId": "canonical-source-alignment",
+          "weight": 3,
+          "score": 4,
+          "weighted": 12,
+          "evidence": [
+            "splits one activity in two entries"
+          ]
+        },
+        {
+          "criterionId": "impact-containment",
+          "weight": 2,
+          "score": 7,
+          "weighted": 14,
+          "evidence": [
+            "one more bot"
+          ]
+        },
+        {
+          "criterionId": "operational-simplicity",
+          "weight": 1,
+          "score": 4,
+          "weighted": 4,
+          "evidence": [
+            "two governors to keep equal"
+          ]
+        },
+        {
+          "criterionId": "cost-performance",
+          "weight": 3,
+          "score": 10,
+          "weighted": 30,
+          "evidence": [
+            "each option adds 0 USD per month of paid service"
+          ]
+        }
+      ]
+    }
+  ],
+  "ranking": [
+    "extend-8569-with-subject-pack",
+    "new-certificate-blueprint"
+  ],
+  "winner": "extend-8569-with-subject-pack",
+  "outcome": "agent-executes",
+  "ownerReason": null,
+  "requiresOwner": false,
+  "autoExecute": true,
+  "ownerAsk": null,
+  "reasons": [
+    "winner 'extend-8569-with-subject-pack' total 140 is unique; its gate route is inside-existing-authority (requiresOwner: false)"
+  ],
+  "inputsDigest": "a5e0e051eba14d38e7cb2d67d3cf68aa7dac42dfc637da307fcd3770f75a930e",
+  "evaluatedAt": "2026-12-24T16:45:00.000Z",
+  "authority": "assessment-only",
+  "proposalOnly": true,
+  "grantsAuthority": false
+}
