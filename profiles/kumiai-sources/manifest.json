@@ -6,7 +6,7 @@
   "version": "0.1.0",
   "description": "Agent workspace locations — <!-- managed-agent-workspace-locations -->",
   "author": "cloud-itonami",
-  "source": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820/tree/fd70908826cfd2adaa39419e594b5f4dccb5db01",
+  "source": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820/tree/0be385f743e46c02b66b735300633b059ded9a07",
   "compatibility": {
     "hermes": "*",
     "itonami": "*"
@@ -14,9 +14,9 @@
   "profile": {
     "layout": "hermes-profile",
     "repository": "cloud-itonami/app-itonami-cloud-itonami-isic-6820",
-    "commit": "fd70908826cfd2adaa39419e594b5f4dccb5db01",
+    "commit": "0be385f743e46c02b66b735300633b059ded9a07",
     "path": "hermes/profiles/kumiai-sources",
-    "checksum": "sha256-tree:ee5a97953bd4f84d68900c8507f85e78bad4805f97cd3da68fb41303e36322f9",
+    "checksum": "sha256-tree:215d6c09b79aff68d06ba45b7514011cb3f9a2da46c3dc0fe4c3291eda541d00",
     "files": [
       {
         "path": "SOUL.md",
@@ -40,8 +40,8 @@
       },
       {
         "path": "scripts/sources.json",
-        "sha256": "dfe59828a730c9531c25106bf615fb5b43ff3ab6a28f98a77c25ca4b0afd293f",
-        "bytes": 5216
+        "sha256": "0219c29a2b1f0c7c25e62d357248d5354d8c8e388681f3082133e5cd6a48d39f",
+        "bytes": 5531
       }
     ]
   }

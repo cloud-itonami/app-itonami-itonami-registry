@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1",
-  "generated": "2026-12-24T16:42:13.913997Z",
+  "generated": "2026-12-24T17:16:17.973293Z",
   "count": 1364,
   "entries": [
     {
@@ -25405,14 +25405,14 @@
       "version": "0.1.0",
       "description": "Agent workspace locations — <!-- managed-agent-workspace-locations -->",
       "author": "cloud-itonami",
-      "source": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820/tree/fd70908826cfd2adaa39419e594b5f4dccb5db01",
+      "source": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820/tree/0be385f743e46c02b66b735300633b059ded9a07",
       "compatibility": {
         "hermes": "*",
         "itonami": "*"
       },
       "path": "profiles/kumiai-sources",
-      "checksum": "sha256:421b248615bd78d75d60f887f7de5beb43b118b30504c5bbd703879afe7800e3",
-      "profileChecksum": "sha256-tree:ee5a97953bd4f84d68900c8507f85e78bad4805f97cd3da68fb41303e36322f9"
+      "checksum": "sha256:54592847b0441ff203a3e0c802c7593a09aa018dd41e7ae6a693dcd6c973961d",
+      "profileChecksum": "sha256-tree:215d6c09b79aff68d06ba45b7514011cb3f9a2da46c3dc0fe4c3291eda541d00"
     },
     {
       "id": "kuro-maturity",

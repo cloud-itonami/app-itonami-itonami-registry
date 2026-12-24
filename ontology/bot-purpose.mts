@@ -89,7 +89,7 @@ export const WATCHES: Readonly<Record<string, Watch>> = {
       law("DEU", "https://www.gesetze-im-internet.de/woeigg/__25.html", ["Mehrheit der abgegebenen Stimmen"]),
       law("ESP", "https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906", ["tres quintas partes", "unanimidad del total de los propietarios"]),
       law("SGP", "https://sso.agc.gov.sg/Act/BSMA2004", ["ordinary resolution", "special resolution", "90% resolution"]),
-      law("CHN", "https://www.gov.cn/xinwen/2020-06/01/content_5516649.htm", ["业主共同决定"]),
+      law("CHN", "https://www.court.gov.cn/zixun/xiangqing/233181.html", ["业主共同决定", "第二百七十八条"]),
     ],
     rights: { read_public_source: "各法域の一次資料が実際に読めるかどうかを測り続ける。", save_finding: "あなたは propose-only。" },
     start: { source: "0 */6 * * *", onCalendar: "*-*-* 00/6:00:00 Asia/Tokyo", everyHours: 6 },

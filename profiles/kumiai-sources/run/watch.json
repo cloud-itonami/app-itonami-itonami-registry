@@ -1,7 +1,7 @@
 {
  "schemaVersion": "itonami.bot-watch.v1",
  "id": "kumiai-sources",
- "derivedFrom": "sha256-tree:ee5a97953bd4f84d68900c8507f85e78bad4805f97cd3da68fb41303e36322f9",
+ "derivedFrom": "sha256-tree:215d6c09b79aff68d06ba45b7514011cb3f9a2da46c3dc0fe4c3291eda541d00",
  "neededBy": "the condominium-association rules of app-itonami-cloud-itonami-isic-6820, which quote these laws",
  "ask": "Can each law still be read? A page that answers 200 without its marker text is not readable.",
  "start": {
@@ -92,13 +92,18 @@
   },
   {
    "id": "CHN",
-   "url": "https://www.gov.cn/xinwen/2020-06/01/content_5516649.htm",
-   "named": "https://www.gov.cn/xinwen/2020-06/01/content_5516649.htm",
+   "url": "https://www.court.gov.cn/zixun/xiangqing/233181.html",
+   "named": "https://www.court.gov.cn/zixun/xiangqing/233181.html",
    "take": [
     {
      "as": "has",
      "text": "业主共同决定",
      "name": "marker1"
+    },
+    {
+     "as": "has",
+     "text": "第二百七十八条",
+     "name": "marker2"
     }
    ]
   }
