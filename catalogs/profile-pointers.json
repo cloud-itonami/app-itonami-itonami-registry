@@ -731,11 +731,11 @@
       "payloadSha256": "401565697e5d388f128b8f99050bbcc4a42925b55a38b3c122571ebd150530e9",
       "payloadBytes": 9924,
       "leaves": 1,
-      "repository": "cloud-itonami/app-itonami-gameka",
+      "repository": "cloud-itonami/app-itonami-gameka-business",
       "sourceCommit": "e733d6f10f31ad906acaafef4e73f4bcc9ac49f8",
       "files": 4,
       "excluded": [],
-      "runtime": "unknown",
+      "runtime": "none",
       "handlesUserDataOrExternalComms": "unknown"
     },
     {
@@ -2430,11 +2430,11 @@
       "payloadSha256": "3b10bd904e5aea838ce30445db8cbbc299cdc9ec02505ffef039e4e03273ea87",
       "payloadBytes": 27383,
       "leaves": 1,
-      "repository": "cloud-itonami/app-itonami-otent",
+      "repository": "cloud-itonami/app-itonami-otent-r2",
       "sourceCommit": "7120cc59820b7e032a6a1f70e320d4b5e0905006",
       "files": 11,
       "excluded": [],
-      "runtime": "unknown",
+      "runtime": "none",
       "handlesUserDataOrExternalComms": "unknown"
     },
     {
@@ -14341,7 +14341,7 @@
       "payloadSha256": "e88295d5a2ecb8f8982322aa846744ee6ba4e21d6af5f1937dcc8be66bb5c0bd",
       "payloadBytes": 42383,
       "leaves": 1,
-      "repository": "cloud-itonami/app-itonami-suji",
+      "repository": "cloud-itonami/app-itonami-suji-instrument",
       "sourceCommit": "3cde24cd3837e9c9146cd80bb270388b62ba4fc4",
       "files": 8,
       "excluded": [],

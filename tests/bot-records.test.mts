@@ -52,8 +52,8 @@ test("unmeasured lowers the coverage, not the score", () => {
   assert.deepEqual(score(d), { score: 50, coveragePct: 50 });
 });
 test("a profile whose repository is gone fails unless the registry keeps its files", () => {
-  const m = (storage?: "registry"): PinnedManifest => ({ id: "x", profile: { repository: "o/r", files: [], ...(storage ? { storage } : {}) } });
-  assert.deepEqual((["readable", "private", "gone", undefined] as const).map((r) => sourceFiles(m(), r).status), ["pass", "fail", "fail", "unmeasured"]);
+  const m = (storage?: "registry"): PinnedManifest => ({ id: "x", profile: { repository: "o/r", commit: "c", files: [], ...(storage ? { storage } : {}) } });
+  assert.deepEqual((["readable", "private", "without the pinned commit", undefined] as const).map((r) => sourceFiles(m(), r).status), ["pass", "fail", "fail", "unmeasured"]);
   assert.equal(sourceFiles(m("registry"), "gone").status, "pass");
   const kept = manifests.find((x) => x.profile.storage === "registry")!;
   assert.throws(() => validateBotRecords(edit(kept.id, (r) => { r.dimensions.sourceFiles = sourceFiles(m(), "gone"); }), manifests), /disagree on the kept copy/);

@@ -93,7 +93,7 @@ export function score(d: Readonly<Record<Dimension, Measurement>>): { score: num
   };
 }
 
-export interface PinnedManifest { readonly id: string; readonly profile: { readonly repository: string; readonly storage?: "registry"; readonly files: readonly { readonly path: string }[] } }
+export interface PinnedManifest { readonly id: string; readonly profile: { readonly repository: string; readonly commit: string; readonly storage?: "registry"; readonly files: readonly { readonly path: string }[] } }
 
 /** What the registry itself can prove about a profile, from its pinned file list. */
 export function fromManifest(m: PinnedManifest): Pick<Record<Dimension, Measurement>, "typedProfile" | "authority"> {
@@ -109,7 +109,7 @@ export function fromManifest(m: PinnedManifest): Pick<Record<Dimension, Measurem
   };
 }
 
-export type Reach = "readable" | "private" | "gone";
+export type Reach = "readable" | "private" | "gone" | "without the pinned commit";
 
 /** Can a reader still get the pinned files: from the registry's own copy (ADR 0016) or from the public source repository? */
 export function sourceFiles(m: PinnedManifest, reach: Reach | undefined): Measurement {
@@ -117,7 +117,7 @@ export function sourceFiles(m: PinnedManifest, reach: Reach | undefined): Measur
   const evidence = `https://github.com/${m.profile.repository}`;
   if (reach === undefined) return { status: "unmeasured", detail: "source repository not read" };
   return reach === "readable"
-    ? { status: "pass", detail: "public source repository readable", evidence }
+    ? { status: "pass", detail: "pinned commit readable in the public source repository", evidence }
     : { status: "fail", detail: `source repository ${reach}, and the registry holds no copy`, evidence };
 }
 

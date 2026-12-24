@@ -9,7 +9,7 @@
  * --dots    directory with the itonami `*-dots-receipt.json` files
  * --timers  `systemctl --user list-timers --all --output=json` of the host that runs the dots; the
  *           collectors (atsume) and reporters (tayori, toko) without a timer run by hand on purpose
- * --sources {observedAt, repositories: {"owner/repo": "readable" | "private" | "gone"}} as the GitHub API answered
+ * --sources {observedAt, repositories: {"owner/repo@commit": "readable" | "private" | "gone" | "without the pinned commit"}} as the GitHub API answered
  *
  * An artifact counts only when the CID recomputed from its text equals the recorded one.
  */
@@ -92,7 +92,7 @@ function build(manifests: readonly PinnedManifest[], opt: Record<"goals" | "runs
     const goal = goals.get(m.id);
     return record(m.id, "registry-profile", `profiles/${m.id}`, {
       ...fromManifest(m),
-      sourceFiles: sourceFiles(m, sources.repositories[m.profile.repository]),
+      sourceFiles: sourceFiles(m, sources.repositories[`${m.profile.repository}@${m.profile.commit}`]),
       scheduler: goal
         ? { status: "fail", detail: "its controller is retired and the bot host has no timer for it", evidence: RETIRED_CONTROLLER }
         : unmeasured("publication enables no schedule; no host read"),

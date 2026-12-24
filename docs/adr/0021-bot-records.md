@@ -13,7 +13,7 @@ retired with the other host services (JUN-1525); the issues stayed open. Nothing
 1. `catalogs/bot-records.json` holds one record per bot. The model and its rules are `ontology/bot-record.mts`;
    `scripts/bot-records.mts` builds and checks the file. It extends the registry: every entry in `profiles/` has
    exactly one record, and the typed profile and authority columns must equal what its manifest pins.
-2. Eight dimensions, equal weight: typed profile, source files (can a reader still get them), authority, scheduler, last run, evaluation, bound app,
+2. Eight dimensions, equal weight: typed profile, source files (can a reader still get the pinned commit or a kept copy), authority, scheduler, last run, evaluation, bound app,
    disclosure. A dimension nobody measured is `unmeasured`.
 3. The goal, circle, role and acceptance unit of a bot live in its record. A Linear issue is opened only for work
    that someone will do. The scored decision is `docs/evidence/awai-4687-bot-goal-tracking-decision.json`
