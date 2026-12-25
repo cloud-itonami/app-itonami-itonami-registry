@@ -1,0 +1,142 @@
+;; compute-energy-watch, written by scripts/compute-energy-digest.mts. Facts with their sources, no investment advice.
+{:schema "compute-energy-watch.digest.v1"
+ :generated-at "2026-12-25T03:14:24.419Z"
+ :previous-digest-ref nil
+ :approval "standing owner rule codex:live-external-egress-standing (2026-12-15): one GET each of the public files at files.ember-energy.org and epoch.ai, no data sent"
+ :entries
+ [{:id :power.generation
+   :value-kind :published-estimate
+   :value 31984.537
+   :unit "TWh"
+   :period "2025"
+   :source {:name "Ember: Yearly electricity data" :url "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv" :page "https://ember-energy.org/data/yearly-electricity-data/" :license "CC BY 4.0" :retrieved-at "2026-12-25T03:14:24.042Z" :source-updated "2026-12-01" :sha256 "130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81"}
+   :estimate nil
+   :delta nil
+   :note "change from the year before, as published: 863.758 TWh"}
+  {:id :power.capacity
+   :value-kind :published-estimate
+   :value 10195.12
+   :unit "GW"
+   :period "2025"
+   :source {:name "Ember: Yearly electricity data" :url "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv" :page "https://ember-energy.org/data/yearly-electricity-data/" :license "CC BY 4.0" :retrieved-at "2026-12-25T03:14:24.042Z" :source-updated "2026-12-01" :sha256 "130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81"}
+   :estimate nil
+   :delta nil
+   :note nil}
+  {:id :power.demand
+   :value-kind :published-estimate
+   :value 31984.537
+   :unit "TWh"
+   :period "2025"
+   :source {:name "Ember: Yearly electricity data" :url "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv" :page "https://ember-energy.org/data/yearly-electricity-data/" :license "CC BY 4.0" :retrieved-at "2026-12-25T03:14:24.042Z" :source-updated "2026-12-01" :sha256 "130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81"}
+   :estimate nil
+   :delta nil
+   :note "for the world Ember sets demand equal to generation"}
+  {:id :gpu.supply.sales
+   :value-kind :published-estimate
+   :value 3371371
+   :unit "H100e"
+   :period "2026-04-01/2026-06-30"
+   :range [2852569 3958041]
+   :source {:name "Epoch AI: AI chip sales" :url "https://epoch.ai/data/ai_chip_sales_timelines_by_chip.csv" :page "https://epoch.ai/data/ai-chip-sales" :license "CC BY 4.0" :retrieved-at "2026-12-25T03:14:21.366Z" :source-updated nil :sha256 "8042229efadc0bf8dcbb4074c073a0f1a553a056255ba1aba30447607d4863cd"}
+   :estimate nil
+   :delta nil
+   :note "Nvidia B300, the largest single row of the quarter; range: 5th to 95th percentile"}
+  {:id :gpu.supply.sales.all-chips
+   :value-kind :own-estimate
+   :value 6328708
+   :unit "H100e"
+   :period "2026-04-01/2026-06-30"
+   :source {:name "Epoch AI: AI chip sales" :url "https://epoch.ai/data/ai_chip_sales_timelines_by_chip.csv" :page "https://epoch.ai/data/ai-chip-sales" :license "CC BY 4.0" :retrieved-at "2026-12-25T03:14:21.366Z" :source-updated nil :sha256 "8042229efadc0bf8dcbb4074c073a0f1a553a056255ba1aba30447607d4863cd"}
+   :estimate {:formula "sum of \"Compute estimate in H100e (median)\" over the 15 rows of the quarter" :assumptions ["the medians of single chips are added; the median of the sum can differ" "chips that Epoch AI does not list are missing"]}
+   :delta nil
+   :note nil}
+  {:id :gpu.demand
+   :value-kind :unknown
+   :value nil
+   :unit nil
+   :period nil
+   :source nil
+   :estimate nil
+   :delta nil
+   :note "no source with verified terms (data-sources.md)"}
+  {:id :cpu.supply
+   :value-kind :unknown
+   :value nil
+   :unit nil
+   :period nil
+   :source nil
+   :estimate nil
+   :delta nil
+   :note "no source with verified terms (data-sources.md)"}
+  {:id :cpu.demand
+   :value-kind :unknown
+   :value nil
+   :unit nil
+   :period nil
+   :source nil
+   :estimate nil
+   :delta nil
+   :note "no source with verified terms (data-sources.md)"}
+  {:id :cpu.consumption
+   :value-kind :unknown
+   :value nil
+   :unit nil
+   :period nil
+   :source nil
+   :estimate nil
+   :delta nil
+   :note "no source with verified terms (data-sources.md)"}
+  {:id :network.supply
+   :value-kind :unknown
+   :value nil
+   :unit nil
+   :period nil
+   :source nil
+   :estimate nil
+   :delta nil
+   :note "no source with verified terms (data-sources.md)"}
+  {:id :network.demand
+   :value-kind :unknown
+   :value nil
+   :unit nil
+   :period nil
+   :source nil
+   :estimate nil
+   :delta nil
+   :note "no source with verified terms (data-sources.md)"}
+  {:id :network.consumption
+   :value-kind :unknown
+   :value nil
+   :unit nil
+   :period nil
+   :source nil
+   :estimate nil
+   :delta nil
+   :note "no source with verified terms (data-sources.md)"}
+  {:id :storage.supply
+   :value-kind :unknown
+   :value nil
+   :unit nil
+   :period nil
+   :source nil
+   :estimate nil
+   :delta nil
+   :note "no source with verified terms (data-sources.md)"}
+  {:id :storage.demand
+   :value-kind :unknown
+   :value nil
+   :unit nil
+   :period nil
+   :source nil
+   :estimate nil
+   :delta nil
+   :note "no source with verified terms (data-sources.md)"}
+  {:id :storage.consumption
+   :value-kind :unknown
+   :value nil
+   :unit nil
+   :period nil
+   :source nil
+   :estimate nil
+   :delta nil
+   :note "no source with verified terms (data-sources.md)"}]}
