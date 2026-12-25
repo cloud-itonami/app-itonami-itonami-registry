@@ -1,4 +1,4 @@
-# ADR 0016 Profile substance kept in the registry (seven profile-only repositories)
+# ADR 0016 Profile substance kept in the registry
 
 Status: proposed, 2026-11-17 (extended the same day to app-itonami-cloud-itonami-carrier and app-itonami-animeka-actor, AWAI-3068). Amends ADR 0002 (the registry never copies profile files) and ADR 0010
 (substance on AwaiFS) for the profiles below only. Tracked in AWAI-3066, JUN-1070 and AWAI-507.
@@ -33,6 +33,16 @@ would leave every pin dangling.
    `server-operator-crawl`, `webcontainer`, `whois-org-crawl`, `wiki-standards-crawl`. Their 40 files were
    read back from the parent of `kotoba-lang/kotoba@14bac55e6ebc5c2a516d1c832db5e3bcead271dd`, each equal to
    its pinned sha256, and are kept here the same way.
+8. 2026-12-25 (AWAI-4687): the eight `itonami-isco` profiles are kept the same way. Their repository became private
+   on 2026-11-21 because of the ILO occupation file in `data/` (AWAI-3629). The 48 profile files hold no part of
+   that file, no secret and no personal data; they name one group title and the numbers of public repositories. The
+   repository stays private and stays in `catalogs/skip-sources.json`: nothing else is read from it.
+   Scored: `docs/evidence/awai-4687-isco-profile-files-decision.json` (copy 129, withdraw 108).
+9. The same day `zap-scanner` was withdrawn. Its pinned files hold personal data and names of internal credential
+   stores, and a kept copy must be verbatim, so no copy may be public. The entry, its pointer and its source
+   reference are removed; `WITHDRAWN` in `ontology/bot-record.mts` keeps the reason and one `retired-profile` record,
+   and refuses a new entry with this name. Scored: `docs/evidence/awai-4687-zap-scanner-files-decision.json`
+   (withdraw 131, copy 69).
 
 ## Not decided here
 
@@ -41,6 +51,6 @@ would leave every pin dangling.
 
 ## Consequences
 
-- 38 profiles and the absorbed files no longer depend on their repositories.
+- 57 profiles and the absorbed files no longer depend on their repositories.
 - The registry now holds profile instructions (SOUL.md, config.yaml, cron jobs, skills); cron arrives
   disabled and accounts, grants and secrets are still rebound by the installer (ADR 0002).

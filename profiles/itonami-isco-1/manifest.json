@@ -13,6 +13,7 @@
   },
   "profile": {
     "layout": "hermes-profile",
+    "storage": "registry",
     "repository": "cloud-itonami/app-itonami-isco",
     "commit": "f440bde5dc311f03594ab5284cbf1b2edaf3210b",
     "path": "hermes/profiles/itonami-isco-1",

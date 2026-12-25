@@ -14831,21 +14831,6 @@
       "handlesUserDataOrExternalComms": "unknown"
     },
     {
-      "id": "zap-scanner",
-      "cid": "bafyreib5baqhiczqburb4ytysn3wffct5brah3bqayj2wpxrfpsllqfqfu",
-      "carSha256": "37affb98c2f202e3bc06364e2075cd1b8a6de85ba4272ad31ef5ae84c8c75cf5",
-      "carBytes": 30898,
-      "payloadSha256": "bf2202d4c605941923c53a2ba444aa6b7400f554d5189f1b82deea4e75ca36df",
-      "payloadBytes": 30139,
-      "leaves": 1,
-      "repository": "kotoba-lang/zap-proxy",
-      "sourceCommit": "aa8a3d0243e8275694321c12cb45c2f9c5d24682",
-      "files": 5,
-      "excluded": [],
-      "runtime": "unknown",
-      "handlesUserDataOrExternalComms": "unknown"
-    },
-    {
       "id": "zeta",
       "cid": "bafyreifcqn26apyu75pbctwcnwbgsyjisatmqkenj5fhrcqe3wbhvxeioq",
       "carSha256": "2d6d3e2c858f1cef3007d0e55d4ad26d4693ac8559c097f9cea189bfe76a9cbe",
