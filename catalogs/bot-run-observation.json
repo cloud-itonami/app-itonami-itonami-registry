@@ -1,21 +1,21 @@
 {
  "schemaVersion": "itonami.bot-run-observation.v1",
- "observedAt": "2026-12-24T18:13:39Z",
- "runner": "https://github.com/cloud-itonami/itonami/tree/3a75559cdd3f9711976464b754c33a5d84c298fc",
+ "observedAt": "2026-12-25T00:01:35Z",
+ "runner": "https://github.com/cloud-itonami/itonami/tree/322b18f2a3f52d62e82c1bff3757500b30139b6b",
  "bots": {
   "awai-arb": {
    "jobs": [
     {
      "jobId": "watch",
      "timerActive": true,
-     "timerRuns": 3,
+     "timerRuns": 5,
      "failedRuns": 0,
-     "lastCompletedAt": "2026-12-24T18:02:41.489Z",
-     "lastReceiptCid": "bafkreigatwysb5f4ebe3qrr4elmhanbydzgx3x3zxteq5mqndgl5fucdia"
+     "lastCompletedAt": "2026-12-24T21:10:41.569Z",
+     "lastReceiptCid": "bafkreie3rrwyhnr6tmet6kl3oq2bj46l3ovdlqg2l7ycymtfdzzc5dfsqu"
     }
    ],
    "evaluation": {
-    "at": "2026-12-24T17:28:08.546Z",
+    "at": "2026-12-24T19:47:23.395Z",
     "model": "qwen4-35b-a3b",
     "passed": 4,
     "of": 4,
@@ -27,14 +27,14 @@
     {
      "jobId": "watch",
      "timerActive": true,
-     "timerRuns": 3,
+     "timerRuns": 5,
      "failedRuns": 0,
-     "lastCompletedAt": "2026-12-24T18:09:07.923Z",
-     "lastReceiptCid": "bafkreicd5m5zkzf7w4ix36lg53vkqrdq3ab2i7g6us5xhm44odivf34jba"
+     "lastCompletedAt": "2026-12-24T21:13:30.845Z",
+     "lastReceiptCid": "bafkreicdqup6zgtzd3bau4y5xtzseu2btn3jz5c4j243mgj64ylmhpgrz4"
     }
    ],
    "evaluation": {
-    "at": "2026-12-24T17:28:08.546Z",
+    "at": "2026-12-24T19:47:23.395Z",
     "model": "qwen4-35b-a3b",
     "passed": 3,
     "of": 4,
@@ -46,10 +46,10 @@
     {
      "jobId": "infra-capacity-measure",
      "timerActive": true,
-     "timerRuns": 4,
+     "timerRuns": 5,
      "failedRuns": 0,
-     "lastCompletedAt": "2026-12-24T17:57:08.800Z",
-     "lastReceiptCid": "bafkreiduuxnn6l5cbylwyrs6a5tvoajo33zzt7jilbmvw66waiophdfuae",
+     "lastCompletedAt": "2026-12-24T18:16:31.344Z",
+     "lastReceiptCid": "bafkreidwt7ydjmaga5a3tvunvsbvljzwxhfavrvd4gh2omm2zbvufygnna",
      "stop": {
       "at": "2026-12-24T17:36:38.508Z",
       "receiptCid": "bafkreib4qhnkmtp4vjbg4x3qisxmgx56fdystlar5m4uwzh7izyv6s4rg4"
@@ -65,10 +65,86 @@
     }
    ],
    "evaluation": {
-    "at": "2026-12-24T17:28:08.546Z",
+    "at": "2026-12-24T19:47:23.395Z",
     "model": "qwen4-35b-a3b",
     "passed": 5,
     "of": 5,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   }
+  },
+  "hiraku-michishirube": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 1,
+     "failedRuns": 2,
+     "lastCompletedAt": "2026-12-24T22:16:08.438Z",
+     "lastReceiptCid": "bafkreibi62c3doez2yf2xnyyxcfe3khezyiwc25gxazgawlhxsxqoebvr4"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T19:47:23.395Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 4,
+    "of": 4,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   }
+  },
+  "kotoba-cloud-maint": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 1,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T21:38:09.566Z",
+     "lastReceiptCid": "bafkreibi6pujnciqdi7l32pptvowqbbockvmyvt652anjxt2f7hrygt6s4"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T19:47:23.395Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 4,
+    "of": 4,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   }
+  },
+  "kotobalang-maint": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 1,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T21:35:29.652Z",
+     "lastReceiptCid": "bafkreidjggi6gspz2mfuehk7vb5vx2lvuqi4jb7443iykrnkvj7etfynqa"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T19:47:23.395Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 4,
+    "of": 4,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   }
+  },
+  "kotobalang-org-maint": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 1,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T20:17:41.781Z",
+     "lastReceiptCid": "bafkreihpffbemcaodztn6z2g77l2d6jyuevlurgwzpwz3nqe6gki2r3xtm"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T19:47:23.395Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 4,
+    "of": 4,
     "evidence": "docs/evidence/bot-evaluation.json"
    }
   },
@@ -77,14 +153,14 @@
     {
      "jobId": "watch",
      "timerActive": true,
-     "timerRuns": 3,
+     "timerRuns": 5,
      "failedRuns": 0,
-     "lastCompletedAt": "2026-12-24T17:59:07.817Z",
-     "lastReceiptCid": "bafkreierd5ajkamn5ysqqjy2l6l75hlmp5pozwm6oz7uywrgb4qc2pb534"
+     "lastCompletedAt": "2026-12-24T21:01:01.298Z",
+     "lastReceiptCid": "bafkreifcmugt3oizc5lbnl46i4jxwuuzmrlvszjemgn64zfl7jrgskl2hq"
     }
    ],
    "evaluation": {
-    "at": "2026-12-24T17:28:08.546Z",
+    "at": "2026-12-24T19:47:23.395Z",
     "model": "qwen4-35b-a3b",
     "passed": 4,
     "of": 4,
@@ -107,19 +183,57 @@
     "note": "Before: a timer run with the old source list (JPN, DEU, ESP). After: one manual run on the same host with the merged runner and the new source list (JPN, DEU, ESP, CHN), in its own state folder; the timer runs with the new list follow with the next install. An agent found and made the change, not the bot. Singapore refuses the honest user agent with 403."
    }
   },
+  "machi-hub": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 0,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T18:44:51.975Z",
+     "lastReceiptCid": "bafkreigonmzddiq2muy6ouwk326y22zf57ctmim3qqvgphuxduxerqylba"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T19:47:23.395Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 4,
+    "of": 4,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   }
+  },
   "murakumo-adnetwork": {
    "jobs": [
     {
      "jobId": "watch",
      "timerActive": true,
-     "timerRuns": 3,
+     "timerRuns": 4,
      "failedRuns": 0,
-     "lastCompletedAt": "2026-12-24T18:11:49.911Z",
-     "lastReceiptCid": "bafkreifixluh3a4o7evncziyckgobnaot5zurk2wsyrkxuipyneifqeuda"
+     "lastCompletedAt": "2026-12-24T18:44:53.878Z",
+     "lastReceiptCid": "bafkreieindhwkhytdm2jkuc3q7xxo5xe3dimkowboz7urnwfkok5cqe3qe"
     }
    ],
    "evaluation": {
-    "at": "2026-12-24T17:28:08.546Z",
+    "at": "2026-12-24T19:47:23.395Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 4,
+    "of": 4,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   }
+  },
+  "oriru": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 0,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T18:45:04.315Z",
+     "lastReceiptCid": "bafkreidsx5ixnsmair4u4q4p64x66rf5bnwgwsudaijda43l5rhl4636me"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T19:47:23.395Z",
     "model": "qwen4-35b-a3b",
     "passed": 4,
     "of": 4,
@@ -129,16 +243,144 @@
   "public-bots-registrar": {
    "jobs": [
     {
+     "jobId": "goal",
+     "timerActive": true,
+     "timerRuns": 1,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T23:50:29.101Z",
+     "lastReceiptCid": "bafkreihyevhxmtzed4j375r7ao3ud6negdcgewxqcbxyxwizhlhofzfi4i"
+    },
+    {
      "jobId": "watch",
      "timerActive": true,
-     "timerRuns": 3,
+     "timerRuns": 5,
      "failedRuns": 0,
-     "lastCompletedAt": "2026-12-24T18:05:44.955Z",
-     "lastReceiptCid": "bafkreiafbqylehe4pmeciacfpe6ln74evs72yswo2r2fwvup3csvxlvdcm"
+     "lastCompletedAt": "2026-12-24T23:20:32.832Z",
+     "lastReceiptCid": "bafkreiaomas2aw6wox7xcnprw6gqyjyn2yaw5j6nl75mw6uw4syvqde73e"
     }
    ],
    "evaluation": {
-    "at": "2026-12-24T17:28:08.546Z",
+    "at": "2026-12-24T19:47:23.395Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 4,
+    "of": 4,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   },
+   "outcome": {
+    "measure": "faults of the pages this bot reads that are open (HTTP status of 400 or more, or no answer)",
+    "before": {
+     "at": "2026-12-24T17:25:45.913Z",
+     "value": 1,
+     "receiptCid": "bafkreifycx2nvn52oi2e2zacxl5vsgenpbfxnh7gszydvbziilihzr26la"
+    },
+    "change": "https://github.com/network-awai/cloud-itonami/pull/917",
+    "after": {
+     "at": "2026-12-24T23:20:22.785Z",
+     "value": 0,
+     "receiptCid": "bafkreiaomas2aw6wox7xcnprw6gqyjyn2yaw5j6nl75mw6uw4syvqde73e"
+    },
+    "target": 0,
+    "note": "The public bot catalogue answered 502, then 200. The bot found the fault and saw its end in a run by its own timer. An agent wrote, merged and deployed the fix."
+   }
+  },
+  "samu": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 1,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T21:29:38.586Z",
+     "lastReceiptCid": "bafkreie5gnqfanr63hmn7jc5aatiq3mzr6eskdisquucwunvyovvslssky"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T19:47:23.395Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 4,
+    "of": 4,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   }
+  },
+  "tobari": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 0,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T23:21:20.506Z",
+     "lastReceiptCid": "bafkreic2so6e3kdqlsfh6ecfux6tonme6vrby7oc535mgw7dut3aojjjz4"
+    }
+   ],
+   "outcome": {
+    "measure": "relay.itonami.cloud/health does not answer below 400 (1) or does (0)",
+    "before": {
+     "at": "2026-12-24T22:18:46.361Z",
+     "value": 1,
+     "receiptCid": "bafkreihrty2x6uakrlorz4toub7vpy5ys4c5mzkjonpwpg33kc3xmzzdja"
+    },
+    "change": "https://github.com/cloud-itonami/app-itonami-mail-relay/pull/27",
+    "after": {
+     "at": "2026-12-24T23:21:10.368Z",
+     "value": 0,
+     "receiptCid": "bafkreic2so6e3kdqlsfh6ecfux6tonme6vrby7oc535mgw7dut3aojjjz4"
+    },
+    "target": 0,
+    "note": "Both runs were started by hand, not by the timer. The fix was written before the first run, from the same source list, and deployed after it. An agent made the change. The two mail hosts of kotobase.net that this bot also reads still give no answer."
+   }
+  },
+  "torihiki-maint": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 1,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T21:23:44.658Z",
+     "lastReceiptCid": "bafkreiaggeiokqe5dpr4pgz2ertuijzxav334d6y5ab3diqgnxinjmj2jy"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T19:47:23.395Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 4,
+    "of": 4,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   }
+  },
+  "yabai-intel": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 0,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T18:45:19.999Z",
+     "lastReceiptCid": "bafkreib667tss6ztsxcyd6vmyowetjpclaaag3ohfuzxic3ri2ubw5zifa"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T19:47:23.395Z",
+    "model": "qwen4-35b-a3b",
+    "passed": 4,
+    "of": 4,
+    "evidence": "docs/evidence/bot-evaluation.json"
+   }
+  },
+  "zeta": {
+   "jobs": [
+    {
+     "jobId": "watch",
+     "timerActive": true,
+     "timerRuns": 1,
+     "failedRuns": 0,
+     "lastCompletedAt": "2026-12-24T21:02:05.843Z",
+     "lastReceiptCid": "bafkreia3yg7axtvcgzksbdhxfsxzeuz2enunqjfyeyhydo6yaj6bppwzye"
+    }
+   ],
+   "evaluation": {
+    "at": "2026-12-24T19:47:23.395Z",
     "model": "qwen4-35b-a3b",
     "passed": 4,
     "of": 4,

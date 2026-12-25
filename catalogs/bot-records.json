@@ -33,24 +33,24 @@
      "not-applicable": 0
     },
     "scheduler": {
-     "pass": 6,
-     "partial": 0,
-     "fail": 40,
-     "unmeasured": 193,
+     "pass": 5,
+     "partial": 12,
+     "fail": 38,
+     "unmeasured": 184,
      "not-applicable": 0
     },
     "lastRun": {
-     "pass": 6,
-     "partial": 39,
+     "pass": 17,
+     "partial": 37,
      "fail": 0,
-     "unmeasured": 194,
+     "unmeasured": 185,
      "not-applicable": 0
     },
     "evaluation": {
-     "pass": 5,
+     "pass": 15,
      "partial": 1,
      "fail": 0,
-     "unmeasured": 233,
+     "unmeasured": 223,
      "not-applicable": 0
     },
     "boundApp": {
@@ -64,8 +64,8 @@
      "pass": 0,
      "partial": 0,
      "fail": 0,
-     "unmeasured": 233,
-     "not-applicable": 6
+     "unmeasured": 222,
+     "not-applicable": 17
     }
    },
    "manimani-dot": {
@@ -1214,13 +1214,13 @@
     },
     "scheduler": {
      "status": "pass",
-     "detail": "timer active, at least 3 completed runs per job started by it",
+     "detail": "timer active, at least 5 completed runs per job started by it",
      "evidence": "catalogs/bot-run-observation.json#awai-arb"
     },
     "lastRun": {
      "status": "pass",
-     "detail": "completed 2026-12-24T18:02:41.489Z",
-     "evidence": "bafkreigatwysb5f4ebe3qrr4elmhanbydzgx3x3zxteq5mqndgl5fucdia"
+     "detail": "completed 2026-12-24T21:10:41.569Z",
+     "evidence": "bafkreie3rrwyhnr6tmet6kl3oq2bj46l3ovdlqg2l7ycymtfdzzc5dfsqu"
     },
     "evaluation": {
      "status": "pass",
@@ -5084,13 +5084,13 @@
     },
     "scheduler": {
      "status": "pass",
-     "detail": "timer active, at least 3 completed runs per job started by it",
+     "detail": "timer active, at least 5 completed runs per job started by it",
      "evidence": "catalogs/bot-run-observation.json#fleet-capability-watch"
     },
     "lastRun": {
      "status": "pass",
-     "detail": "completed 2026-12-24T18:09:07.923Z",
-     "evidence": "bafkreicd5m5zkzf7w4ix36lg53vkqrdq3ab2i7g6us5xhm44odivf34jba"
+     "detail": "completed 2026-12-24T21:13:30.845Z",
+     "evidence": "bafkreicdqup6zgtzd3bau4y5xtzseu2btn3jz5c4j243mgj64ylmhpgrz4"
     },
     "evaluation": {
      "status": "partial",
@@ -5845,13 +5845,13 @@
     },
     "scheduler": {
      "status": "pass",
-     "detail": "timer active, at least 4 completed runs per job started by it",
+     "detail": "timer active, at least 5 completed runs per job started by it",
      "evidence": "catalogs/bot-run-observation.json#global-infra-capacity"
     },
     "lastRun": {
      "status": "pass",
-     "detail": "completed 2026-12-24T17:57:08.800Z",
-     "evidence": "bafkreiduuxnn6l5cbylwyrs6a5tvoajo33zzt7jilbmvw66waiophdfuae"
+     "detail": "completed 2026-12-24T18:01:22.171Z",
+     "evidence": "bafkreiebcg4p7rglsswsykqz5sgfiiat4dpgdtlsuj4giyohhnkpu7tzmu"
     },
     "evaluation": {
      "status": "pass",
@@ -6043,28 +6043,31 @@
      "evidence": "profiles/hiraku-michishirube/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "unmeasured",
-     "detail": "publication enables no schedule; no host read"
+     "status": "partial",
+     "detail": "timer active, 1 of 3 runs started by it",
+     "evidence": "catalogs/bot-run-observation.json#hiraku-michishirube"
     },
     "lastRun": {
-     "status": "unmeasured",
-     "detail": "no receipt read"
+     "status": "pass",
+     "detail": "completed 2026-12-24T22:16:08.438Z",
+     "evidence": "bafkreibi62c3doez2yf2xnyyxcfe3khezyiwc25gxazgawlhxsxqoebvr4"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "pass",
+     "detail": "4 of 4 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
-   "score": 100,
-   "coveragePct": 37
+   "score": 91,
+   "coveragePct": 85
   },
   {
    "id": "hiraku-soudan",
@@ -9355,28 +9358,31 @@
      "evidence": "profiles/kotoba-cloud-maint/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "unmeasured",
-     "detail": "publication enables no schedule; no host read"
+     "status": "partial",
+     "detail": "timer active, 1 of 3 runs started by it",
+     "evidence": "catalogs/bot-run-observation.json#kotoba-cloud-maint"
     },
     "lastRun": {
-     "status": "unmeasured",
-     "detail": "no receipt read"
+     "status": "pass",
+     "detail": "completed 2026-12-24T21:38:09.566Z",
+     "evidence": "bafkreibi6pujnciqdi7l32pptvowqbbockvmyvt652anjxt2f7hrygt6s4"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "pass",
+     "detail": "4 of 4 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
-   "score": 100,
-   "coveragePct": 37
+   "score": 91,
+   "coveragePct": 85
   },
   {
    "id": "kotoba-dispatch-followup",
@@ -9925,30 +9931,31 @@
      "evidence": "profiles/kotobalang-maint/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "fail",
-     "detail": "its controller is retired and the bot host has no timer for it",
-     "evidence": "https://linear.app/kotobalabs/issue/JUN-1525"
+     "status": "partial",
+     "detail": "timer active, 1 of 3 runs started by it",
+     "evidence": "catalogs/bot-run-observation.json#kotobalang-maint"
     },
     "lastRun": {
-     "status": "partial",
-     "detail": "last completed 2026-11-20T15:37:23.873Z, older than 7 days",
-     "evidence": "bafkreigs5at5zcrzhdrd3rrzytdqrqp27shinbnpxt3uukdrmqtcwozu2y"
+     "status": "pass",
+     "detail": "completed 2026-12-24T21:35:29.652Z",
+     "evidence": "bafkreidjggi6gspz2mfuehk7vb5vx2lvuqi4jb7443iykrnkvj7etfynqa"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "pass",
+     "detail": "4 of 4 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
-   "score": 70,
-   "coveragePct": 62,
+   "score": 91,
+   "coveragePct": 85,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
     "goalKey": "distributed-foundation",
@@ -10004,28 +10011,31 @@
      "evidence": "profiles/kotobalang-org-maint/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "unmeasured",
-     "detail": "publication enables no schedule; no host read"
+     "status": "partial",
+     "detail": "timer active, 1 of 3 runs started by it",
+     "evidence": "catalogs/bot-run-observation.json#kotobalang-org-maint"
     },
     "lastRun": {
-     "status": "unmeasured",
-     "detail": "no receipt read"
+     "status": "pass",
+     "detail": "completed 2026-12-24T20:17:41.781Z",
+     "evidence": "bafkreihpffbemcaodztn6z2g77l2d6jyuevlurgwzpwz3nqe6gki2r3xtm"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "pass",
+     "detail": "4 of 4 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
-   "score": 100,
-   "coveragePct": 37
+   "score": 91,
+   "coveragePct": 85
   },
   {
    "id": "kotobase",
@@ -10476,13 +10486,13 @@
     },
     "scheduler": {
      "status": "pass",
-     "detail": "timer active, at least 3 completed runs per job started by it",
+     "detail": "timer active, at least 5 completed runs per job started by it",
      "evidence": "catalogs/bot-run-observation.json#kumiai-sources"
     },
     "lastRun": {
      "status": "pass",
-     "detail": "completed 2026-12-24T17:59:07.817Z",
-     "evidence": "bafkreierd5ajkamn5ysqqjy2l6l75hlmp5pozwm6oz7uywrgb4qc2pb534"
+     "detail": "completed 2026-12-24T21:01:01.298Z",
+     "evidence": "bafkreifcmugt3oizc5lbnl46i4jxwuuzmrlvszjemgn64zfl7jrgskl2hq"
     },
     "evaluation": {
      "status": "pass",
@@ -10625,28 +10635,31 @@
      "evidence": "profiles/machi-hub/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "unmeasured",
-     "detail": "publication enables no schedule; no host read"
+     "status": "partial",
+     "detail": "timer active, 0 of 3 runs started by it",
+     "evidence": "catalogs/bot-run-observation.json#machi-hub"
     },
     "lastRun": {
-     "status": "unmeasured",
-     "detail": "no receipt read"
+     "status": "pass",
+     "detail": "completed 2026-12-24T18:44:51.975Z",
+     "evidence": "bafkreigonmzddiq2muy6ouwk326y22zf57ctmim3qqvgphuxduxerqylba"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "pass",
+     "detail": "4 of 4 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
-   "score": 100,
-   "coveragePct": 37
+   "score": 91,
+   "coveragePct": 85
   },
   {
    "id": "mail-relay",
@@ -11060,13 +11073,13 @@
     },
     "scheduler": {
      "status": "pass",
-     "detail": "timer active, at least 3 completed runs per job started by it",
+     "detail": "timer active, at least 4 completed runs per job started by it",
      "evidence": "catalogs/bot-run-observation.json#murakumo-adnetwork"
     },
     "lastRun": {
      "status": "pass",
-     "detail": "completed 2026-12-24T18:11:49.911Z",
-     "evidence": "bafkreifixluh3a4o7evncziyckgobnaot5zurk2wsyrkxuipyneifqeuda"
+     "detail": "completed 2026-12-24T18:44:53.878Z",
+     "evidence": "bafkreieindhwkhytdm2jkuc3q7xxo5xe3dimkowboz7urnwfkok5cqe3qe"
     },
     "evaluation": {
      "status": "pass",
@@ -11317,28 +11330,31 @@
      "evidence": "profiles/oriru/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "unmeasured",
-     "detail": "publication enables no schedule; no host read"
+     "status": "partial",
+     "detail": "timer active, 0 of 3 runs started by it",
+     "evidence": "catalogs/bot-run-observation.json#oriru"
     },
     "lastRun": {
-     "status": "unmeasured",
-     "detail": "no receipt read"
+     "status": "pass",
+     "detail": "completed 2026-12-24T18:45:04.315Z",
+     "evidence": "bafkreidsx5ixnsmair4u4q4p64x66rf5bnwgwsudaijda43l5rhl4636me"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "pass",
+     "detail": "4 of 4 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
-   "score": 100,
-   "coveragePct": 37
+   "score": 91,
+   "coveragePct": 85
   },
   {
    "id": "otent",
@@ -14000,14 +14016,14 @@
      "evidence": "profiles/public-bots-registrar/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "pass",
-     "detail": "timer active, at least 3 completed runs per job started by it",
+     "status": "partial",
+     "detail": "timer active, 1 of 3 runs started by it",
      "evidence": "catalogs/bot-run-observation.json#public-bots-registrar"
     },
     "lastRun": {
      "status": "pass",
-     "detail": "completed 2026-12-24T18:05:44.955Z",
-     "evidence": "bafkreiafbqylehe4pmeciacfpe6ln74evs72yswo2r2fwvup3csvxlvdcm"
+     "detail": "completed 2026-12-24T23:20:32.832Z",
+     "evidence": "bafkreiaomas2aw6wox7xcnprw6gqyjyn2yaw5j6nl75mw6uw4syvqde73e"
     },
     "evaluation": {
      "status": "pass",
@@ -14023,7 +14039,7 @@
      "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
-   "score": 100,
+   "score": 91,
    "coveragePct": 85,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
@@ -14532,28 +14548,31 @@
      "evidence": "profiles/samu/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "unmeasured",
-     "detail": "publication enables no schedule; no host read"
+     "status": "partial",
+     "detail": "timer active, 1 of 3 runs started by it",
+     "evidence": "catalogs/bot-run-observation.json#samu"
     },
     "lastRun": {
-     "status": "unmeasured",
-     "detail": "no receipt read"
+     "status": "pass",
+     "detail": "completed 2026-12-24T21:29:38.586Z",
+     "evidence": "bafkreie5gnqfanr63hmn7jc5aatiq3mzr6eskdisquucwunvyovvslssky"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "pass",
+     "detail": "4 of 4 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
-   "score": 100,
-   "coveragePct": 37
+   "score": 91,
+   "coveragePct": 85
   },
   {
    "id": "sec-audit",
@@ -15259,14 +15278,14 @@
      "evidence": "profiles/tobari/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "fail",
-     "detail": "its controller is retired and the bot host has no timer for it",
-     "evidence": "https://linear.app/kotobalabs/issue/JUN-1525"
+     "status": "partial",
+     "detail": "timer active, 0 of 3 runs started by it",
+     "evidence": "catalogs/bot-run-observation.json#tobari"
     },
     "lastRun": {
-     "status": "partial",
-     "detail": "last completed 2026-11-20T21:20:04.158Z, older than 7 days",
-     "evidence": "bafkreie467xbeqqvonkult4f5v6lcpdo3zi2qhuwqjjoj2rckvpe53n4aq"
+     "status": "pass",
+     "detail": "completed 2026-12-24T23:21:20.506Z",
+     "evidence": "bafkreic2so6e3kdqlsfh6ecfux6tonme6vrby7oc535mgw7dut3aojjjz4"
     },
     "evaluation": {
      "status": "unmeasured",
@@ -15277,12 +15296,12 @@
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
-   "score": 70,
-   "coveragePct": 62,
+   "score": 90,
+   "coveragePct": 71,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
     "goalKey": "bot-work",
@@ -15436,28 +15455,31 @@
      "evidence": "profiles/torihiki-maint/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "unmeasured",
-     "detail": "publication enables no schedule; no host read"
+     "status": "partial",
+     "detail": "timer active, 1 of 3 runs started by it",
+     "evidence": "catalogs/bot-run-observation.json#torihiki-maint"
     },
     "lastRun": {
-     "status": "unmeasured",
-     "detail": "no receipt read"
+     "status": "pass",
+     "detail": "completed 2026-12-24T21:23:44.658Z",
+     "evidence": "bafkreiaggeiokqe5dpr4pgz2ertuijzxav334d6y5ab3diqgnxinjmj2jy"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "pass",
+     "detail": "4 of 4 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
-   "score": 100,
-   "coveragePct": 37
+   "score": 91,
+   "coveragePct": 85
   },
   {
    "id": "torihiki-rank",
@@ -16349,28 +16371,31 @@
      "evidence": "profiles/yabai-intel/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "unmeasured",
-     "detail": "publication enables no schedule; no host read"
+     "status": "partial",
+     "detail": "timer active, 0 of 3 runs started by it",
+     "evidence": "catalogs/bot-run-observation.json#yabai-intel"
     },
     "lastRun": {
-     "status": "unmeasured",
-     "detail": "no receipt read"
+     "status": "pass",
+     "detail": "completed 2026-12-24T18:45:19.999Z",
+     "evidence": "bafkreib667tss6ztsxcyd6vmyowetjpclaaag3ohfuzxic3ri2ubw5zifa"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "pass",
+     "detail": "4 of 4 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
-   "score": 100,
-   "coveragePct": 37
+   "score": 91,
+   "coveragePct": 85
   },
   {
    "id": "yabai-ops",
@@ -16743,28 +16768,31 @@
      "evidence": "profiles/zeta/run/yakuwari.edn"
     },
     "scheduler": {
-     "status": "unmeasured",
-     "detail": "publication enables no schedule; no host read"
+     "status": "partial",
+     "detail": "timer active, 1 of 3 runs started by it",
+     "evidence": "catalogs/bot-run-observation.json#zeta"
     },
     "lastRun": {
-     "status": "unmeasured",
-     "detail": "no receipt read"
+     "status": "pass",
+     "detail": "completed 2026-12-24T21:02:05.843Z",
+     "evidence": "bafkreia3yg7axtvcgzksbdhxfsxzeuz2enunqjfyeyhydo6yaj6bppwzye"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "pass",
+     "detail": "4 of 4 recorded cases on qwen4-35b-a3b",
+     "evidence": "docs/evidence/bot-evaluation.json"
     },
     "boundApp": {
      "status": "unmeasured",
      "detail": "no app binding declared"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "speaks to nobody: it saves proposals on its host"
     }
    },
-   "score": 100,
-   "coveragePct": 37
+   "score": 91,
+   "coveragePct": 85
   },
   {
    "id": "dot-honne-shushu",
