@@ -23,6 +23,16 @@ export const DIMENSIONS = [
 export type Dimension = (typeof DIMENSIONS)[number];
 export const STATUSES = ["pass", "partial", "fail", "unmeasured", "not-applicable"] as const;
 export type Status = (typeof STATUSES)[number];
+/**
+ * Profiles taken out of the registry because their files are not for readers. The reason stays public, the files do
+ * not: each has one `retired-profile` record and no entry in profiles/, so it is not counted as registered.
+ */
+export const WITHDRAWN: Readonly<Record<string, { readonly reason: string; readonly decision: string }>> = {
+  "zap-scanner": {
+    reason: "withdrawn: its pinned files hold personal data and names of internal credential stores, and its source repository is private",
+    decision: "docs/evidence/awai-4687-zap-scanner-files-decision.json",
+  },
+};
 export const KINDS = ["registry-profile", "retired-profile", "manimani-dot"] as const;
 export type Kind = (typeof KINDS)[number];
 /** A run counts as current when it is at most this old at the time of observation. */
@@ -131,6 +141,13 @@ export function sourceFiles(m: PinnedManifest, reach: Reach | undefined): Measur
     : { status: "fail", detail: `source repository ${reach}, and the registry holds no copy`, evidence };
 }
 
+/** The record of a profile that was withdrawn: nothing about it is measured, and the reason is on every line. */
+export function withdrawnRecord(id: string): BotRecord {
+  const { reason, decision } = WITHDRAWN[id]!;
+  const dimensions = Object.fromEntries(DIMENSIONS.map((d) => [d, { status: "not-applicable", detail: reason }])) as Record<Dimension, Measurement>;
+  return { id, kind: "retired-profile", source: decision, dimensions, ...score(dimensions) };
+}
+
 export function lastRun(at: string | undefined, observedAt: string, evidence: string): Measurement {
   if (!at) return { status: "unmeasured", detail: "no receipt read" };
   const days = (Date.parse(observedAt) - Date.parse(at)) / 86_400_000;
@@ -202,6 +219,10 @@ export function validateBotRecords(doc: BotRecords, manifests: readonly PinnedMa
   for (const r of doc.records) {
     if (r.kind === "registry-profile" && !known.has(r.id)) fail(`record of a profile the registry does not hold: ${r.id}`);
     if (r.kind === "retired-profile" && known.has(r.id)) fail(`retired record of a registered profile: ${r.id}`);
+  }
+  for (const id of Object.keys(WITHDRAWN)) {
+    if (known.has(id)) fail(`withdrawn profile is registered again: ${id}`);
+    if (JSON.stringify(byId.get(id)) !== JSON.stringify(withdrawnRecord(id))) fail(`withdrawn profile without its record: ${id}`);
   }
   if (JSON.stringify(summarize(doc.records)) !== JSON.stringify(doc.summary)) fail("summary is not derived from the records");
 }

@@ -18,7 +18,7 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
 import {
-  BOT_RECORDS_SCHEMA, DIMENSIONS, fromManifest, lastRun, score, sourceFiles, summarize, validateBotRecords,
+  BOT_RECORDS_SCHEMA, DIMENSIONS, fromManifest, lastRun, score, sourceFiles, summarize, validateBotRecords, withdrawnRecord, WITHDRAWN,
   type BotRecord, type BotRecords, type Dimension, type GoalRecord, type Measurement, type PinnedManifest, type Reach,
 } from "../ontology/bot-record.mts";
 
@@ -109,6 +109,7 @@ function build(manifests: readonly PinnedManifest[], opt: Record<"goals" | "runs
       { typedProfile: na, sourceFiles: na, authority: na, scheduler: na, lastRun: runMeasure(id), evaluation: na, boundApp: na, disclosure: na },
       goalRecord(goal, runsOf(goal.profile))));
   }
+  records.push(...Object.keys(WITHDRAWN).map(withdrawnRecord));
   const active = new Set((read(opt.timers) as { activates: string }[]).map((t) => t.activates.replace(/\.service$/, "")));
   for (const file of readdirSync(opt.dots, { recursive: true, encoding: "utf8" }).filter((f) => f.endsWith("-dots-receipt.json")).sort()) {
     const doc = read(join(opt.dots, file));

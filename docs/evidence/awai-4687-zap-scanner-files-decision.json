@@ -1,0 +1,202 @@
+{
+  "schema": "design-decision.v1",
+  "scope": "codex:design-decision-scoring",
+  "version": "2026-12-18.1",
+  "decisionId": "awai-4687.zap-scanner-files",
+  "question": "The zap-scanner profile pins a private, archived repository. Keep a copy of its pinned files in the registry, or withdraw the entry?",
+  "handanScope": "codex:AWAI-2864",
+  "criteriaSet": {
+    "id": "design-default",
+    "version": "2026-12-18.2",
+    "source": "codex:design-decision-scoring; owner directive 2026-12-18 (Bot item 1314 follow-up: measure the unknown costs, add a cost criterion, re-decide)",
+    "criteria": [
+      {
+        "id": "verified-goal-throughput",
+        "weight": 4,
+        "meaning": "more independently verified Goal units per week",
+        "source": "JUN-1841 Handan TOC Throughput"
+      },
+      {
+        "id": "reversibility",
+        "weight": 3,
+        "meaning": "easier and verified rollback",
+        "source": "handan-deploy-policy.mts rollback / owner-gates-policy.mts computeConsentScope (KOTOBA-164)"
+      },
+      {
+        "id": "canonical-source-alignment",
+        "weight": 3,
+        "meaning": "keeps one canonical .mts / Ontology SDK source and generated projections",
+        "source": "JUN-1823 / JUN-1841 canonical .mts governance"
+      },
+      {
+        "id": "impact-containment",
+        "weight": 2,
+        "meaning": "smaller impact scope (owned repo before owned org before public)",
+        "source": "owner-gates-policy.mts computeConsentScope (KOTOBA-164)"
+      },
+      {
+        "id": "operational-simplicity",
+        "weight": 1,
+        "meaning": "fewer moving parts and dependencies to operate",
+        "source": "owner-gates-policy.mts evaluateRuntimeDependency (KOTOBA-262)"
+      },
+      {
+        "id": "cost-performance",
+        "weight": 3,
+        "meaning": "lower monthly cost for the same verified work; scored by cost-performance-policy.mts costPerformanceScores from measured / public-listed intervals, and missing (owner decides) while the cost interval is indeterminate",
+        "source": "owner directive 2026-12-18 (Bot item 1314 follow-up); docs/research/cost-performance-1314-addendum-2026-12-18.md"
+      }
+    ],
+    "rationale": "Weight 3 puts cost in the second tier with reversibility and canonical-source alignment and below verified-goal-throughput (4): cost per unit of verified work matters, but cheaper unverified work is no gain (JUN-1841). The weight was fixed before the re-decision was scored; at 4 or more it can flip the 2026-12-18 CI plane decision (see the addendum), and that is recorded rather than hidden.",
+    "validation": "pending: set under the owner directive by the implementing agent, which earns no reward from the CI plane outcome; an independent verifier must confirm the weight against comparable decisions before it counts as an adopted trial weight (JUN-1841); until then it is the canonical default with this note",
+    "supersedes": "design-default@2026-12-18.1"
+  },
+  "options": [
+    {
+      "id": "copy-in-registry",
+      "title": "Keep the five pinned files in the registry (ADR 0016)",
+      "gateClass": "a",
+      "gateRoute": "inside-existing-authority",
+      "requiresOwner": false,
+      "total": 69,
+      "breakdown": [
+        {
+          "criterionId": "verified-goal-throughput",
+          "weight": 4,
+          "score": 4,
+          "weighted": 16,
+          "evidence": [
+            "one profile becomes readable; its only job is switched off and its tool is archived"
+          ]
+        },
+        {
+          "criterionId": "reversibility",
+          "weight": 3,
+          "score": 1,
+          "weighted": 3,
+          "evidence": [
+            "personal data and names of internal credential stores cannot be called back once published"
+          ]
+        },
+        {
+          "criterionId": "canonical-source-alignment",
+          "weight": 3,
+          "score": 4,
+          "weighted": 12,
+          "evidence": [
+            "the file must be kept verbatim (ADR 0016), so the private parts cannot be cut out"
+          ]
+        },
+        {
+          "criterionId": "impact-containment",
+          "weight": 2,
+          "score": 1,
+          "weighted": 2,
+          "evidence": [
+            "its skill file holds a personal address, names of credential stores and internal infrastructure notes"
+          ]
+        },
+        {
+          "criterionId": "operational-simplicity",
+          "weight": 1,
+          "score": 6,
+          "weighted": 6,
+          "evidence": [
+            "same check as the other kept profiles, validate.py"
+          ]
+        },
+        {
+          "criterionId": "cost-performance",
+          "weight": 3,
+          "score": 10,
+          "weighted": 30,
+          "evidence": [
+            "both options add 0 USD per month of paid service"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "withdraw",
+      "title": "Remove the entry and record that it is not for readers, and why",
+      "gateClass": "a",
+      "gateRoute": "inside-existing-authority",
+      "requiresOwner": false,
+      "total": 131,
+      "breakdown": [
+        {
+          "criterionId": "verified-goal-throughput",
+          "weight": 4,
+          "score": 6,
+          "weighted": 24,
+          "evidence": [
+            "the registry no longer lists a profile that nobody can read or run"
+          ]
+        },
+        {
+          "criterionId": "reversibility",
+          "weight": 3,
+          "score": 9,
+          "weighted": 27,
+          "evidence": [
+            "the entry can be added again from the pinned commit"
+          ]
+        },
+        {
+          "criterionId": "canonical-source-alignment",
+          "weight": 3,
+          "score": 8,
+          "weighted": 24,
+          "evidence": [
+            "same route as the retired profiles of AWAI-3561, recorded in catalogs/bot-records.json"
+          ]
+        },
+        {
+          "criterionId": "impact-containment",
+          "weight": 2,
+          "score": 9,
+          "weighted": 18,
+          "evidence": [
+            "publishes nothing"
+          ]
+        },
+        {
+          "criterionId": "operational-simplicity",
+          "weight": 1,
+          "score": 8,
+          "weighted": 8,
+          "evidence": [
+            "one entry less"
+          ]
+        },
+        {
+          "criterionId": "cost-performance",
+          "weight": 3,
+          "score": 10,
+          "weighted": 30,
+          "evidence": [
+            "both options add 0 USD per month of paid service"
+          ]
+        }
+      ]
+    }
+  ],
+  "ranking": [
+    "withdraw",
+    "copy-in-registry"
+  ],
+  "winner": "withdraw",
+  "outcome": "agent-executes",
+  "ownerReason": null,
+  "requiresOwner": false,
+  "autoExecute": true,
+  "ownerAsk": null,
+  "reasons": [
+    "winner 'withdraw' total 131 is unique; its gate route is inside-existing-authority (requiresOwner: false)"
+  ],
+  "inputsDigest": "d51b1e7bf8922820cfdd89c34d1728d6168ee8cc06075e7f2597c1250c996c86",
+  "evaluatedAt": "2026-12-25T03:02:27.904Z",
+  "authority": "assessment-only",
+  "proposalOnly": true,
+  "grantsAuthority": false
+}

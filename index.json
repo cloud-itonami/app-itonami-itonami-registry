@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
-  "generated": "2026-12-24T21:04:28.378958Z",
-  "count": 1364,
+  "generated": "2026-12-25T03:02:53.384318Z",
+  "count": 1363,
   "entries": [
     {
       "id": "abaki",
@@ -24259,7 +24259,7 @@
         "itonami": "*"
       },
       "path": "profiles/itonami-isco-1",
-      "checksum": "sha256:3e6cf783274504740d25adede1803b2c1470669e3c8b8d8de0ca5f494ca0cfe3",
+      "checksum": "sha256:6a085be9010be03d460a8368762e16c6e26f7be1b78502cb097d011ab5c9df01",
       "profileChecksum": "sha256-tree:f2dfc81eede34e9914180cd8dced2b42c08a0e9a95d6ad9a7106a9dd3f7f73f5"
     },
     {
@@ -24275,7 +24275,7 @@
         "itonami": "*"
       },
       "path": "profiles/itonami-isco-2",
-      "checksum": "sha256:24e668b0a94ec2044ff47741c3193cc1f1f7bcd95a8c5fc7a8cbe1f61b9d931d",
+      "checksum": "sha256:159d3d9a9ddbd310b088266c5a3a5b25ef163eefd41499bc61042ae98bce1d68",
       "profileChecksum": "sha256-tree:569e41e68b809593bf5d848c37685d6522676a683689dde85d966301af6ff678"
     },
     {
@@ -24291,7 +24291,7 @@
         "itonami": "*"
       },
       "path": "profiles/itonami-isco-3",
-      "checksum": "sha256:cea6ed3325806770cb21b70fd477f9d51bfa88c58483dd5c645818a799cfecd3",
+      "checksum": "sha256:094a3604bafacce3ed2ff8c2c379b432bcfe10300883de93a3f99894677143bc",
       "profileChecksum": "sha256-tree:c9ac4466a814ad794807d2a73454dc849af4b9c039eb7b408d4e8cadc233041e"
     },
     {
@@ -24307,7 +24307,7 @@
         "itonami": "*"
       },
       "path": "profiles/itonami-isco-5",
-      "checksum": "sha256:58d4dad85cb02487a7c4a9048a6e078b3bfeaae547382f0252f754f5982ccdb8",
+      "checksum": "sha256:095c4ba9291040e20dba3c26a981dbdb70b36b1471a4deda03fc3a016d963ad6",
       "profileChecksum": "sha256-tree:a76672504498612ffa270f91b7164241566f67117a679e1cd78a594cffaa81ae"
     },
     {
@@ -24323,7 +24323,7 @@
         "itonami": "*"
       },
       "path": "profiles/itonami-isco-6",
-      "checksum": "sha256:48ada04f000ec8298eb46d2796621479e014496c296c482b179ad55ea9c3e1ec",
+      "checksum": "sha256:1e8ee74bc9386c038438c384be852b670106f1253b97e198c1a1ed0782c43e43",
       "profileChecksum": "sha256-tree:971b4889173cb485174be17bb08807a66ab179ea8c8e1b166d7544e46d7350c2"
     },
     {
@@ -24339,7 +24339,7 @@
         "itonami": "*"
       },
       "path": "profiles/itonami-isco-7",
-      "checksum": "sha256:24a97fb475c2835dcd0c779bbb2d7047ea13687614cb3a65544bd63ba4128669",
+      "checksum": "sha256:8c3f5d2a0cb95037578f118d3fce0368cc82b91e10a9e19bc97557049b506ca8",
       "profileChecksum": "sha256-tree:d7a1babc27a3b2d6eb74c70b08bef87a5d546f917ff7f280ece8f984ca1dffe8"
     },
     {
@@ -24355,7 +24355,7 @@
         "itonami": "*"
       },
       "path": "profiles/itonami-isco-8",
-      "checksum": "sha256:8743cfe9dc464781dbcdaaab6a6a81b129c4a4f1f9b834d0de6b838d6a69e849",
+      "checksum": "sha256:0e72f64c301c0218e01719221b6e86536311c81ecb60c7dc32e517cb00653d84",
       "profileChecksum": "sha256-tree:91c01c6b3b36e1c045d228389a50247727ce9f8bb71579f74f7954fe548ad4e5"
     },
     {
@@ -24371,7 +24371,7 @@
         "itonami": "*"
       },
       "path": "profiles/itonami-isco-9",
-      "checksum": "sha256:08175370115b9222b1691df1adf5a8485ab2f38548d0a7297225bfda5f8f71c3",
+      "checksum": "sha256:04d7d2aeb258e210dd57600a7c6c23b99c32d39837f1b88874e9bc4add5af51a",
       "profileChecksum": "sha256-tree:5b1bfe38b8bc93cc028ba78a4badf36574aa95163950aea3ed4a0127374f9e4a"
     },
     {
@@ -26789,22 +26789,6 @@
       "path": "profiles/yataverse-storage-research",
       "checksum": "sha256:5cc73c50bff1beb2f454d0126f29d653baf906b9dd6d3df0f1363b9b766bfdc1",
       "profileChecksum": "sha256-tree:176cbdd718d6b3fe89c62282f8ec5b98468ea095642e9fee6facff9ed00ed0bb"
-    },
-    {
-      "id": "zap-scanner",
-      "type": "profile",
-      "name": "zap-scanner",
-      "version": "0.1.0",
-      "description": "Agent workspace locations — <!-- managed-agent-workspace-locations -->",
-      "author": "kotoba-lang",
-      "source": "https://github.com/kotoba-lang/zap-proxy/tree/aa8a3d0243e8275694321c12cb45c2f9c5d24682",
-      "compatibility": {
-        "hermes": "*",
-        "itonami": "*"
-      },
-      "path": "profiles/zap-scanner",
-      "checksum": "sha256:0d038f7be2d4964f1220e55291047d63629f71b50c7745e78d64754593651a60",
-      "profileChecksum": "sha256-tree:1a89abfdb671b6707fb285a012fb6059ccf40725ea288c64ca311a0defa3a605"
     },
     {
       "id": "zeta",

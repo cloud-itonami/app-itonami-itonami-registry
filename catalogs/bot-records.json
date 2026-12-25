@@ -5,29 +5,29 @@
  "decision": "docs/evidence/awai-4687-bot-goal-tracking-decision.json",
  "summary": {
   "bots": {
-   "registry-profile": 239,
-   "retired-profile": 21,
+   "registry-profile": 238,
+   "retired-profile": 22,
    "manimani-dot": 51
   },
   "byDimension": {
    "registry-profile": {
     "typedProfile": {
      "pass": 53,
-     "partial": 186,
+     "partial": 185,
      "fail": 0,
      "unmeasured": 0,
      "not-applicable": 0
     },
     "sourceFiles": {
-     "pass": 230,
+     "pass": 238,
      "partial": 0,
-     "fail": 9,
+     "fail": 0,
      "unmeasured": 0,
      "not-applicable": 0
     },
     "authority": {
      "pass": 28,
-     "partial": 211,
+     "partial": 210,
      "fail": 0,
      "unmeasured": 0,
      "not-applicable": 0
@@ -36,35 +36,35 @@
      "pass": 5,
      "partial": 12,
      "fail": 38,
-     "unmeasured": 184,
+     "unmeasured": 183,
      "not-applicable": 0
     },
     "lastRun": {
      "pass": 17,
      "partial": 37,
      "fail": 0,
-     "unmeasured": 185,
+     "unmeasured": 184,
      "not-applicable": 0
     },
     "evaluation": {
      "pass": 15,
      "partial": 1,
      "fail": 0,
-     "unmeasured": 223,
+     "unmeasured": 222,
      "not-applicable": 0
     },
     "boundApp": {
      "pass": 0,
      "partial": 0,
      "fail": 0,
-     "unmeasured": 239,
+     "unmeasured": 238,
      "not-applicable": 0
     },
     "disclosure": {
      "pass": 0,
      "partial": 0,
      "fail": 0,
-     "unmeasured": 222,
+     "unmeasured": 221,
      "not-applicable": 17
     }
    },
@@ -130,7 +130,7 @@
   "purposes": {
    "run": 19,
    "merged": 15,
-   "definition-only": 205
+   "definition-only": 204
   },
   "goals": {
    "total": 63,
@@ -6729,9 +6729,9 @@
      "evidence": "profiles/itonami-isco-1/manifest.json"
     },
     "sourceFiles": {
-     "status": "fail",
-     "detail": "source repository private, and the registry holds no copy",
-     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/itonami-isco-1/substance"
     },
     "authority": {
      "status": "partial",
@@ -6759,7 +6759,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 33,
+   "score": 66,
    "coveragePct": 37
   },
   {
@@ -6778,9 +6778,9 @@
      "evidence": "profiles/itonami-isco-2/manifest.json"
     },
     "sourceFiles": {
-     "status": "fail",
-     "detail": "source repository private, and the registry holds no copy",
-     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/itonami-isco-2/substance"
     },
     "authority": {
      "status": "partial",
@@ -6808,7 +6808,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 33,
+   "score": 66,
    "coveragePct": 37
   },
   {
@@ -6827,9 +6827,9 @@
      "evidence": "profiles/itonami-isco-3/manifest.json"
     },
     "sourceFiles": {
-     "status": "fail",
-     "detail": "source repository private, and the registry holds no copy",
-     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/itonami-isco-3/substance"
     },
     "authority": {
      "status": "partial",
@@ -6857,7 +6857,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 33,
+   "score": 66,
    "coveragePct": 37
   },
   {
@@ -6876,9 +6876,9 @@
      "evidence": "profiles/itonami-isco-5/manifest.json"
     },
     "sourceFiles": {
-     "status": "fail",
-     "detail": "source repository private, and the registry holds no copy",
-     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/itonami-isco-5/substance"
     },
     "authority": {
      "status": "partial",
@@ -6906,7 +6906,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 33,
+   "score": 66,
    "coveragePct": 37
   },
   {
@@ -6925,9 +6925,9 @@
      "evidence": "profiles/itonami-isco-6/manifest.json"
     },
     "sourceFiles": {
-     "status": "fail",
-     "detail": "source repository private, and the registry holds no copy",
-     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/itonami-isco-6/substance"
     },
     "authority": {
      "status": "partial",
@@ -6955,7 +6955,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 33,
+   "score": 66,
    "coveragePct": 37
   },
   {
@@ -6974,9 +6974,9 @@
      "evidence": "profiles/itonami-isco-7/manifest.json"
     },
     "sourceFiles": {
-     "status": "fail",
-     "detail": "source repository private, and the registry holds no copy",
-     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/itonami-isco-7/substance"
     },
     "authority": {
      "status": "partial",
@@ -7004,7 +7004,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 33,
+   "score": 66,
    "coveragePct": 37
   },
   {
@@ -7023,9 +7023,9 @@
      "evidence": "profiles/itonami-isco-8/manifest.json"
     },
     "sourceFiles": {
-     "status": "fail",
-     "detail": "source repository private, and the registry holds no copy",
-     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/itonami-isco-8/substance"
     },
     "authority": {
      "status": "partial",
@@ -7053,7 +7053,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 33,
+   "score": 66,
    "coveragePct": 37
   },
   {
@@ -7072,9 +7072,9 @@
      "evidence": "profiles/itonami-isco-9/manifest.json"
     },
     "sourceFiles": {
-     "status": "fail",
-     "detail": "source repository private, and the registry holds no copy",
-     "evidence": "https://github.com/cloud-itonami/app-itonami-isco"
+     "status": "pass",
+     "detail": "kept in the registry, digests checked by validate.py",
+     "evidence": "profiles/itonami-isco-9/substance"
     },
     "authority": {
      "status": "partial",
@@ -7102,7 +7102,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 33,
+   "score": 66,
    "coveragePct": 37
   },
   {
@@ -16695,52 +16695,44 @@
   },
   {
    "id": "zap-scanner",
-   "kind": "registry-profile",
-   "source": "profiles/zap-scanner",
-   "purpose": {
-    "kind": "definition-only",
-    "reason": "job-off",
-    "evidence": "cron/jobs.json: 1 of 1 jobs disabled"
-   },
+   "kind": "retired-profile",
+   "source": "docs/evidence/awai-4687-zap-scanner-files-decision.json",
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn",
-     "evidence": "profiles/zap-scanner/manifest.json"
+     "status": "not-applicable",
+     "detail": "withdrawn: its pinned files hold personal data and names of internal credential stores, and its source repository is private"
     },
     "sourceFiles": {
-     "status": "fail",
-     "detail": "source repository private, and the registry holds no copy",
-     "evidence": "https://github.com/kotoba-lang/zap-proxy"
+     "status": "not-applicable",
+     "detail": "withdrawn: its pinned files hold personal data and names of internal credential stores, and its source repository is private"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn",
-     "evidence": "profiles/zap-scanner/itonami.json"
+     "status": "not-applicable",
+     "detail": "withdrawn: its pinned files hold personal data and names of internal credential stores, and its source repository is private"
     },
     "scheduler": {
-     "status": "unmeasured",
-     "detail": "publication enables no schedule; no host read"
+     "status": "not-applicable",
+     "detail": "withdrawn: its pinned files hold personal data and names of internal credential stores, and its source repository is private"
     },
     "lastRun": {
-     "status": "unmeasured",
-     "detail": "no receipt read"
+     "status": "not-applicable",
+     "detail": "withdrawn: its pinned files hold personal data and names of internal credential stores, and its source repository is private"
     },
     "evaluation": {
-     "status": "unmeasured",
-     "detail": "no evaluation result read"
+     "status": "not-applicable",
+     "detail": "withdrawn: its pinned files hold personal data and names of internal credential stores, and its source repository is private"
     },
     "boundApp": {
-     "status": "unmeasured",
-     "detail": "no app binding declared"
+     "status": "not-applicable",
+     "detail": "withdrawn: its pinned files hold personal data and names of internal credential stores, and its source repository is private"
     },
     "disclosure": {
-     "status": "unmeasured",
-     "detail": "no public account known"
+     "status": "not-applicable",
+     "detail": "withdrawn: its pinned files hold personal data and names of internal credential stores, and its source repository is private"
     }
    },
-   "score": 33,
-   "coveragePct": 37
+   "score": "unmeasured",
+   "coveragePct": 0
   },
   {
    "id": "zeta",
