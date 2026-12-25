@@ -87,6 +87,10 @@ export const DEFERRAL = {
       glob: "profiles/*/run/*.edn",
       reason: "written from ontology/bot-purpose.mts; scripts/bot-purpose.mts --check compares every byte with that typed source (ADR 0022)",
     },
+    {
+      glob: "profiles/*/role/*.edn",
+      reason: "written from ontology/bot-role.mts; scripts/bot-role.mts --check compares every byte with that typed source (ADR 0025)",
+    },
   ],
 } as const;
 
