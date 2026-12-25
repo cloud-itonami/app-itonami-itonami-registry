@@ -1,0 +1,23 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "amu-claim",
+ "derivedFrom": "sha256-tree:e486e2451beca39fc9f8f837990bf614e59dee4166b01ef495fe9765c4fdcf71",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: k, in order, from the plan at ~/github/com-junkawasaki/.hermes/plans"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "7808774122648aa6164dddf2eb5189fbd783f9d82e103885b67460b70d956f7f",
+  "quote": "amu speed-claim chain: 測定を静かな fleet ノードに置き、host gate を通し、qualified な主張を着地させる。20min cron"
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "3 0-23/8 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

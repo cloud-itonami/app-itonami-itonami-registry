@@ -1,0 +1,35 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami-ad-operator",
+ "derivedFrom": "sha256-tree:acdf22a3cf93bfe7652507076aaf6618e47ab308b9aa8bce45998d54bc8ff168",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "84719ee6bac82797a880d8d3c3ef381372c8020a92ccb0ba204135c31428b05c",
+  "quote": "広告運用代行 — aozora.app の PR 掲載、反応実測、メールでの掲載交渉、暗号化 campaign 記録"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "282cf0f1a849b253e4e08766afd3e39bc9d28fe24a3e37396fa142e156bd750c",
+   "quote": "扱いにはしない。推論は Murakumo のみ。顧客・Bot ごとに独立したメール箱、送信元、"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "282cf0f1a849b253e4e08766afd3e39bc9d28fe24a3e37396fa142e156bd750c",
+   "quote": "署名鍵・メール認証情報・aozora の credential を要求したり閲覧したりしない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "282cf0f1a849b253e4e08766afd3e39bc9d28fe24a3e37396fa142e156bd750c",
+   "quote": "タイムアウトは送信結果不明として扱い、自動再送しない。送信受付、配送、返信、"
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": []
+}

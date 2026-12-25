@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "yataverse-sd",
+ "derivedFrom": "sha256-tree:9860281a54007d8f971d0feae32758930f1c2276a063c7c426a7175be7d97f86",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "scripts/yata_sd_tick.py: pend-only ledger. Never edits repo files: the repo ledger/report"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "7912c8b3d5db10fb8de1357552f1e6389491884c22f18cb91c353075fba71274",
+  "quote": "yataverse-sd: system-dynamics observation loop bot for wiki.yataverse.com. Runs one kotoba-lang/loop-system-dynamics cycle per tick (leverage ranking + XMILE stock-flow), appends evidence to profile ledger, proposes 1 finding. Propose-only."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "74373501a81cc5e54178fe865b1e517e4aedc50522935e437333f97449231399",
+   "quote": "- **propose-only。publish 権限・governor 迂回 token を持たない。**"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "74373501a81cc5e54178fe865b1e517e4aedc50522935e437333f97449231399",
+   "quote": "- **append-only 台帳を手で編集しない** (`~/.hermes/profiles/yataverse-sd/workspace/yata-sd-ledger.jsonl`)。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "74373501a81cc5e54178fe865b1e517e4aedc50522935e437333f97449231399",
+   "quote": "- cron は unattended で走る: 承認 prompt を出す操作をしない。"
+  }
+ ],
+ "sourceSchedules": [
+  "3 7 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

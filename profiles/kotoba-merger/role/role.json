@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kotoba-merger",
+ "derivedFrom": "sha256-tree:fb5f2905d4c3c0b4fb3bad02ff982be9c49cf2d1e768ce2e13a85294448dcbd3",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: etzhayyim, com-junkawasaki の全 repo。 【入力】run の冒頭に scripts/pr_que"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "cb0352d3c130c70b293254de63783f4ce949ec98acffd79af1191b4cb78c1a3f",
+  "quote": "com-junkawasaki fleet の org 横断 PR 審査 bot。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "cb0352d3c130c70b293254de63783f4ce949ec98acffd79af1191b4cb78c1a3f",
+   "quote": "- 自分が出した PR は審査対象外 (自己承認禁止)。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "cb0352d3c130c70b293254de63783f4ce949ec98acffd79af1191b4cb78c1a3f",
+   "quote": "/ AGENTS.md 参照) を実際に実行。赤なら merge しない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "cb0352d3c130c70b293254de63783f4ce949ec98acffd79af1191b4cb78c1a3f",
+   "quote": "- 実行できない環境 (secrets 依存 gate 等) は「未検証」と正直に記録し、"
+  }
+ ],
+ "sourceSchedules": [
+  "11 3-23/4 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

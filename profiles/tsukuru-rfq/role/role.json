@@ -1,0 +1,30 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "tsukuru-rfq",
+ "derivedFrom": "sha256-tree:7db2aeeff60c625655b1220c290c03aa0f8b3acdcca2b6a70b6182c82ad3ae8e",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "83a648575f4a6b15a879730e7a943f5076854837ab7d89674810204a564dade9",
+  "quote": "tsukuru 運営 fleet: 商品設計 sim/審査/RFQ 進行"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "d8758a9aaf7e6ab65ef382e69aeff1d99649455c87b499158a223544de836084",
+   "quote": "**自動発注はしない。人の承認待ちで必ず止まる。**"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "d8758a9aaf7e6ab65ef382e69aeff1d99649455c87b499158a223544de836084",
+   "quote": "1. **発注・支払・escrow 操作は一切しない。** production_order の XRPC create は"
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": []
+}

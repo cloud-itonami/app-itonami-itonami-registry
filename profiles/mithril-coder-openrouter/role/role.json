@@ -1,0 +1,17 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "mithril-coder-openrouter",
+ "derivedFrom": "sha256-tree:a3b01874486ef3661f1657416b189679d2448a8b05d6aed746b20adf6b3d095c",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "objective",
+  "limits"
+ ]
+}

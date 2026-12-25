@@ -1,0 +1,24 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "fleet-model-watch",
+ "derivedFrom": "sha256-tree:4ac06b4b4278c9e02788ff31fefb6fc50cd17c7b4c9ee9ad6983dea8d746e6ed",
+ "purpose": {
+  "kind": "merged",
+  "reason": "same-job",
+  "evidence": "both watch which models api.murakumo.cloud serves",
+  "into": "fleet-capability-watch"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "fccf670c104e20e90d88afc87cfbc51cae92c7c7e2163836ea756600f52d9234",
+  "quote": "Fleet model-assignment health monitor. Measures per-model ok-rate and burn from scheduler logs, flags fault signatures (402/429/resolve-fail/dead-fallback) and streak growth. Tier map: skill fleet-model-tier-assignment."
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "1 * * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

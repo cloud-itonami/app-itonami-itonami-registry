@@ -1,0 +1,23 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kotoba-pure-s",
+ "derivedFrom": "sha256-tree:d5ce6bf643cfa82a20bf92ada8489474a4122ece11aed9d1709ad9e03297c199",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-old-host",
+  "evidence": "cron/jobs.json: script pure_s_parity_gate.sh is not pinned"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "4222842ec2903b6f8261da77bfae626dee35b185d978272f7ef43fe53b78d2e5",
+  "quote": "Kotoba Lisp pure S-expression core (.kotoba) and Clojure-shaped desugared surface (.cljk) verification and architecture bot"
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "20 6 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

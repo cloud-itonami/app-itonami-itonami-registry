@@ -1,0 +1,27 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kotoba-vm-evm",
+ "derivedFrom": "sha256-tree:9066042f5f3097e40a9254b8d4ec0b2a6a05e74a175c94d6a31be4d15ca391a9",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: evidence.py (workdir: ~/.gftd/worktrees/kotoba-vm-evm) を python3 で実行"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "4f63303a3d9b29e4fab6ee5901cc2512c75b1979325219bbd289c9207cd678ac",
+  "quote": "kotoba-vm リポジトリの EVM/FEVM 互換レイヤ実装 bot (FIP-0054/0055 準拠)。"
+ },
+ "limits": [
+  {
+   "file": "cron/jobs.json",
+   "sha256": "ddb9cd21585e2caf691c4839ee4576f9dba1f6730b20fb915564aaf587175ed3",
+   "quote": "- 1 run = 1 PR。マージはしない (人間/マージ bot が行う)。"
+  }
+ ],
+ "sourceSchedules": [
+  "17 21 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

@@ -1,0 +1,27 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "rule-kaizen",
+ "derivedFrom": "sha256-tree:826499bacde4c5872d9d3a0b0797a951d7e1ae1ea1891cdc2aa92d0b59021da4",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-old-host",
+  "evidence": "cron/jobs.json: md の「1 tick の仕事」に従う。まず bash ~/.hermes/profiles/rule-kaizen/scripts/"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "24bdb3319fdf167f4d151b6cbff9dbda1bb560a6e5ef41278fd7d3a774432d25",
+  "quote": "rule-kaizen bot: standing な言い方が実装スナップショットを言語にしていないか測り、1 反復 1 finding で直す (ADR-2608261200), 3h cron"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "d079d1c1f51311ebbd62ace53631d92232f587e24d870d25dc3623250417f11a",
+   "quote": "正本 ADR-2608261200 の運用形）。それ以外の path への push はしない。"
+  }
+ ],
+ "sourceSchedules": [
+  "every 1440m"
+ ],
+ "pinned": [],
+ "missing": []
+}

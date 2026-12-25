@@ -1,0 +1,38 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "fleet-kaizen",
+ "derivedFrom": "sha256-tree:d65a53951cbcb8d2bbe05c08fa141f340695e5cf38b59234eac4a327323a3ad7",
+ "purpose": {
+  "kind": "merged",
+  "reason": "same-job",
+  "evidence": "finds bots whose scheduled runs fail",
+  "into": "service:itonami-bot-supervisor"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "17a9f6a29a8e153c043dda1fe3f1980e613eaa6ef9ac9a71aaefd78582436f92",
+  "quote": "全 Hermes fleet (約 170 profile / 156 cron job) の**実測ログだけ**を材料に、 品質・安定性・性能を測定し、1 iteration = 1 finding の提案に加え、有界・可逆の自動隔離(pause)を実行する bot。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "17a9f6a29a8e153c043dda1fe3f1980e613eaa6ef9ac9a71aaefd78582436f92",
+   "quote": "復旧は jobs.json の enabled を戻す(または bak を戻す)。delete / schedule・model・provider 変更は今も禁止(fleet-watchdog のみ)。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "17a9f6a29a8e153c043dda1fe3f1980e613eaa6ef9ac9a71aaefd78582436f92",
+   "quote": "- append-only 台帳を手で編集しない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "17a9f6a29a8e153c043dda1fe3f1980e613eaa6ef9ac9a71aaefd78582436f92",
+   "quote": "- job の schedule/model/provider は変更しない・job を delete しない(pause のみ許可、fleet-watchdog だけが修復する)。"
+  }
+ ],
+ "sourceSchedules": [
+  "23 10 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

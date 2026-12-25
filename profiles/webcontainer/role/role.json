@@ -1,0 +1,29 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "webcontainer",
+ "derivedFrom": "sha256-tree:4055fd9562544c69d7196bd6be1255984c71e1257f410c8f2de26d902d1700a6",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: — unknown は unknown と書く。 最初に ~/github/kotoba-lang/capability-llm-in"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "783a9e3460becc7bec7acb1e9a5b6020df643b1aa737537ffe589e3bdfdab3ed",
+  "quote": "browser-resident container runtime を kotoba stack (kototama base) で設計実装する bot — unixfs/IPLD/IPNI/graphsync + OPFS + kotobase durable plane"
+ },
+ "limits": [
+  {
+   "file": "cron/jobs.json",
+   "sha256": "e1a792d5eac9fc0ab731fab4186ac4bacc79d8b58583c0dadd6cd0d8d5151769",
+   "quote": "west 同期タスク。捏造ゼロ。cd ~/github/com-junkawasaki/root して git fetch origin && git merge --ff-only origin/main を実行する。FF 不可(diverged)なら何も書き換えず「diverged: <現状の ahead/behind>」とだけ報告して終了する(rebase も force-push もしない)。FF できたら、manifest/west.yml の pin と関係する project だけを west update --fetch smart <name> で同期し、sync 結果と main との乖離(ahead/behind)を報告する。west.yml は手で編集しない。"
+  }
+ ],
+ "sourceSchedules": [
+  "23 19 * * *",
+  "41 23 * * *",
+  "53 20 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

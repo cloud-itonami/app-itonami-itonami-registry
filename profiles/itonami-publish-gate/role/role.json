@@ -1,0 +1,25 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami-publish-gate",
+ "derivedFrom": "sha256-tree:9f93311a01f30443c0a457380a6847b17f7f6b34774a4750891de453d185307f",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "14fd1a2182990972b56b5c3a4c723845eef1816b1e29cb61a429a4b3c1c1e57f",
+  "quote": "itonami.cloud の publish 判断 gate bot"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "bd5308131f1c16785d6a765db55b0206b7a2f91fc6e2a04355090d32eec6ce7a",
+   "quote": "- append-only 台帳を手で編集しない"
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": []
+}

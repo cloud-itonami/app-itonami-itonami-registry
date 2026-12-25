@@ -1,0 +1,21 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "mishima-fast",
+ "derivedFrom": "sha256-tree:6509c566ce5e0b2957aa59fb967e0a09257ff7aa29a80f3b8c45a9c41e64c522",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "6d6372bca06e0bc93610715977d45717449437e24c8c1c0d648ae0b1a8e03762",
+  "quote": "Low-overhead Mishima profile for short interactive primary-only turns; project rules and tools are opt-in."
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

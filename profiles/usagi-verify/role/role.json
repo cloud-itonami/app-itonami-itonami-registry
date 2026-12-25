@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "usagi-verify",
+ "derivedFrom": "sha256-tree:d2665e0106e148440d8a67b8d12d2a17692baa5c5294fc925cd9382acfdc819d",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-credential",
+  "evidence": "scripts/ao_review_probe.hy: .hermes/profiles/usagi-verify/.env\")) (when ((. os.path exists)"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "c5acf783e1d973d5c742348ebe8bcdf2223c176c8ae85815dcf5840862fed5b0",
+  "quote": "ao review-path verify: measures the ao/usagi and ao/kame review branches live (2h cron)"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "5b1c180a26a7c436b2ed5361d590ad3877642fbd15c3f67d57c85d7db6ffcde4",
+   "quote": "- Ledger: `~/.hermes/profiles/usagi-verify/workspace/ao-review-ledger.jsonl` — append-only, never edit."
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "5b1c180a26a7c436b2ed5361d590ad3877642fbd15c3f67d57c85d7db6ffcde4",
+   "quote": "- propose-only: never edit cloud-murakumo-api, never deploy, never"
+  }
+ ],
+ "sourceSchedules": [
+  "23 */2 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

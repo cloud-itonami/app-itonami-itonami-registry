@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "torihiki-bench",
+ "derivedFrom": "sha256-tree:e9b1c7ed83c56f151e49bf778e03f523e346f6f372f7685cf65de5902ee2eb41",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: ilder role from SOUL.md. Run `clojure -M:test` and optionally `cloj"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "579c2c24f8e7c13efebcdd11040eccaff5de400650f5adcc2e15762058bc3040",
+  "quote": "torihiki bounded builder: implementation, reproducible tests, and benchmarks; no merge or deploy"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "9e463e7793bdc5aab42a2f127dac2fe9f02cfef9559d42e639507388383baed1",
+   "quote": "Do not merge, deploy, use signing keys, place orders, or move collateral. If the"
+  },
+  {
+   "file": "profile.yaml",
+   "sha256": "579c2c24f8e7c13efebcdd11040eccaff5de400650f5adcc2e15762058bc3040",
+   "quote": "torihiki bounded builder: implementation, reproducible tests, and benchmarks; no merge or deploy"
+  }
+ ],
+ "sourceSchedules": [
+  "14 0-23/6 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

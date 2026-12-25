@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "murakumo-tok",
+ "derivedFrom": "sha256-tree:bf9655d94603d8c50a523d073eb8201910d6a8f4292340fcaebe06d980cbcce9",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-old-host",
+  "evidence": "scripts/amu_perf_read.py: s (no LLM, no inference): ~/.hermes/profiles/amu-bench/cron/execu"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "5c093f7d02b19f678d29763a4465d85ce4a707c470784b80b540c6d25d76a5b8",
+  "quote": "murakumo fleet の推論性能（tok/s）を **複数面（amu compiler, murakumo infer, num, torch, gguf ring, 画像/動画生成）** から継続実測し、1 iteration = 1 finding で劣化・回帰・最適化余地を提案する bot。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "5c093f7d02b19f678d29763a4465d85ce4a707c470784b80b540c6d25d76a5b8",
+   "quote": "4. **act** — propose まで。job の edit/kill、murakumo 側の再設定はしない"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "5c093f7d02b19f678d29763a4465d85ce4a707c470784b80b540c6d25d76a5b8",
+   "quote": "- append-only 台帳を手で編集しない。"
+  }
+ ],
+ "sourceSchedules": [
+  "0 15 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

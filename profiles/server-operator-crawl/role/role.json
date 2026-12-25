@@ -1,0 +1,27 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "server-operator-crawl",
+ "derivedFrom": "sha256-tree:cf81bc5cc93340b3aff8624f2fdca2f286c5e344038b84dce582ce77e3881454",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: l bot for wiki.yataverse.com (repo: network-awai/app-hyakka). E"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "98639c54bd02eef23c517ce49d7bce5dfb8022a367a28fe5fa4d899c96938239",
+  "quote": "wiki.yataverse.com (repo: network-awai/app-hyakka) に全世界のサーバー運営会社 (hosting / datacenter / ISP / cloud operator) の first-party source を収集して 記録する bot。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "98639c54bd02eef23c517ce49d7bce5dfb8022a367a28fe5fa4d899c96938239",
+   "quote": "- main 直 push / force-push / 既存 source entry の編集は禁止。1 run = 1 PR。"
+  }
+ ],
+ "sourceSchedules": [
+  "5 19 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

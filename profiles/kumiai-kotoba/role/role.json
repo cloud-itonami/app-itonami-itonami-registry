@@ -1,0 +1,20 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kumiai-kotoba",
+ "derivedFrom": "sha256-tree:3423b661f28099ac0c965703000fcb780d32e7fea272d4f6d9dbef53caa7cbae",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "scripts/kotoba_migration_tick.py: acceptance.cljs` in the child repo — build AND accep"
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "0 */12 * * *",
+  "15 16 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "objective",
+  "limits"
+ ]
+}

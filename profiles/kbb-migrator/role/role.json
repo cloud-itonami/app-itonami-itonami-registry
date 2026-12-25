@@ -1,0 +1,23 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kbb-migrator",
+ "derivedFrom": "sha256-tree:ad923ce0d1939dd5d0a06d981ebfaf95ebc8fbc0f979dcd72fc1662e2f81e982",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: kbb-migrator: skill kbb-migrator"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "2e1b54317227e6c9a695c37d5c2f2c8cb66f391a550091b4677ebb2f037cebe9",
+  "quote": "kbb-migrator — nbb → kbb 移行 bot。"
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "26 5 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

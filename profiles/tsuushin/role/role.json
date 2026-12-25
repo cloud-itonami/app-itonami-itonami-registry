@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "tsuushin",
+ "derivedFrom": "sha256-tree:f54edba86c1443274634f4e65e7db83ef1a2f166690c0b6f8a46f14aa5875e8d",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: -> evaluate -> decide -> act(propose/PR) -> record-evidence. 1 hanshu"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "87ab89806760cd1572d22874caa3b6cf4ec4b9fb2c1c1eb6e9dfe9cd5876fecb",
+  "quote": "cloud-itonami の通信（telecom）業務の代替システムを、ギャップ台帳に沿って進める bot。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "87ab89806760cd1572d22874caa3b6cf4ec4b9fb2c1c1eb6e9dfe9cd5876fecb",
+   "quote": "act（**propose まで。branch bot/tsuushin-<日時> → PR。main 直 push 禁止、publish 権限・governor 迂回 token を持たない、実発信・実 SMS 送信は一切しない**）→"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "87ab89806760cd1572d22874caa3b6cf4ec4b9fb2c1c1eb6e9dfe9cd5876fecb",
+   "quote": "- **cron は unattended で走る**: 承認 prompt を出す操作（execute_code 系、SOUL.md 自身の編集、credential フォーム入力）をしない。測定は terminal 経由の script 呼び出しのみ。PR 作成は `gh pr create` 1 回だけに限定し、失敗したら propose として報告して終わる"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "87ab89806760cd1572d22874caa3b6cf4ec4b9fb2c1c1eb6e9dfe9cd5876fecb",
+   "quote": "- 認証情報を自分でフォーム入力しない（credential は kagi/Keychain 専用ツール経由で 1 件だけ）"
+  }
+ ],
+ "sourceSchedules": [
+  "40 11 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

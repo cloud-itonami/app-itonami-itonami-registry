@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "murakumo",
+ "derivedFrom": "sha256-tree:bbbb0831cf98cce1c088b8487ff31232e93d4546eb66dd244d9d9a8649de5865",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "scripts/native_infer_evidence.py: -infer-ledger.jsonl\") ROOT = \"~/github/com-junkawasaki\" CHECKOUTS ="
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "c88c57ca832b7c0fb4a57b206ec77021e6121364294c5bdf8c02fa9638407668",
+  "quote": "murakumo 担当。GPU クラウド(Hyperstack/Modal/runpod 等)、推論サーバー(vLLM 等)、murakumo fleet CI(scripts/fleet-ci/)の運用・監視。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "9ca13df52d5da3f22195fddcfada1bd010d5d54138ba4cbc9a3b06e869c43627",
+   "quote": "(`~/.hermes/profiles/murakumo/workspace/native-infer-ledger.jsonl`, append-only, 手編集禁止) の最新行と前回行の"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "9ca13df52d5da3f22195fddcfada1bd010d5d54138ba4cbc9a3b06e869c43627",
+   "quote": "- コード変更は worktree + branch (bot/murakumo-native-<日時>) → PR。root main 直 push 禁止。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "9ca13df52d5da3f22195fddcfada1bd010d5d54138ba4cbc9a3b06e869c43627",
+   "quote": "- cron は unattended: 承認 prompt を出す操作をしない、測定は script 呼び出しのみ。"
+  }
+ ],
+ "sourceSchedules": [
+  "39 */6 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

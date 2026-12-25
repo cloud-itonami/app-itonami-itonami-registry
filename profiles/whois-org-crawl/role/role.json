@@ -1,0 +1,27 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "whois-org-crawl",
+ "derivedFrom": "sha256-tree:72b0824f654a860cca8533920fee9a3acfc58f29d49e2bbe55cf415acea76c4d",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: l bot for wiki.yataverse.com (repo: network-awai/app-hyakka). E"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "376dfebf3d03aee85de8a16dbabc34e9c2668ab380f9ad3d5aefb4bf77aec6a9",
+  "quote": "wiki.yataverse.com (repo: network-awai/app-hyakka) に全世界の whois / WHOIS サービス・ドメイン登録情報ソースを収集して記録する bot。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "376dfebf3d03aee85de8a16dbabc34e9c2668ab380f9ad3d5aefb4bf77aec6a9",
+   "quote": "- main 直 push / force-push / 既存 source entry の編集は禁止。1 run = 1 PR。"
+  }
+ ],
+ "sourceSchedules": [
+  "35 7 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "transport-efficiency",
+ "derivedFrom": "sha256-tree:a7c74c97854e8b450ec3b87dca201e91fd85001dd0d54bf167a5e0d9339b9373",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "scripts/transport_tick.py: ile exists to hand control to nbb and pass its exit code throug"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "450b2d28f6cdd38451d30f458655cde8271f489696df7f5d48c6c2d9bd2e2a81",
+  "quote": "itonami.cloud の自律営業・マーケティング・分析 bot"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "79ddab249af91621bacd5ffc23708f4081af7962645f06f76cccd38f67927bb2",
+   "quote": "- 権限表は yakuwari.edn に記録 (未記載は :blocked)"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "79ddab249af91621bacd5ffc23708f4081af7962645f06f76cccd38f67927bb2",
+   "quote": "- append-only 台帳を手で編集しない"
+  }
+ ],
+ "sourceSchedules": [
+  "every 120m",
+  "0 */6 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

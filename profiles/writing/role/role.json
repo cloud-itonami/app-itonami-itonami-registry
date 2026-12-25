@@ -1,0 +1,25 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "writing",
+ "derivedFrom": "sha256-tree:96bea2808e639952cbae222bdf54eb8c93fb89e7aed43cd4dd3679b31e16c034",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "af497f6501915f8705356abf81d38c8a716267541a829950b3a5287ab8890d8b",
+  "quote": "Drafts and edits prose: posts, docs, replies. Keeps the authors voice, cuts padding."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "652eb85554ee979b80b78d167946ad9880abf3d9e46ebcd891e0586794a8074d",
+   "quote": "why. Do not append an essay about the edit."
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": []
+}

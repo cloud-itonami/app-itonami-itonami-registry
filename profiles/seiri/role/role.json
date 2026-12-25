@@ -1,0 +1,39 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "seiri",
+ "derivedFrom": "sha256-tree:4fa4ab1da52b48bbcd744bb70d05773008a86a86a9991315b549f502d288f4a3",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: superproject (~/.itonami-fleet/worktrees と"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "46cde8007b6efa5fd9a33a1d150071b20eee7cb41a748dfb9b4e563e7933b1f5",
+  "quote": "cleanup・整理整頓専任。superproject と各 repo の cleanup(cleanup.cljs/cleanup-land.cljs)、west orphan audit、worktree/branch/stash の棚卸しと整理、ディレクトリ構造の秩序維持。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "dfed8f7bb3d31bbe5ea19dc9417af87fa2b09e586ed07a1e1b8bd0c55e08fbe0",
+   "quote": "- **ローカル WIP を一切削除しない**(dirty / untracked / stash は保全が正、削除は誤り)"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "dfed8f7bb3d31bbe5ea19dc9417af87fa2b09e586ed07a1e1b8bd0c55e08fbe0",
+   "quote": "- force push / rebase 既定禁止。fast-forward 不能なら current origin/main から worktree を切って replay"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "dfed8f7bb3d31bbe5ea19dc9417af87fa2b09e586ed07a1e1b8bd0c55e08fbe0",
+   "quote": "- :review クラスは自動 merge しない(PR まで)。:additive(未追跡のみ)は PR→merge 可"
+  }
+ ],
+ "sourceSchedules": [
+  "31 6 * * 1",
+  "17 7 * * 1",
+  "40 4 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

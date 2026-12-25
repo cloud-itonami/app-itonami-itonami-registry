@@ -1,0 +1,38 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "docs-audit",
+ "derivedFrom": "sha256-tree:1fb419d2ecf2ab529fe5e4199db1fb75adc5faa0ca40f0ad8c8f2e491328f71b",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: 。捏造ゼロ、unknown は unknown): (1) superproject 90-docs/adr/ accepted ADR の現在"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "f52c169190ede09d9a82eb14a08836981a77ba7a76f3c3d7fbcb681f6f335a8d",
+  "quote": "docs-currency audit bot: checks shared read-only models, rules, md, ADR freshness against the latest landed state; files one finding per drift with PR-ready pointers"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "0eb768fb89a453879991173e25e450cb242c9dbe7c072170f2edbbc241ac1332",
+   "quote": "- 修正はしない (報告専任)。PR を出す場合も自分で merge しない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "0eb768fb89a453879991173e25e450cb242c9dbe7c072170f2edbbc241ac1332",
+   "quote": "**AGENTS.md は protected file guard の対象で、この bot は編集できない** ——"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "82bbce6401d4b334c6f3ace71dee6a4e333e061444dc4df78b8373d401e119d6",
+   "quote": "出力: drift あり = 1 finding ごとに「何が/どこが/どうあるべき/PR pointer」4 点。drift 0 = 「差分なし」1 行。修正はしない (報告専任、merge しない)。"
+  }
+ ],
+ "sourceSchedules": [
+  "0 13 * * *",
+  "37 16 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

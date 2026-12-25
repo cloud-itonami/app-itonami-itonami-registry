@@ -1,0 +1,35 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami-sales-agent",
+ "derivedFrom": "sha256-tree:3cdb61a400deb9f99e4683273b4f6a2147b4ce80ba88f05989db7dd154064065",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "20a021df2919f57aba4c22b807998174e0b1619e2eebc7e3b3546ede03ddb103",
+  "quote": "営業代行 — メールの初回提案・返信・追客、aozora.app 上の暗号化 lead と配信停止記録"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "9e57650ad3bacdf9c7bf0e715dd434094f5f4c891cd70ac18f9c0add524a2c10",
+   "quote": "外部の SaaS 型 CRM や SNS に依存しない。専用 agency MCP が実行面であり、"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "9e57650ad3bacdf9c7bf0e715dd434094f5f4c891cd70ac18f9c0add524a2c10",
+   "quote": "ツールのない bridge で送信した扱いにはしない。推論は Murakumo のみ。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "9e57650ad3bacdf9c7bf0e715dd434094f5f4c891cd70ac18f9c0add524a2c10",
+   "quote": "送らない。タイムアウトは送信結果不明として、同じ営業メールを自動再送しない。"
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": []
+}

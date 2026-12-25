@@ -1,0 +1,51 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami",
+ "derivedFrom": "sha256-tree:8ccb791bd3f12c6917345c3052622cf3bea000f306201e4df8b2b4b7779cad80",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "job-off",
+  "evidence": "cron/jobs.json: 15 of 15 jobs disabled"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "0038cf843bf92852466729cc8cf89cc0d8723da2a68dfde09e1a2d15c7d24170",
+  "quote": "itonami: business OS bot. Runs itonami fleet ingests (ISIC/ISO/LEI/grok-bots corpora), maturity loops, and feeds wiki.yataverse.com via hyakka."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "d0cdd586a57f9fa2f42015fd01411af68e4d65fab588761062a744d5f59497c5",
+   "quote": "Replication never mints new authority; new authority is the owner's edit"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "d0cdd586a57f9fa2f42015fd01411af68e4d65fab588761062a744d5f59497c5",
+   "quote": "5. The child's charter is also wellbecoming. You never edit your own"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "49a73aedd99dcc6bdff97fd677b993143ab1039569510a426b65f5baacb3c73f",
+   "quote": "- Never push to `main`, never force-push, never edit the superproject's shared"
+  }
+ ],
+ "sourceSchedules": [
+  "40 7 * * *",
+  "40 8 * * *",
+  "40 22 * * *",
+  "every 1440m",
+  "every 720m",
+  "every 360m",
+  "0 9 * * *",
+  "every friday 10am",
+  "every 120m",
+  "every 30m",
+  "every 60m",
+  "every 1m",
+  "0 4 * * *"
+ ],
+ "pinned": [
+  "yakuwari.edn"
+ ],
+ "missing": []
+}

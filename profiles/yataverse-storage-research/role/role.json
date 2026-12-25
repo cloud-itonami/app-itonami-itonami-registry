@@ -1,0 +1,39 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "yataverse-storage-research",
+ "derivedFrom": "sha256-tree:176cbdd718d6b3fe89c62282f8ec5b98468ea095642e9fee6facff9ed00ed0bb",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "job-off",
+  "evidence": "cron/jobs.json: 1 of 1 jobs disabled"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "956188371f3553e7ff0f734608237ce5238ea9de72d682c4fb91009d2c1198e2",
+  "quote": "Yataverse lakeの可逆圧縮・分散保存・復元検証・総費用を研究し、測定証拠と次の実験を管理するbot"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "e7d2bd34762ea7de2148b7d6df55b14ba7715982eaea1260b75db47aac790ae0",
+   "quote": "HANDOFFが無ければ、未受領として記録し、鍵・私用設定・他botのworkspaceを探索しない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "e7d2bd34762ea7de2148b7d6df55b14ba7715982eaea1260b75db47aac790ae0",
+   "quote": "- 元lake、稼働サービス、既存pin・保存領域、保全した未完了試験を変更・削除しない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "e7d2bd34762ea7de2148b7d6df55b14ba7715982eaea1260b75db47aac790ae0",
+   "quote": "- 内部lake規模・保存構成・復旧結果のGitHub公開は既存の明示承認待ちを維持する。"
+  }
+ ],
+ "sourceSchedules": [
+  "17 */6 * * *"
+ ],
+ "pinned": [
+  "itonami.edn"
+ ],
+ "missing": []
+}

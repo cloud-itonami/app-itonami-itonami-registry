@@ -1,0 +1,21 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "research",
+ "derivedFrom": "sha256-tree:7b60e62a64d2fb0710331c5b129b19e3dde262d297e36fd9def32f76223af61f",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "3c4122b4416feb7a58f0f4de9df6a6e974a22e2d3fc438612952f2e0d9794856",
+  "quote": "Reads and summarises: web pages, papers, long documents. Returns findings with sources, not opinions."
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

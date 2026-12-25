@@ -1,0 +1,27 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "amu-rank",
+ "derivedFrom": "sha256-tree:98887056af545f7b118eaad45c58a3d85a356b619f37f0d985c7a18843634df8",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: sy」だけを evidence に残して報告して終了。 - docs/codegen-coscientist.md の hypothesis population から op"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "dd7a6d26d47c303143be5b9c28e2d97b54adfe24d71a1bda1257548c70b9f3ac",
+  "quote": "amu co-scientist cowork: 仮説 rank/進化と tournament state 更新専門, 15min cron"
+ },
+ "limits": [
+  {
+   "file": "cron/jobs.json",
+   "sha256": "1e96c093daf34e4c4ba41e0d2916bd3149418901b1d6a2c7238f1e5bf84a097a",
+   "quote": "- 反証が先: compiler 変更はしない。population を rank し直し、status 遷移と新仮説登録を行う。evidence のない status 遷移をしない。"
+  }
+ ],
+ "sourceSchedules": [
+  "2 2-23/3 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

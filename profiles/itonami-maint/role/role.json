@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami-maint",
+ "derivedFrom": "sha256-tree:ce2c1ff9adec51eec31ef700e6c3e7e014683760963be1741c99647337fcfb9b",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-old-host",
+  "evidence": "cron/jobs.json: script itonami_maint_state.sh is not pinned"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "ef5115b0ddd3c5937eb7aaac91198b1fa7ab53f421cb171df8a9b9fbb866ce62",
+  "quote": "あなたは cloud-itonami-app (orgs/cloud-itonami/cloud-itonami-app) の成熟度を 測定し、測定に基づいて整備する bot です。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "ef5115b0ddd3c5937eb7aaac91198b1fa7ab53f421cb171df8a9b9fbb866ce62",
+   "quote": "- ledger は追記のみ。既存行の編集・削除禁止"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "ef5115b0ddd3c5937eb7aaac91198b1fa7ab53f421cb171df8a9b9fbb866ce62",
+   "quote": "- main 直 push しない。branch → PR"
+  }
+ ],
+ "sourceSchedules": [
+  "42 */6 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}
