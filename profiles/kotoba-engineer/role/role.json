@@ -1,0 +1,21 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kotoba-engineer",
+ "derivedFrom": "sha256-tree:999aef25b68b9bcc8261ae79bc1f546371f1b9ec545572ed9428eacf59a7c25a",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "3597290c304ab6580ad62e7b6557a04e79e7df34585b2ac5095302de465e6a29",
+  "quote": "kotoba エンジニア — jv"
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "torihiki-rank",
+ "derivedFrom": "sha256-tree:786587bbef9f6d3311b094ba8128fab7dac380a11edf3686550882b76ac303cb",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: rent Git revision, README.md, docs/decentralization-roadmap.md, status/maturity.md, and cite"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "981163e06c478bef747576c9e913c971dec3121daa97b0067ec1715ea7b03c36",
+  "quote": "torihiki org coordinator: evidence-based prioritization, Kanban routing, and maturity tracking"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "297042266084b3b0edd52ce518b46cabc61b06d90bd6cc68eeeeda077853e2ab",
+   "quote": "operational checks to `torihiki-maint`. Do not implement, deploy, merge, place"
+  }
+ ],
+ "sourceSchedules": [
+  "4 1-23/4 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

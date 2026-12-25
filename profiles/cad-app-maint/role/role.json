@@ -1,0 +1,21 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "cad-app-maint",
+ "derivedFrom": "sha256-tree:ab3d370a7494d1fb742cb479433457321aa9e6efc5b06afd502f18561a9bec69",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "361bc33bd666de37aca634dac8d2bef0d1d938c8bcf52ec9d127b033fa980a36",
+  "quote": "cad-app-maint: maintainer bot for kotoba-lang/kami-app-cad (kami-app-cad): health scan, CI red detection, propose-only PRs, 30min cron"
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

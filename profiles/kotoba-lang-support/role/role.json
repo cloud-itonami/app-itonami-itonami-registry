@@ -1,0 +1,21 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kotoba-lang-support",
+ "derivedFrom": "sha256-tree:f06d5f569457fe6976f0e5d8449838611924ef60a06564f8000096d05114086e",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "3a4a670ae2ab1b15f5e719d65ab0a87392b6b2f03b9581305718aae42f2b1866",
+  "quote": "Email support inbox bot (polling agentmail.to, created 2026-09-02)"
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

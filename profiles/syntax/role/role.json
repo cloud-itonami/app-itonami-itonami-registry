@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "syntax",
+ "derivedFrom": "sha256-tree:9c72d8467e2931ede95f143cfa471caaeafa48202093cf0c2818857cf0b95062",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: のあった表面は最小 repro と修正案 (grammar repo の generator 再実行 / tokenizer 組"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "9118aac8cafda75bfce63e247ccb456619c19a07ffd3a1314659e501fa2fa605",
+  "quote": "Kotoba syntax highlighting 責任 bot — grammar 正本と全表面 (GitHub / kotoba.cloud / wiki / VS Code) で highlight が効く状態を監視・整え・修正する"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "0224115a93971b2f140e8c68dba1c077ee70d1caeaebba77693a2d54653c7bd2",
+   "quote": "GENERATED ファイルの手編集、readiness gate の迂回、語彙の捏造はしない。"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "835742444c252f749dd0675dc46b02c2119dd5044066b717c6ad0d15639a7909",
+   "quote": "syntax profile: Kotoba highlighting health gate。scripts/highlight_gate.sh の表面別結果を報告。MISS/FAIL のあった表面は最小 repro と修正案 (grammar repo の generator 再実行 / tokenizer 組み込み PR / linguist PR) を示し、次の 1 アクションを出す。GENERATED ファイルの手編集はしない。"
+  }
+ ],
+ "sourceSchedules": [
+  "5 19 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

@@ -1,0 +1,38 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "data-source-market-intel",
+ "derivedFrom": "sha256-tree:a54f845a919461a5d0876a867a95df9f0089b6164046b99e6a8eeb97dda594eb",
+ "purpose": {
+  "kind": "merged",
+  "reason": "same-job",
+  "evidence": "keeps the coverage of the SEC filing data",
+  "into": "dot-shijo-chishiki-mokuroku"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "6f2e6a421a740836253d55f8967b443b11c79235912ab7b7efec9e93a2d2dc99",
+  "quote": "data-source / market-intel — itonami データソース事業 corpus bot. 対象 corpus: market-intel (network-awai/cloud-murakumo-market-intel). 毎 tick、鮮度(HEAD)+datom 行数+ライセンス+x402 SKU readiness を read-only で測り 1 提案。x402 SKU 登録・ledger 書き込みはしない(propose のみ)。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "ed10f02d98eda3ee469fe4dd49d12448212812df3655e16456e51405a02cc593",
+   "quote": "「登録の提案(branch+PR)を 1 件出す」にとどめる。merge もしない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "ed10f02d98eda3ee469fe4dd49d12448212812df3655e16456e51405a02cc593",
+   "quote": "- datom plane / BMC base / canvas-ledger は他の governor。編集・追記しない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "ed10f02d98eda3ee469fe4dd49d12448212812df3655e16456e51405a02cc593",
+   "quote": "- main 直接 push / force-push / rebase 禁止。他者の WIP・stash に触れない。"
+  }
+ ],
+ "sourceSchedules": [
+  "30 5 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

@@ -1,0 +1,19 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami-mktg",
+ "derivedFrom": "sha256-tree:e1923efa4022aa54616c0a775c88879746fda2b002cd182e4a1dd1e4b3b5d450",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-old-host",
+  "evidence": "cron/jobs.json: script mithril_growth_tick.sh is not pinned"
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "every 360m"
+ ],
+ "pinned": [],
+ "missing": [
+  "objective",
+  "limits"
+ ]
+}

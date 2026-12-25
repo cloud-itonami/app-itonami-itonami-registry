@@ -1,0 +1,40 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "physai-isic-7810",
+ "derivedFrom": "sha256-tree:e424effd68938383c8e3e9dd18899076d4112c32e8fef33ea0f51b02a5b9765b",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "961f5240d83779ab8a2aa02966501aa523f9459ef239d5830ebbceef2413e6c2",
+  "quote": "physical-AI bot for cloud-itonami/cloud-itonami-isic-7810: runs the repo''s physics simulation every 6 h (tests + probe, ledger), grows the repo by one gated increment a day via murakumo"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "3d2b93ff66b37ce275c7c9268f99b055c2b9f3e4ddb14d36d5268d8c86d1267b",
+   "quote": "`:count = :expected` で sweep も縮んでいない。通らなければ merge しない —— そのときは理由を報告して終える。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "3d2b93ff66b37ce275c7c9268f99b055c2b9f3e4ddb14d36d5268d8c86d1267b",
+   "quote": "- **main に直接 push しない。force-push しない。rebase しない。** 着地は `land` だけ。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "3d2b93ff66b37ce275c7c9268f99b055c2b9f3e4ddb14d36d5268d8c86d1267b",
+   "quote": "- この repo 以外（kotoba-lang/robotics の solver を含む）は編集しない。solver に足りないものは報告に書く。"
+  }
+ ],
+ "sourceSchedules": [
+  "6 10 * * *",
+  "13 10 * * *"
+ ],
+ "pinned": [
+  "itonami.edn"
+ ],
+ "missing": []
+}

@@ -1,0 +1,21 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "anim-app-maint",
+ "derivedFrom": "sha256-tree:65af2a1b7783ac85b6e489308f4b79d1b08fed84ca8a3e979eea19888e5c2608",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "1b799c684131ef4ad54d2dde67a95e685d9db63dce728c5060e7f7a46d7f87d3",
+  "quote": "anim-app-maint: maintainer bot for kotoba-lang/kami-engine-animation (kami-engine-animation): health scan, CI red detection, propose-only PRs, 30min cron"
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

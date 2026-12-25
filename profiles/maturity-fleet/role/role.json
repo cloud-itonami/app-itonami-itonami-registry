@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "maturity-fleet",
+ "derivedFrom": "sha256-tree:ccb27e3fe94a3965c8c9b2504da1e9172a2489b25d72894f4b331f9a9d6dd695",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: es/profiles/maturity-fleet && nbb scripts/maturity_evidence.clj"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "36af6caeec1d1641911671923b475fa5b590f18d2ecc386be7c559081a8d732e",
+  "quote": "ISIC/ISCO 807 repo の成熟度を毎日観測し最低スコアの1本に1 finding提案する propose-only bot"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "e8dadec0964b4706db37631cd3e5698a2b30bf43968ea0975eed174611da844d",
+   "quote": "- **bot は propose まで。** publish / merge / approve / main 直 push はしない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "e8dadec0964b4706db37631cd3e5698a2b30bf43968ea0975eed174611da844d",
+   "quote": "propose only — merge しない、push は branch まで。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "e8dadec0964b4706db37631cd3e5698a2b30bf43968ea0975eed174611da844d",
+   "quote": "- **他の profile / gateway / cron の設定は読むだけ。** 編集・削除しない。"
+  }
+ ],
+ "sourceSchedules": [
+  "7 0-23/12 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

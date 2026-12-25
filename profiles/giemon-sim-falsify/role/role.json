@@ -1,0 +1,23 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "giemon-sim-falsify",
+ "derivedFrom": "sha256-tree:b49080578e338351346bcf7d6b99656630e5c2204e7cb98e433d4e6c02684b30",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-old-host",
+  "evidence": "cron/jobs.json: script giemon_sim_state.sh is not pinned"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "621946336d7ebf5332f24125210b31733fd1a9474122518ac8d944b3352c8a57",
+  "quote": "giemon シミュレーション学習成熟ループ: falsify (15-30min cron cowork)"
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "4 11-23/12 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

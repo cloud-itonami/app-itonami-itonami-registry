@@ -1,0 +1,21 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "review",
+ "derivedFrom": "sha256-tree:08049ccf968b3a874b0b9161c32748609448de3f8620697782af35a992d5b8d1",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "40b07598f65ba52ff71e95acb431be907074fde557d25d3f430e797afdc988d0",
+  "quote": "Reviews code and designs: finds correctness bugs and simplifications, states the failure scenario."
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "data-source-gleif",
+ "derivedFrom": "sha256-tree:b96d8d2947a07dbb24bb03d58e519826f258d44f4b81edb4973b5ecfe5e264fb",
+ "purpose": {
+  "kind": "merged",
+  "reason": "same-job",
+  "evidence": "keeps the coverage of the GLEIF legal-entity data",
+  "into": "dot-hojin-chishiki-mokuroku"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "442d9e66bdd3a9fa6fec7adc834c3bacd4e14737ae407a861800605f4a1751e2",
+  "quote": "data-source / gleif-lei — itonami データソース事業 corpus bot. 対象 corpus: gleif-lei (com-junkawasaki/org-gleif-projections). 毎 tick、鮮度(HEAD)+datom 行数+ライセンス+x402 SKU readiness を read-only で測り 1 提案。x402 SKU 登録・ledger 書き込みはしない(propose のみ)。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "640d16685d53dc61fb504f6994ba8c89a413b7abb41ff193815c3a16f6d383f8",
+   "quote": "「登録の提案(branch+PR)を 1 件出す」にとどめる。merge もしない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "640d16685d53dc61fb504f6994ba8c89a413b7abb41ff193815c3a16f6d383f8",
+   "quote": "- datom plane / BMC base / canvas-ledger は他の governor。編集・追記しない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "640d16685d53dc61fb504f6994ba8c89a413b7abb41ff193815c3a16f6d383f8",
+   "quote": "- main 直接 push / force-push / rebase 禁止。他者の WIP・stash に触れない。"
+  }
+ ],
+ "sourceSchedules": [
+  "30 14 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

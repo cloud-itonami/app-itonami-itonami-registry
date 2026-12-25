@@ -1,0 +1,27 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "amu-jit-cosientist",
+ "derivedFrom": "sha256-tree:c51e97a042f4143782234e3234e048175e17aa1bd82c08a1800936fae72f49ea",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: 「分担」に従い、30 分の 1 反復を遂行せよ。状態正本は docs/jit-cosientist.md (population 独立)。初期仮説 J-A (chi"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "116990be589156724d5f0e18805bb75ac99b444927b93c0ae5948c25acdc773d",
+  "quote": "amu JIT/tiering 軸の co-scientist: JIT仮説ループ (perfgate 判定, 30min)"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "26ffd23de7302556d5b44788e3f3f54bbd09e055b963b234a4d6fa9a9fa1d874",
+   "quote": "3. 反証が先: compiler 変更はしない。hand-patch 実験で効果を予測し、"
+  }
+ ],
+ "sourceSchedules": [
+  "42 */6 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

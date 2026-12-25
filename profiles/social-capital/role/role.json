@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "social-capital",
+ "derivedFrom": "sha256-tree:abe63d986082c424a6508ddd9eda4077374fcc0a0ec3459e4e25950a9ad88363",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "scripts/social_capital_evidence.py: ital-evidence.jsonl\") ROOT = \"~/github/com-junkawasaki\" os.makedirs"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "2f3aeb1ad07f9ae60dc48904eb04a8ac7fa6d7d25280a3c9e1b77b66722cccee",
+  "quote": "social-capital: propose-only bot for the individual data contribution social capital ledger. Measures hyakka claims, aozora records, yataverse lake, moyoshi settles into an append-only evidence ledger and proposes the next step of ADR-2609141203."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "380a0012a3d30751911eaa1838b7a878253025df34d6a08ebd08a870018020b6",
+   "quote": "(merge はしない)。提案は PR description でなく proposals/ EDN が正本"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "380a0012a3d30751911eaa1838b7a878253025df34d6a08ebd08a870018020b6",
+   "quote": "承認 prompt を出す操作をしない。測定は terminal 経由の script 呼び出しのみ。"
+  }
+ ],
+ "sourceSchedules": [
+  "40 */6 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

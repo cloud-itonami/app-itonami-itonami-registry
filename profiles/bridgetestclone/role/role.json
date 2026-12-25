@@ -1,0 +1,17 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "bridgetestclone",
+ "derivedFrom": "sha256-tree:7ecbb9d4e6a4ec4ceff158e21832947f819decd8afb123c31ad4f022a10e41d3",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "objective",
+  "limits"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "fleet-watchdog",
+ "derivedFrom": "sha256-tree:03c1173afbbc62f974054799115fc135db4069ddaf0c6180261f022979910155",
+ "purpose": {
+  "kind": "merged",
+  "reason": "same-job",
+  "evidence": "finds bots whose scheduled runs fail",
+  "into": "service:itonami-bot-supervisor"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "903aafb5692d31f3a6c8a2dd125ae4ab8314b6517e95d9a7e90a5ca4036ca6e1",
+  "quote": "Fleet 全 profile の cron / LLM provider 健全性を監視する watchdog bot。"
+ },
+ "limits": [
+  {
+   "file": "cron/jobs.json",
+   "sha256": "685a436d51d3a79ce9ce63aa41074ce2e7066dc378392242c3786ae8f4bca8a5",
+   "quote": "前の script 出力は fleet watchdog の測定である。問題列挙が空なら何もせず 'healthy' とだけ返す。問題がある場合のみ: SOUL.md の規律に従い provider-missing-key は profile 名と不足 key 名だけを報告し、別 profile の .env から資格情報をコピーしたり新しい .env を作成したりしない。script を再実行して解消を確認し、残存項目を名指しで報告する。gateway restart は自分で実行しない (提案のみ)。"
+  }
+ ],
+ "sourceSchedules": [
+  "5 3-23/12 * * *",
+  "40 * * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami-anatomy-fascia",
+ "derivedFrom": "sha256-tree:90285e1e5a3eed7d98d5042cbb2947df7abc43a8d094e0c7ecc090e79acc5e98",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: 1反復=1 finding。必ずこの順で。 1) 測定: nbb scripts/anatomy_fascia_eviden"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "aafcab1479dfbd8eeaf2cadc724149cfb0d6c7516771dcc17866c24691ea5cb0",
+  "quote": "itonami-anatomy-fascia: propose-only scout bridging fascia/anatomy/movement books to the wiki.yataverse.com shoseki (Wikidata-book) frontier and proposing a kami-engine myofascial sim direction."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "c8992068c256a60847d7296e574cb59630f2ed7ce48503cde8ac3f3585961c4c",
+   "quote": "- **propose-only。** merge も main 直推pushもしてはならない。アウトプットは"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "20ac5b757e3f11c8b3a0c753aa63bf4b156a6129438ac11dff96173c7c1da568",
+   "quote": "1) 測定: nbb scripts/anatomy_fascia_evidence.cljs を実行して stdout JSON をそのまま測定として読む。これだけが最終判断材料。QID を curl/EntityData で再確認しない。node/python/nbb のインライン計算(-e/-c/heredoc)を一切しない — unattended cron では承認が得られず deny される上、script の判断を信頼しないことになる。"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "20ac5b757e3f11c8b3a0c753aa63bf4b156a6129438ac11dff96173c7c1da568",
+   "quote": "3) 提案は専用 worktree (~/.gftd/worktrees/itonami-anatomy-fascia-shoseki) で行う。同期は REPLACE しない非破壊手順のみ: `git fetch origin` した上で、既存の未コミット変更は残し、該当 config/knowledge-ingest.edn だけを読んで追加する。branch は `git switch -c bot/itonami-anatomy-fascia-<date> origin/main` (分岐元 title/main 明示) で必ず切る。決して git reset / git checkout -- で worktree を破壊しない。config conformance を実測して通してから commit → push → PR を作る。merge はしない。"
+  }
+ ],
+ "sourceSchedules": [
+  "12 10 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

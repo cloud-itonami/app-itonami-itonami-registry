@@ -1,0 +1,23 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "giemon-sim-bench",
+ "derivedFrom": "sha256-tree:31bc0ac021801e46bbb5972098dc4778c42d481217f06dd643a610e96c241fb7",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: sim-loop bench iteration: run clojure -M:test for kotoba-lang/robot"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "75c807d6e1dfda09588cafb5e153a9aa80b1eb216fa94eedc1c23ee6901af8e2",
+  "quote": "giemon シミュレーション学習成熟ループ: bench (15-30min cron cowork)"
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "4 1-23/3 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

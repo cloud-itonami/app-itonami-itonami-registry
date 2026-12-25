@@ -1,0 +1,21 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "theme-designer",
+ "derivedFrom": "sha256-tree:e7b4bd7ad4c0b6c2d081b38ead6ebe8b6e0392926bc15b24a15da95438653466",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "a97750d277d2b33db50786c7517d530e17a7f3aba4c8c4216982eacd4cd5626e",
+  "quote": "theme design and engineer — dark mode, light mode の design, lib 開発, engineer をするよ"
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

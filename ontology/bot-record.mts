@@ -109,7 +109,7 @@ export function score(d: Readonly<Record<Dimension, Measurement>>): { score: num
   };
 }
 
-export interface PinnedManifest { readonly id: string; /** The entry has a generated run/ folder (ADR 0022). */ readonly generatedRun?: boolean; readonly profile: { readonly repository: string; readonly commit: string; readonly storage?: "registry"; readonly files: readonly { readonly path: string }[] } }
+export interface PinnedManifest { readonly id: string; /** The entry has a generated run/ folder (ADR 0022). */ readonly generatedRun?: boolean; /** profiles/<id>/role/ of a profile that does not run (ADR 0025): its files, and the facts its source lacks. */ readonly role?: { readonly files: readonly string[]; readonly missing: readonly string[] }; readonly profile: { readonly repository: string; readonly commit: string; readonly storage?: "registry"; readonly files: readonly { readonly path: string }[] } }
 
 /** What the registry itself can prove about a profile, from its pinned file list. */
 export function fromManifest(m: PinnedManifest): Pick<Record<Dimension, Measurement>, "typedProfile" | "authority"> {
@@ -119,13 +119,17 @@ export function fromManifest(m: PinnedManifest): Pick<Record<Dimension, Measurem
     typedProfile: files.has("itonami.edn") ? { status: "pass", detail: "itonami.edn pinned", evidence } : { status: "pass", detail: "itonami.edn generated from the pinned files", evidence: `profiles/${m.id}/run/itonami.edn` },
     authority: { status: "pass", detail: "role authority generated, each right quoted from the source", evidence: `profiles/${m.id}/run/yakuwari.edn` },
   };
+  const written = (f: string) => m.role?.files.includes(f) ?? false;
+  const lacking = m.role?.missing.length ? `; ${m.role.missing.join(" and ")}` : "";
   return {
     typedProfile: files.has("itonami.edn")
       ? { status: "pass", detail: "itonami.edn pinned", evidence }
-      : { status: "partial", detail: "hermes layout only, no itonami.edn", evidence },
+      : written("itonami.edn") ? { status: "pass", detail: "itonami.edn generated from the pinned files, starts nothing", evidence: `profiles/${m.id}/role/itonami.edn` }
+      : { status: "partial", detail: `hermes layout only, no itonami.edn${lacking}`, evidence },
     authority: files.has("yakuwari.edn")
       ? { status: "pass", detail: "role authority in yakuwari.edn", evidence }
-      : { status: "partial", detail: "registry default blocked, no yakuwari.edn", evidence: `profiles/${m.id}/itonami.json` },
+      : written("yakuwari.edn") ? { status: "pass", detail: "everything blocked, limits quoted from the source", evidence: `profiles/${m.id}/role/yakuwari.edn` }
+      : { status: "partial", detail: `registry default blocked, no yakuwari.edn${lacking}`, evidence: `profiles/${m.id}/itonami.json` },
   };
 }
 

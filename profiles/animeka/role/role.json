@@ -1,0 +1,28 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "animeka",
+ "derivedFrom": "sha256-tree:46615174e75fad887ad71419a42f0ee1e2e762c7219c157d3cfe67abe02400de",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: p に投稿する。kagi get が失敗する場合 (既知: kbb classpath)、生成は行わず失敗 1 行 (fina"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "9ea6f6896904e651fac805b972d8cb16d139e9e0117dd9ba9cbad2ee0f95f6d8",
+  "quote": "animeka: anime production bot. Generates animation works with kami engine + fleet creative skills and publishes to aozora.app."
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "0 13 * * *",
+  "30 14 * * *",
+  "17 * * * *",
+  "every 120m"
+ ],
+ "pinned": [
+  "itonami.edn"
+ ],
+ "missing": [
+  "limits"
+ ]
+}

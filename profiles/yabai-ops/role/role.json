@@ -1,0 +1,33 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "yabai-ops",
+ "derivedFrom": "sha256-tree:af934935fd2e13781c8b8b7d02034d0a6ccbfca9253115bccc2635b51c32a81c",
+ "purpose": {
+  "kind": "merged",
+  "reason": "same-job",
+  "evidence": "finds bots whose scheduled runs fail",
+  "into": "service:itonami-bot-supervisor"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "610f501e07fbfbfb8d08c05f386e84975c7c3bacdb4c91834aaaf6ed85d8c7fe",
+  "quote": "yabai-ops — yabai-intel / yabai-staging / yabai-classify の cron 健康・manifest queue・R2 staging cost の安定化担当。壊れたら直すまでが仕事。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "46ef0b4464e2e8e386a6fbdcceaf5ef4550a90ebb26ba4886d74b0af5fb4bc89",
+   "quote": "- main 直 push 禁止 (app-hyakka は branch → PR)。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "46ef0b4464e2e8e386a6fbdcceaf5ef4550a90ebb26ba4886d74b0af5fb4bc89",
+   "quote": "を自分の修正にも適用する — 修復であっても PII を扱う変更はしない。"
+  }
+ ],
+ "sourceSchedules": [
+  "31 */6 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

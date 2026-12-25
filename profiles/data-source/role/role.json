@@ -1,0 +1,25 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "data-source",
+ "derivedFrom": "sha256-tree:843b395f90babbaaefe40decaacaba7909d90531ddb39c5515d9f166fac97de2",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "43ce062d3f12c10bdda06e725a76791481f6fc62f1ff23c312b878b7a55de7a9",
+  "quote": "data-source — itonami データソース事業 bot: 公開ライセンス corpus (market-intel SEC / GLEIF LEI 等) を収集・正規化し datom plane / lake へ同期し、kotobase.net の x402 販売 SKU 候補を提案する（1 tick = 1 corpus の鮮度・ライセンス・x402 整合を測り 1 提案）。maritime: 収集→同期→提案のみ。"
+ },
+ "limits": [
+  {
+   "file": "profile.yaml",
+   "sha256": "43ce062d3f12c10bdda06e725a76791481f6fc62f1ff23c312b878b7a55de7a9",
+   "quote": "data-source — itonami データソース事業 bot: 公開ライセンス corpus (market-intel SEC / GLEIF LEI 等) を収集・正規化し datom plane / lake へ同期し、kotobase.net の x402 販売 SKU 候補を提案する（1 tick = 1 corpus の鮮度・ライセンス・x402 整合を測り 1 提案）。maritime: 収集→同期→提案のみ。"
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": []
+}

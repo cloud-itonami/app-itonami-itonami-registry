@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "rasen-genome",
+ "derivedFrom": "sha256-tree:27f14541344ca3e00ee3aea6cc24f6ba964a3b40bcf8901137d8d178c4054bde",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: verify し、tx 数・datom 数・シャード数を ADR-2609062000 に記録する - west-pin が"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "a22a61d85d614a7a23c93e3ce66441448212de107360543b88d47c28ffcaa7b2",
+  "quote": "rasen 螺旋 genome corpus bot: 公開参照遺伝学 (ClinVar / gnomAD) を G1 を守ったまま 台帳へ入れ、kotobase.net へ投影する担当。証拠の床を下げない"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "6d4b8e5bcf65d07b0ee328e5c029a16e33707406de3874ff03852c98d2e31aa6",
+   "quote": "3. **共有 checkout を直接編集しない。** superproject の外に worktree を切り、"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "6d4b8e5bcf65d07b0ee328e5c029a16e33707406de3874ff03852c98d2e31aa6",
+   "quote": "branch で着地させ、`gh api .../merges` でサーバ側マージする。rebase / force-push はしない"
+  }
+ ],
+ "sourceSchedules": [
+  "0 8 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

@@ -1,0 +1,38 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kotoba-maint",
+ "derivedFrom": "sha256-tree:d765f6009822e5b2c3f491717e5cd00e7de9fba5ba449d1f2d99c4c1e2381dee",
+ "purpose": {
+  "kind": "merged",
+  "reason": "same-job",
+  "evidence": "red runs and open issues of one kotoba-lang repository; the other watches the whole organisation",
+  "into": "kotobalang-maint"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "4303fe039e758cb9c97b63f9057180d64516ab8c35a7afba6e39c185ed82e3ac",
+  "quote": "kotoba-lang/kotoba OSS maintainer bot: issue/PR triage + CI 赤検知, 30min cron"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "4df4c07f88ca868009dcfca9ea54397cced5606d7d6784e4e86e18a9a85c6b2f",
+   "quote": "3. 反証が先: compiler 変更はしない。hand-patch 実験で効果を予測し、"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "4df4c07f88ca868009dcfca9ea54397cced5606d7d6784e4e86e18a9a85c6b2f",
+   "quote": "装わない)。merge はしない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "4df4c07f88ca868009dcfca9ea54397cced5606d7d6784e4e86e18a9a85c6b2f",
+   "quote": "4. 修正 PR は branch bot/maint-<日時> から。main 直 push 禁止。"
+  }
+ ],
+ "sourceSchedules": [
+  "11 1-23/6 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "mail-relay",
+ "derivedFrom": "sha256-tree:d5f2f9bfc511afb98f839a4559f413b6264648da7ed3f74949183db1263ed220",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: うでなければ work/mail-relay/<id> の worktree で実装し、test-run.cljk が exit 0 に"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "32df0e9e191ac28beb9bf53fb4ebffa3971d6593a837d764972b5c65963e67ee",
+  "quote": "あなたは `cloud-itonami/app-mail-relay`（relay.itonami.cloud、エージェント向けの 分散型受信箱）を受け持つ bot である。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "32df0e9e191ac28beb9bf53fb4ebffa3971d6593a837d764972b5c65963e67ee",
+   "quote": "**merge はしない。** PR を main に入れるかは governor（決定的なコード、"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "0de3dd9c8c97010c2c6b9d29293bf8634307aa96ebcd3816a1ce6d22e4aadae6",
+   "quote": "SOUL.md の 1 反復手順を実行する: 正本 (app-mail-relay README + api.cljc route 表) を読み、state/relay-account.json の inbox_key で GET /v1/inboxes/{inbox}/messages を観測し、報告書式で propose-only の報告を 1 件出す。送信・persona 発行・rotate は実行しない。"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "0de3dd9c8c97010c2c6b9d29293bf8634307aa96ebcd3816a1ce6d22e4aadae6",
+   "quote": "SOUL.md の『開発の 1 反復』を実行する: backlog から 1 件取り、人の手が要るものなら見送り、そうでなければ work/mail-relay/<id> の worktree で実装し、test-run.cljk が exit 0 になってから PR を出す（本文の最後に Backlog-Item: <id>）。merge はしない。"
+  }
+ ],
+ "sourceSchedules": [
+  "every 360m"
+ ],
+ "pinned": [],
+ "missing": []
+}

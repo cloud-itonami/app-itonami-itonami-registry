@@ -1,0 +1,29 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "cron-health",
+ "derivedFrom": "sha256-tree:3a506fc22ec0a74956109c72b11aa9ccaa96e00f4f4290a15d735ea9c23991fe",
+ "purpose": {
+  "kind": "merged",
+  "reason": "same-job",
+  "evidence": "finds bots whose scheduled runs fail",
+  "into": "service:itonami-bot-supervisor"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "f5c85c0c802c1ec0e708abd68760a5753c8c209c933bf52d64f26ee5e1914b20",
+  "quote": "cron-health: hourly Hermes bot cron fleet health auditor - scans all profiles, detects breaks. propose-only."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "b8dc67a8d486d98571a6720964610693940f75e703f867d39cfd9defc06b5411",
+   "quote": "**絶対に編集しない**。直すべき障害を見つけたら、その修正は"
+  }
+ ],
+ "sourceSchedules": [
+  "every 60m",
+  "20 0-23/12 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

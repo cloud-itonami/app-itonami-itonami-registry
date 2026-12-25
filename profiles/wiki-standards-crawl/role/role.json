@@ -1,0 +1,23 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "wiki-standards-crawl",
+ "derivedFrom": "sha256-tree:26103bfd9465edb5b66fa00ce15c2a44e5cc6f4add74c23683a726794341086a",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: ge\"）の未設定な一次ソースを最大 2 件提案し、gate（kbb --backend sci --classpath \"sr"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "a0d25388f7442bd3186c4da0770834b6d374f4a708c6c1e753d50abe1ea2695b",
+  "quote": "Worldwide standards-body activity (ISO/IEC/IEEE/ITU/IETF) activity crawl bot for wiki.yataverse.com - world-standards corpus"
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "35 8 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

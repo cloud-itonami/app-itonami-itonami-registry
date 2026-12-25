@@ -21,6 +21,7 @@ import {
   BOT_RECORDS_SCHEMA, DIMENSIONS, fromManifest, lastRun, score, sourceFiles, summarize, validateBotRecords, withdrawnRecord, WITHDRAWN,
   type BotRecord, type BotRecords, type Dimension, type GoalRecord, type Measurement, type PinnedManifest, type Reach,
 } from "../ontology/bot-record.mts";
+import { manifests as pinnedManifests } from "./bot-purpose.mts";
 
 const ROOT = join(import.meta.dirname, "..");
 const OUT = join(ROOT, "catalogs/bot-records.json");
@@ -151,8 +152,7 @@ const { values } = parseArgs({ options: {
   check: { type: "boolean" }, goals: { type: "string" }, runs: { type: "string" }, dots: { type: "string" },
   timers: { type: "string" }, sources: { type: "string" }, "observed-at": { type: "string" },
 } });
-const manifests: PinnedManifest[] = readdirSync(join(ROOT, "profiles")).sort()
-  .filter((id) => existsSync(join(ROOT, "profiles", id, "manifest.json"))).map((id) => ({ ...read(join(ROOT, "profiles", id, "manifest.json")), generatedRun: existsSync(join(ROOT, "profiles", id, "run")) }));
+const manifests: PinnedManifest[] = pinnedManifests();
 if (!values.check) {
   for (const k of ["goals", "runs", "dots", "timers", "sources", "observed-at"] as const) if (!values[k]) throw new Error(`--${k} is required`);
   writeFileSync(OUT, JSON.stringify(build(manifests, values as never), null, 1) + "\n");

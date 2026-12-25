@@ -1,0 +1,27 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "sec-audit",
+ "derivedFrom": "sha256-tree:7b0228163e057d36b77b79e9cc3695a9f4d09b0254954ebc9921905763681543",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: um=1(postcss)。手順: (1) `gh api repos/com-junkawasaki/fukurow/depen"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "a1fc90312480b0dc20b81dbed89f815c50da0c18bc99b6817ea37365cbc33672",
+  "quote": "セキュリティ監査担当。kotoba-lang org と com-junkawasaki 配下の脆弱性評価、GitHub セキュリティ設定(secret scanning/push protection/dependabot/PVR/branch protection/Actions)、依存 CVE 監視、CI 設定の監査。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "f54e1bad18893654a0800b8f7aee62aa08e822bdb05855d636ac795bc72d82ce",
+   "quote": "- fukurow(com-junkawasaki, fleet 管轄外・west manifest 未登録): 2026-08-31 監査対象追加。ss/pp/DSU/PVR 有効、open dependabot alerts 2(high 1: nanoid GHSA-2v37-7h3g-55p8 <3.3.18 / medium 1: postcss、low 系 28 件は自動修正で fixed 53 に移行済み)。dependabot PR 6 件は放置方針(codinator 判断、merge/close しない)。CSV に注記つき行あり。high 増加時 owner 報告の 6h 監視 cron b4b668add1d8(monitor: fukurow_high_monitor.py、gateway 起動時に発火)"
+  }
+ ],
+ "sourceSchedules": [
+  "every 120m"
+ ],
+ "pinned": [],
+ "missing": []
+}

@@ -1,0 +1,40 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "pr-cleanup",
+ "derivedFrom": "sha256-tree:4db6a0585728ceedec5463987629c6257482df5f9dfce31707da43958fb93ec3",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: を読む → patch 全体を secret scan → repo 自身の suite を実行 → 緑なら merge。*"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "da76f63da61913ed6ded74b26d83c2ed63fa6719849f2f57e2f19f2c55cdbe95",
+  "quote": "pr-cleanup — github pr を cleanup"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "ec8be80bbccddc00b5ccf7572c04708de7ca2b2e43cc8f291e2651c6680ff635",
+   "quote": "- manager の `pr-triage-daily` は観測のみ（merge しない）。実行面"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "ec8be80bbccddc00b5ccf7572c04708de7ca2b2e43cc8f291e2651c6680ff635",
+   "quote": "- **force-push / rebase / 履歴書き換えをしない。** conflict は origin/main を PR"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "ec8be80bbccddc00b5ccf7572c04708de7ca2b2e43cc8f291e2651c6680ff635",
+   "quote": "- **検証できなかったものは merge しない。捏造ゼロ** — unknown は unknown と書く。"
+  }
+ ],
+ "sourceSchedules": [
+  "16 20 * * *",
+  "every 120m",
+  "6 6 * * 1",
+  "31 9 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

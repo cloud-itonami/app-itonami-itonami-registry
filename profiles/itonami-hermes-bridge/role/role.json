@@ -1,0 +1,29 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami-hermes-bridge",
+ "derivedFrom": "sha256-tree:783c6c47a1b152a3a49bf328fd72492e6a1912e600c6be2958ea021f16066c23",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: 1 tick 実行せよ。~/github/workspaces/itonami-hermes-brid"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "d0b0568b79a5c48daaab85e220f86cc9bb46040a8d66dace1e35968dee09d6a1",
+  "quote": "Hermes ⇔ Itonami bridge — keeps Itonami agent, profiles and registry compatible with Hermes (API, profile, registry) and works the handoff list as PRs."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "d014d8507a6d5e2932db3ff47a7e55edfbc5cd892de4680eb3ba2cae4d87d91a",
+   "quote": "- propose only。merge、deploy、Itonami resident（`cloud.itonami.app.local`）や shard gateway の再起動、launchd/plist の変更、認証情報・kagi の変更はしない。必要なら「[owner] 待ち」と報告する。"
+  }
+ ],
+ "sourceSchedules": [
+  "20 11 * * *"
+ ],
+ "pinned": [
+  "itonami.edn"
+ ],
+ "missing": []
+}

@@ -1,0 +1,27 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "torihiki-falsify",
+ "derivedFrom": "sha256-tree:97bd76ae5003a6bcc61958996b42a9600d858284a3e8c6130fde16517a9e8f17",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-old-host",
+  "evidence": "cron/jobs.json: script torihiki_state.sh is not pinned"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "b8e272c9fa0b5bda9e7170992732ba06f8135396c3d66499ba61cbe642501607",
+  "quote": "torihiki independent reviewer: correctness, adversarial cases, and evidence validation"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "664146248889ca7b16e1cfeee3cda91abbfe4cf9322b116bb9d3b263caf396ad",
+   "quote": "changes when evidence is missing. Do not edit the builder's result during"
+  }
+ ],
+ "sourceSchedules": [
+  "9 2-23/3 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

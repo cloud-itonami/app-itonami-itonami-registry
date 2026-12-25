@@ -1,0 +1,24 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "shinshi-mktg",
+ "derivedFrom": "sha256-tree:ebaa84d0bbc6690d8c80546f7c3f97f5a2af4fae04b0a63cc04871698b96f43b",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "publishes",
+  "evidence": "cron/jobs.json: (メタ/構造化データ/sitemap 等) として実施。外部投稿は draft のみ。結果を簡潔に報告。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "4038007ea8aeba22d7efb3ec6a565c52d23d48ec195126db060ec1d70588d483",
+   "quote": "- **外部投稿・広告出稿は draft のみ。送信はしない** (hil-policy: external-effect = approval-required)"
+  }
+ ],
+ "sourceSchedules": [
+  "0 13 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "objective"
+ ]
+}

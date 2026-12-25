@@ -1,0 +1,21 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "gftd-support",
+ "derivedFrom": "sha256-tree:f447a80f7f734733b1af22b6623d3b1612f0cc3230c1aceefbb973469c67532c",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "3a4a670ae2ab1b15f5e719d65ab0a87392b6b2f03b9581305718aae42f2b1866",
+  "quote": "Email support inbox bot (polling agentmail.to, created 2026-09-02)"
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

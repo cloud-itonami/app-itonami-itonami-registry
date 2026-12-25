@@ -1,0 +1,24 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "codinator",
+ "derivedFrom": "sha256-tree:37c84eaa6f25c70b8a326ebe67ac823fdc71539362f5180214d4c29dd580f9bc",
+ "purpose": {
+  "kind": "merged",
+  "reason": "same-job",
+  "evidence": "checks that the other bots work",
+  "into": "service:itonami-bot-supervisor"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "d9e7a580c17e9cd8d5973f9cf6e0f22cdff04fb3d1286bb1c09944fb0c887ddd",
+  "quote": "codinator — 他のbotが適切に動いているかをメンテナンス"
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "11 * * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

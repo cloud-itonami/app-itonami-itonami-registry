@@ -1,0 +1,21 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "graphpr",
+ "derivedFrom": "sha256-tree:8b26291c48bbf03756a2c60aec5ccee9cdca8d4fb4eed96ab6d379fc85fc287f",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "4dd2beb3424b5f6ae18211e503e414f8d5d1fbb0814a60334a62df1f2a63d792",
+  "quote": "Kotoba SDK/lib を graphdatabase 系 GitHub repo (neo4j 等) へ PR する outreach bot"
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "giemon-sim-maint",
+ "derivedFrom": "sha256-tree:66b7f2b82486470f988730fe9739832b3e719bcaca42d3ef9a767077b5ee8aba",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-old-host",
+  "evidence": "cron/jobs.json: script giemon_sim_state.sh is not pinned"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "662f64a75a64114780cf65154afb8f4f25bab3b4fc9f337bb4896e6122b37a4e",
+  "quote": "giemon シミュレーション学習成熟ループ: maint (15-30min cron cowork)"
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "23 0-23/6 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

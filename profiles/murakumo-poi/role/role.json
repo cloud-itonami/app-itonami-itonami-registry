@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "murakumo-poi",
+ "derivedFrom": "sha256-tree:c2c9466f947714f1999f984186511dcaf480f1228922c533d9cf3f9230e4e65c",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "scripts/poi_round.cljk: ollect + settlement block ;; (ADR-261010* in kotoba-lang/murakum"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "8d75b67deaba18c1d01c1f84b34cd073934808c566e5b774f0bfedb90967ecdb",
+  "quote": "murakumo Proof of Inference coordinator: hourly capacity challenges, replay verification, node receipt collection and Bitcoin-keyed settlement blocks (ADR-261010*). Deterministic script, no LLM."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "e38edbbac4b4e631dfe266154fedf33fc7152ab6f53b878614313b2a0c77ba93",
+   "quote": "Ledger: `~/.local/share/murakumo/poi/` (coordinator key, receipts.jsonl, blocks.jsonl). Never edit or delete it."
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "e38edbbac4b4e631dfe266154fedf33fc7152ab6f53b878614313b2a0c77ba93",
+   "quote": "Floor: no money movement, no keys leave this host, no destructive deletes, no node restarts. Read-only toward the fleet except the 16-token challenge jobs."
+  }
+ ],
+ "sourceSchedules": [
+  "23 * * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

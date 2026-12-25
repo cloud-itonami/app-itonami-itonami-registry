@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "jvm-retire",
+ "derivedFrom": "sha256-tree:295da2f3015672219486fb36934c7071f817a2a454e217bbd517afb56d8d7f84",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: SOUL.md を読み、90-docs/adr の ADR-2609070200 を読む。SOUL.md の優先順に従っ"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "79ef80be1d34b5bb6f1f9c4f82fe231ae6022a5494aa7e42700a6c521a0df853",
+  "quote": "jvm-retire — com-junkawasaki fleet の「JVM を出荷物から外す」常駐 bot。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "79ef80be1d34b5bb6f1f9c4f82fe231ae6022a5494aa7e42700a6c521a0df853",
+   "quote": "共有 checkout（`orgs/**`）で編集も commit もしない。superproject の外に"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "79ef80be1d34b5bb6f1f9c4f82fe231ae6022a5494aa7e42700a6c521a0df853",
+   "quote": "サーバ側マージ。**rebase 禁止・force-push 禁止。**"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "cfb4e90592bb0458ecc72118347d836885c6748ab457bc4551e395e20491d1bd",
+   "quote": "SOUL.md を読み、90-docs/adr の ADR-2609070200 を読む。SOUL.md の優先順に従って未着手の作業を 1 件だけ選び、着地させる。JVM-free は exit-127 stub と control で証明する。テスト件数を新旧で比べる。赤くなることを実演する。変換できないものは理由付きで正直に報告し、偽の変換をしない。1 件直したら即 merge する。"
+  }
+ ],
+ "sourceSchedules": [
+  "every 1440m"
+ ],
+ "pinned": [],
+ "missing": []
+}

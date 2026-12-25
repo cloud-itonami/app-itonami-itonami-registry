@@ -1,0 +1,35 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "git-cleanup-ops",
+ "derivedFrom": "sha256-tree:cd520d2883b466cde65a5bf274de58dcf97970715a7557d9e5b1c426ee5d19c0",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: (幹事) handed you work. 1. Run `kbb --backend sci ~/github/wt/ito"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "3c4ee5f94208b35e5bacee2ca1239376580dee59c8230c27324c9b03690afd8e",
+   "quote": "- Murakumo の認証・モデル・容量に問題がある場合は fallback を追加せず、実行を止めて owner に報告する。秘密値を読み出したり、profile 間でコピーしたりしない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "3c4ee5f94208b35e5bacee2ca1239376580dee59c8230c27324c9b03690afd8e",
+   "quote": "`:review` は draft PR まで（merge しない）。稼働中 bot の木（`bot/*` `scout/*` `mktg/*`"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "3c4ee5f94208b35e5bacee2ca1239376580dee59c8230c27324c9b03690afd8e",
+   "quote": "- 削除済み / 退役 repo（`manifest/gftd-retirement.edn`）を「GitHub に無い」からと再作成・再登録しない。"
+  }
+ ],
+ "sourceSchedules": [
+  "10 5 * * *",
+  "41 */3 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "objective"
+ ]
+}

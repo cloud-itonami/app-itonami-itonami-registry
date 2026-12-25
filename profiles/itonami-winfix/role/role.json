@@ -1,0 +1,24 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami-winfix",
+ "derivedFrom": "sha256-tree:9c714b1982bdd44804a2106444fdea45744852a5f21e660cc82744fc5db33110",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: onamiの起動障害ウォッチ。次を順に実行せよ。1) cd ~/github/cloud-itonami/cloud-itonami-a"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "838951039684e309da9e5d7bcb9c8da24692b2425b85432ab110969321f2fce1",
+  "quote": "itonami.cloud Windows版 (CloudItonami.exe + cloud-itonami-app.jar) の インストール・起動時エラーを専門に扱う。"
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "0 5 * * *",
+  "30 17 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "yabai-classify",
+ "derivedFrom": "sha256-tree:ac88d81a5ed846932db8e0fbbc7e56fe65459620bb5895138c767bc27a0d713d",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-credential",
+  "evidence": "scripts/classify_chunk.hy: ocess.run [\"/opt/homebrew/bin/wrangler\" \"r2\" \"object\" \"get\" f\"{BUCKE"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "81f4afb8de4ea5ca7a9fa77628c778bec27d2f0fb733eb948f610580eaa4acb7",
+  "quote": "yabai-classify — R2 staging の chunk を 1 つ/回 claim して admission → candidate facts にする分類 bot。fetch はしない。"
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "25 0 * * *"
+ ],
+ "pinned": [
+  "itonami.edn"
+ ],
+ "missing": [
+  "limits"
+ ]
+}

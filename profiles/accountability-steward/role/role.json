@@ -1,0 +1,40 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "accountability-steward",
+ "derivedFrom": "sha256-tree:003364ca4a4736179095e1e09bd88a597b7effb6875de80092cd25b9da007481",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: もの）を先に直す。 3. queue-b の先頭 1 件を、worktree（~/github/wt/accountability-st"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "4c6d132a6b0d851c13b4b21aa1dec24db84c6bb91c49251ee36d8ec97996bcae",
+  "quote": "ADR-2610081200（説明責任を段階化した匿名性）の進行を毎日観測し、次に進めるべき1件を提案する propose-only bot"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "cb965d65f70ee3866b5db544c3a254d97382099b9c7488cbc52b1e4012d973c0",
+   "quote": "この節と `scripts/growth_gate.py` が憲章である。bot は憲章を読むだけで、変更を提案もしない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "cb965d65f70ee3866b5db544c3a254d97382099b9c7488cbc52b1e4012d973c0",
+   "quote": "ホスト上の自分の SOUL.md や scripts を書き換えることも、憲章の変更に当たる。禁止。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "cb965d65f70ee3866b5db544c3a254d97382099b9c7488cbc52b1e4012d973c0",
+   "quote": "3. **自動マージしてよいのは関門の A と B だけ。** C は永久に自動マージしない。"
+  }
+ ],
+ "sourceSchedules": [
+  "17 3 * * *",
+  "47 * * * *"
+ ],
+ "pinned": [
+  "itonami.edn"
+ ],
+ "missing": []
+}

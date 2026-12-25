@@ -1,0 +1,40 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "physai-cofog-06-3",
+ "derivedFrom": "sha256-tree:201238a97bb40f4b91540237d1dc5d774802e58401c80e49126d1643a735457f",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: tick（1 反復 = 1 増分）。 0. 最初に必ず `kbb --backend sci ~/github/com-ju"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "fb3b9c91f022072a9ab2c46e1dfe83131a50f4fa49b5f5f02ab11a83f70a4090",
+  "quote": "physical-AI bot for cloud-itonami/cloud-itonami-cofog-06.3: runs the repo''s physics simulation every 6 h (tests + probe, ledger), grows the repo by one gated increment a day via murakumo"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "9066f8f75b42c1fe2469dfb3853c86313e778c75433da883fb7069a8757689b2",
+   "quote": "`:count = :expected` で sweep も縮んでいない。通らなければ merge しない —— そのときは理由を報告して終える。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "9066f8f75b42c1fe2469dfb3853c86313e778c75433da883fb7069a8757689b2",
+   "quote": "- **main に直接 push しない。force-push しない。rebase しない。** 着地は `land` だけ。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "9066f8f75b42c1fe2469dfb3853c86313e778c75433da883fb7069a8757689b2",
+   "quote": "- この repo 以外（kotoba-lang/robotics の solver を含む）は編集しない。solver に足りないものは報告に書く。"
+  }
+ ],
+ "sourceSchedules": [
+  "47 3 * * *",
+  "54 3 * * *"
+ ],
+ "pinned": [
+  "itonami.edn"
+ ],
+ "missing": []
+}

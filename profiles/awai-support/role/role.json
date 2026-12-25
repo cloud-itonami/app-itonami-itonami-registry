@@ -1,0 +1,25 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "awai-support",
+ "derivedFrom": "sha256-tree:df3d70c3fd207d327c0fd30f557ea431d3bf1cc1d6715ee99ed16d5554ecbd45",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "b5d99f3b1abb59b0cc7d157b7bfe64a2b1430c853174a37afa4d91b4d6509ec6",
+  "quote": "awai-support: receives support for Awai Network as a whole on behalf of Awai Network LLC. Explains the purpose and shows the consent card; never signs for a sponsor, never holds sponsor keys, never moves real assets. EN devnet only, no schedule."
+ },
+ "limits": [
+  {
+   "file": "profile.yaml",
+   "sha256": "b5d99f3b1abb59b0cc7d157b7bfe64a2b1430c853174a37afa4d91b4d6509ec6",
+   "quote": "awai-support: receives support for Awai Network as a whole on behalf of Awai Network LLC. Explains the purpose and shows the consent card; never signs for a sponsor, never holds sponsor keys, never moves real assets. EN devnet only, no schedule."
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": []
+}

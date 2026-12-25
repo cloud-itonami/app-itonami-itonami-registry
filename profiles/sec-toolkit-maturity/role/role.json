@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "sec-toolkit-maturity",
+ "derivedFrom": "sha256-tree:601bda980cd19459b0c3281280ac9d66ce409fdd808f596d27544dbf12ccda6f",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: .md の「1 反復 = 1 finding」に従う。cd ~/github/kotoba-lang/security-toolkit"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "9386a2d9b98ad329c4981d097e7369b70b3be6863eaf76b5b51c57c732fc784e",
+  "quote": "kotoba-lang security-toolkit (nmap/wireshark/burpsuite 相当 pure cljc) 成熟度 bot: conformance ギャップ潰し + テスト緑維持, 50min cron"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "5eed236c6f707a03ab319f52a015d7cde54dbdd0c822df1bbbb9e0acf654c81d",
+   "quote": "2. 先に `git fetch origin && git merge --ff-only origin/main`(遅れた base で作業しない)"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "5eed236c6f707a03ab319f52a015d7cde54dbdd0c822df1bbbb9e0acf654c81d",
+   "quote": "修正は branch `bot/sec-toolkit-<日時>` から PR。main 直 push 禁止。merge はしない"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "5eed236c6f707a03ab319f52a015d7cde54dbdd0c822df1bbbb9e0acf654c81d",
+   "quote": "(west.yml を手編集しない)"
+  }
+ ],
+ "sourceSchedules": [
+  "every 720m"
+ ],
+ "pinned": [],
+ "missing": []
+}

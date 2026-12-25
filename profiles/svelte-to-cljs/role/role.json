@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "svelte-to-cljs",
+ "derivedFrom": "sha256-tree:6f1649f555aa20a62141fccd73948e67a915240b10332406e48e2ad95f0afa71",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: r bot for the com-junkawasaki west superproject. The script rep"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "5ac6e21ae4618ea698fbd32c4ecdad3830cce24d92897f40b80d976a5c7d0fa0",
+  "quote": "com-junkawasaki superproject (west workspace) の **repo-wide Svelte 廃止** bot。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "5ac6e21ae4618ea698fbd32c4ecdad3830cce24d92897f40b80d976a5c7d0fa0",
+   "quote": "main 直 push・force push は絶対にしない。"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "efd2bd54cddf18ab594fcaa7b7062f30370e251ac2257f31b80029d278c1f494",
+   "quote": "Never push main, never force-push."
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "efd2bd54cddf18ab594fcaa7b7062f30370e251ac2257f31b80029d278c1f494",
+   "quote": "Never read .env or secret files."
+  }
+ ],
+ "sourceSchedules": [
+  "23 3-23/12 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

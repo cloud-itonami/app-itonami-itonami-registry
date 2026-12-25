@@ -1,0 +1,34 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "sec-sentinel",
+ "derivedFrom": "sha256-tree:27be31a040603501fd4d7cb62ec7f76d89caf61ab22b3a4d1b3eb4ebee792df6",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: / amu / kotobase / kototama (superproject: com-junkawasaki). SOUL.md に従"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "34f9d6bd5e9ee4fb3e399f73bdd00dca0face199a6c74e37a24e0450533c45e5",
+   "quote": "(bot/vuln-<日時>)。main 直 push 禁止。merge はしない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "34f9d6bd5e9ee4fb3e399f73bdd00dca0face199a6c74e37a24e0450533c45e5",
+   "quote": "- credential を自分で入力しない。`npm audit fix` の auto-fix は diff を"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "958becfd29daf9311cac4ce98da8f453aade36b88b16a8db5c7623b8070de114",
+   "quote": "検出があれば重大度順に triage: 既存 issue/PR と重複確認 → fix 可能なものは最小 diff (major/minor bump) を branch bot/vuln-<日時> から PR。main 直 push 禁止、merge しない。"
+  }
+ ],
+ "sourceSchedules": [
+  "51 */6 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "objective"
+ ]
+}
