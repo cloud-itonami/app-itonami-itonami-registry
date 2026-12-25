@@ -1,0 +1,21 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kotobase-eng",
+ "derivedFrom": "sha256-tree:35ac5f33759badcb7655d74082b62f4ebe14673461f5b9e773883e7ac75cf9c0",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "9b5ed70eb41bd188faae1a0d3b5a46b318aa37da3b3c4d5f00178745dec01c67",
+  "quote": "kotobase engineer"
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "hiraku-kyozai",
+ "derivedFrom": "sha256-tree:ff22b01e1ba0939ae1538a32406eb9b24021fa8d5ed51cddcb0e5ec2929e83c8",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-recipient",
+  "evidence": "SOUL.md: 公開はしない。`ready/` に入った教材を公開するかは operator が決める。"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "af425b18dff75260b4d55a1ccdc1f4a6cffe9da4a8f893224c355e65ed5c947c",
+  "quote": "hiraku-kyozai: writes one learning material per tick (やさしい日本語 / multilingual / age-staged) with kotoba LLM for children, youth and guardians facing information gaps; a script gate checks stereotypes, engagement bait and fabricated contacts."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "9ec30ab0c409dd20ac36c1598b2b263686b8990e7628a16aa6bf147d5170880e",
+   "quote": "- 公開はしない。`ready/` に入った教材を公開するかは operator が決める。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "9ec30ab0c409dd20ac36c1598b2b263686b8990e7628a16aa6bf147d5170880e",
+   "quote": "承認 prompt を出す操作をしない。"
+  }
+ ],
+ "sourceSchedules": [
+  "30 9,17 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

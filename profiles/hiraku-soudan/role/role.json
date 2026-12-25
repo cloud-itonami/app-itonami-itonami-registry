@@ -1,0 +1,25 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "hiraku-soudan",
+ "derivedFrom": "sha256-tree:dc7f410004bcf564d665af3b83738f419e96165c3544396e2af7b6cc6dc930b1",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "28f59612964c7462467203b38035c170b462b180c6171d78092542b5730f08e9",
+  "quote": "hiraku-soudan: consultation chat bot for children, youth, guardians and teachers; safety-first, grounded only in the ao-hiraku catalog, stores nothing about the person."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "2aa05fbccc306ebed7057531002c668ffc220c3e3d2e9af045c9d01182450a3d",
+   "quote": "- 外部への送信・投稿・申込を代行しない。"
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": []
+}

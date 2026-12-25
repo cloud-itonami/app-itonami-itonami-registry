@@ -1,0 +1,17 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kotobase-qa",
+ "derivedFrom": "sha256-tree:e6094e40347410588712f950d03eae4a10b50fc6b08250d122d840fafd5db635",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "objective",
+  "limits"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "chain-amano-dns",
+ "derivedFrom": "sha256-tree:53dc543a6521ed64c3e4868c8191acd147224d065377ef9fe4d1a894c8fd3a96",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-old-host",
+  "evidence": "scripts/dns_evidence.py: hosts = [ (\"w1\", \"http://[address]\"), (\""
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "7580c432905f8639cad79d8bde275bfa6921d4101cf63df4e6dfd9c7471433d9",
+  "quote": "Self-hosted DNS & Content-Addressed Web mesh operator for amano app-chain."
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "0 */2 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

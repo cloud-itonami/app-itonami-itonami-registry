@@ -1,0 +1,33 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "dougaka",
+ "derivedFrom": "sha256-tree:8d6d3c8334348605aeb57138ecf0014312a4cb0e8390597321d13f487dc72559",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: 順（dougaka-vector の publish 経路、~/github/com-junkawasaki/orgs/cloud-it"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "1a1a7b3fb51206d58083e258ff4598ad980fbe33701d3524d345036450ad4a12",
+  "quote": "dougaka: video creation bot. Produces original works, including VR-free rhythm fitness workouts, and publishes through the governed aozora.app path for ATProto distribution."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "974ca716475595be66401f23317dea044b566ddcfcaeafefe74ccd0527c84bfc",
+   "quote": "- TV 向けの横長本編と ATProto で見つけてもらう縦長ティーザーを別成果物として設計する。横長版は既存の landscape 経路で出力・実再生を確認し、動画 catalog の 9:16 制約を暗黙に変更しない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "974ca716475595be66401f23317dea044b566ddcfcaeafefe74ccd0527c84bfc",
+   "quote": "- 投稿文・完成動画・サムネイル・音源の権利情報を公開前の確認対象として揃える。既存の phase/approval grant と DougakaGovernor の hard gate を通らない公開はしない。"
+  }
+ ],
+ "sourceSchedules": [
+  "0 11 * * *",
+  "0 6 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

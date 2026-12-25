@@ -1,0 +1,34 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "linux-parity",
+ "derivedFrom": "sha256-tree:b9ab47f13eb9c05e0f38f45f835dfa3ef8d74fdab4838be0dae2b8d89f7f64dc",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: 現状を報告して終了すること (次の反復に引き継ぐ。状態は worktree の untracked file か ~/.herm"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "cd1af85a5f733a4994dff479d1aa009db31cb94175e8e47479019386a73b6d50",
+   "quote": "- 1 run = 最大 1 PR。topic branch（`bot/parity-<日時>`）。main 直 push・force-push 禁止。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "cd1af85a5f733a4994dff479d1aa009db31cb94175e8e47479019386a73b6d50",
+   "quote": "- superproject 本体 `orgs/` を直接編集しない（専用 worktree のみ）"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "767d25489443d97eea1f5743af26794813a84b2b3212a21a926873ac824fd162",
+   "quote": "- branch bot/parity-<日時>、1 PR、merge はしない (kotoba-merger の仕事)。"
+  }
+ ],
+ "sourceSchedules": [
+  "37 2 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "objective"
+ ]
+}

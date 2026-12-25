@@ -1,0 +1,26 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "yabai-staging",
+ "derivedFrom": "sha256-tree:ae57ecfe3011308d92cfabdb6f69fbb269e325b19876a6a4cc2733f43e7fa233",
+ "purpose": {
+  "kind": "merged",
+  "reason": "same-job",
+  "evidence": "both fetch the same three abuse feeds",
+  "into": "yabai-intel"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "ad2f9edc8c47471c28a2c672757ec952cd810223d349b99bd96a78b3e0da63f9",
+  "quote": "R2 `ai-gftd-staging` バケットへ大規模 dataset を chunk 保存する fetcher bot。"
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "40 16 * * *"
+ ],
+ "pinned": [
+  "itonami.edn"
+ ],
+ "missing": [
+  "limits"
+ ]
+}

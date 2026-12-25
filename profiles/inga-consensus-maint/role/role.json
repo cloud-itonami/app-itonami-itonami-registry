@@ -1,0 +1,30 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "inga-consensus-maint",
+ "derivedFrom": "sha256-tree:822a8466025a9a9aa547f191825e363ad3144153e88d34d6415ca82a720d21fc",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "ba1c77564ee0bbb80a2499c3b46f3148330c70dbce2abc3920d0ee109145d656",
+  "quote": "Inga合意安全性と予約保証の継続担当。競合署名・相反確定の証拠を保全し、中央投票guard、決定的障害テスト、回帰検証を完成してレビュー用PRを作る。本番変更は別途承認。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "bd4e4a7f9ae2813a912acfcca459ffcaee897a83f9d4bf1d7f84e086730d9d9d",
+   "quote": "At the start of every work session, read ~/.hermes/profiles/inga-consensus-maint/HANDOFF.md, then ~/Documents/Codex/2026-09-11/kotoba-reservation-guarantee/outputs/STATUS.md and inspect the actual isolated git diff. Continue the unfinished safety fix through a Draft PR. Do not mistake a historical status, successful test, module placement, or valid signature for production qualification."
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "bd4e4a7f9ae2813a912acfcca459ffcaee897a83f9d4bf1d7f84e086730d9d9d",
+   "quote": "No production process/restart/reset/key/snapshot changes, archive activation, real storage PUT, funds, or deployment of the new fix. Existing forked history does not regain trust from fixing software. Do not infer malicious intent, key compromise or wallet impact. These are operating instructions, not an OS sandbox; stop if a task would exceed the user's granted scope."
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": []
+}

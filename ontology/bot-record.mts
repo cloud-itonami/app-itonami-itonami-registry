@@ -23,6 +23,16 @@ export const DIMENSIONS = [
 export type Dimension = (typeof DIMENSIONS)[number];
 export const STATUSES = ["pass", "partial", "fail", "unmeasured", "not-applicable"] as const;
 export type Status = (typeof STATUSES)[number];
+/**
+ * Profiles taken out of the registry because their files are not for readers. The reason stays public, the files do
+ * not: each has one `retired-profile` record and no entry in profiles/, so it is not counted as registered.
+ */
+export const WITHDRAWN: Readonly<Record<string, { readonly reason: string; readonly decision: string }>> = {
+  "zap-scanner": {
+    reason: "withdrawn: its pinned files hold personal data and names of internal credential stores, and its source repository is private",
+    decision: "docs/evidence/awai-4687-zap-scanner-files-decision.json",
+  },
+};
 export const KINDS = ["registry-profile", "retired-profile", "manimani-dot"] as const;
 export type Kind = (typeof KINDS)[number];
 /** A run counts as current when it is at most this old at the time of observation. */
@@ -99,7 +109,7 @@ export function score(d: Readonly<Record<Dimension, Measurement>>): { score: num
   };
 }
 
-export interface PinnedManifest { readonly id: string; /** The entry has a generated run/ folder (ADR 0022). */ readonly generatedRun?: boolean; readonly profile: { readonly repository: string; readonly commit: string; readonly storage?: "registry"; readonly files: readonly { readonly path: string }[] } }
+export interface PinnedManifest { readonly id: string; /** The entry has a generated run/ folder (ADR 0022). */ readonly generatedRun?: boolean; /** profiles/<id>/role/ of a profile that does not run (ADR 0025): its files, and the facts its source lacks. */ readonly role?: { readonly files: readonly string[]; readonly missing: readonly string[] }; readonly profile: { readonly repository: string; readonly commit: string; readonly storage?: "registry"; readonly files: readonly { readonly path: string }[] } }
 
 /** What the registry itself can prove about a profile, from its pinned file list. */
 export function fromManifest(m: PinnedManifest): Pick<Record<Dimension, Measurement>, "typedProfile" | "authority"> {
@@ -109,13 +119,17 @@ export function fromManifest(m: PinnedManifest): Pick<Record<Dimension, Measurem
     typedProfile: files.has("itonami.edn") ? { status: "pass", detail: "itonami.edn pinned", evidence } : { status: "pass", detail: "itonami.edn generated from the pinned files", evidence: `profiles/${m.id}/run/itonami.edn` },
     authority: { status: "pass", detail: "role authority generated, each right quoted from the source", evidence: `profiles/${m.id}/run/yakuwari.edn` },
   };
+  const written = (f: string) => m.role?.files.includes(f) ?? false;
+  const lacking = m.role?.missing.length ? `; ${m.role.missing.join(" and ")}` : "";
   return {
     typedProfile: files.has("itonami.edn")
       ? { status: "pass", detail: "itonami.edn pinned", evidence }
-      : { status: "partial", detail: "hermes layout only, no itonami.edn", evidence },
+      : written("itonami.edn") ? { status: "pass", detail: "itonami.edn generated from the pinned files, starts nothing", evidence: `profiles/${m.id}/role/itonami.edn` }
+      : { status: "partial", detail: `hermes layout only, no itonami.edn${lacking}`, evidence },
     authority: files.has("yakuwari.edn")
       ? { status: "pass", detail: "role authority in yakuwari.edn", evidence }
-      : { status: "partial", detail: "registry default blocked, no yakuwari.edn", evidence: `profiles/${m.id}/itonami.json` },
+      : written("yakuwari.edn") ? { status: "pass", detail: "everything blocked, limits quoted from the source", evidence: `profiles/${m.id}/role/yakuwari.edn` }
+      : { status: "partial", detail: `registry default blocked, no yakuwari.edn${lacking}`, evidence: `profiles/${m.id}/itonami.json` },
   };
 }
 
@@ -129,6 +143,13 @@ export function sourceFiles(m: PinnedManifest, reach: Reach | undefined): Measur
   return reach === "readable"
     ? { status: "pass", detail: "pinned commit readable in the public source repository", evidence }
     : { status: "fail", detail: `source repository ${reach}, and the registry holds no copy`, evidence };
+}
+
+/** The record of a profile that was withdrawn: nothing about it is measured, and the reason is on every line. */
+export function withdrawnRecord(id: string): BotRecord {
+  const { reason, decision } = WITHDRAWN[id]!;
+  const dimensions = Object.fromEntries(DIMENSIONS.map((d) => [d, { status: "not-applicable", detail: reason }])) as Record<Dimension, Measurement>;
+  return { id, kind: "retired-profile", source: decision, dimensions, ...score(dimensions) };
 }
 
 export function lastRun(at: string | undefined, observedAt: string, evidence: string): Measurement {
@@ -202,6 +223,10 @@ export function validateBotRecords(doc: BotRecords, manifests: readonly PinnedMa
   for (const r of doc.records) {
     if (r.kind === "registry-profile" && !known.has(r.id)) fail(`record of a profile the registry does not hold: ${r.id}`);
     if (r.kind === "retired-profile" && known.has(r.id)) fail(`retired record of a registered profile: ${r.id}`);
+  }
+  for (const id of Object.keys(WITHDRAWN)) {
+    if (known.has(id)) fail(`withdrawn profile is registered again: ${id}`);
+    if (JSON.stringify(byId.get(id)) !== JSON.stringify(withdrawnRecord(id))) fail(`withdrawn profile without its record: ${id}`);
   }
   if (JSON.stringify(summarize(doc.records)) !== JSON.stringify(doc.summary)) fail("summary is not derived from the records");
 }

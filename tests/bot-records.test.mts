@@ -1,13 +1,13 @@
 import assert from "node:assert/strict";
-import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { test } from "node:test";
-import { fromManifest, lastRun, score, sourceFiles, summarize, validateBotRecords, type BotRecord, type BotRecords, type PinnedManifest } from "../ontology/bot-record.mts";
+import { fromManifest, lastRun, score, sourceFiles, summarize, validateBotRecords, WITHDRAWN, type BotRecord, type BotRecords, type PinnedManifest } from "../ontology/bot-record.mts";
+import { manifests as pinnedManifests } from "../scripts/bot-purpose.mts";
 
 const ROOT = join(import.meta.dirname, "..");
 const read = (p: string) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
-const manifests: PinnedManifest[] = readdirSync(join(ROOT, "profiles")).filter((id) => existsSync(join(ROOT, "profiles", id, "manifest.json")))
-  .map((id) => ({ ...read(`profiles/${id}/manifest.json`), generatedRun: existsSync(join(ROOT, "profiles", id, "run")) }));
+const manifests: PinnedManifest[] = pinnedManifests();
 const published = (): BotRecords => read("catalogs/bot-records.json");
 /** Changes one record and rebuilds what is derived, so only the rule under test can refuse it. */
 function edit(id: string, change: (r: any) => void): BotRecords {
@@ -62,4 +62,16 @@ test("a run older than seven days is only partial", () => {
   assert.equal(lastRun("2026-12-24T00:00:00Z", "2026-12-24T12:00:00Z", "x").status, "pass");
   assert.equal(lastRun("2026-11-20T00:00:00Z", "2026-12-24T12:00:00Z", "x").status, "partial");
   assert.equal(lastRun(undefined, "2026-12-24T12:00:00Z", "x").status, "unmeasured");
+});
+test("a withdrawn profile keeps its reason and cannot come back unseen", () => {
+  const id = Object.keys(WITHDRAWN)[0]!;
+  const without = published() as any;
+  without.records = without.records.filter((r: BotRecord) => r.id !== id);
+  without.summary = summarize(without.records);
+  assert.throws(() => validateBotRecords(without, manifests), /withdrawn profile without its record/);
+  assert.throws(() => validateBotRecords(published(), [...manifests, { ...manifests[0]!, id }]), /withdrawn|without a record/);
+});
+test("every registered profile has files a reader can get", () => {
+  const unreadable = published().records.filter((r) => r.kind === "registry-profile" && r.dimensions.sourceFiles.status !== "pass");
+  assert.deepEqual(unreadable.map((r) => r.id), []);
 });

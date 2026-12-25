@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "awai-store-removal",
+ "derivedFrom": "sha256-tree:0c0dbf0d7b0ddbf7bf8f1c20a0642048f27e7d8373560799230e1050c9afd043",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: olations.py を 1 回実行し、PICK された repo の state-store binding を 1 件撤去"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "adcd62bf692487089fc359c19ef135703315b7fc3c6b4d6718fd80c148a3c235",
+  "quote": "network-awai D1/DO/KV binding removal driver (ADR-2609132007): one repo per tick, read source, migrate to R2, verify, PR + merge. propose-only for deploy."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "2cf4e9b61e1392209a99791ebe567717bd62ae1b9372eafab75a6bbd7bacab26",
+   "quote": "(main 直 push 禁止)。merge 後 superproject の west pin を前進"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "2cf4e9b61e1392209a99791ebe567717bd62ae1b9372eafab75a6bbd7bacab26",
+   "quote": "- deploy は propose のみ (live worker への wrangler deploy は owner 承認待ち、"
+  },
+  {
+   "file": "profile.yaml",
+   "sha256": "adcd62bf692487089fc359c19ef135703315b7fc3c6b4d6718fd80c148a3c235",
+   "quote": "network-awai D1/DO/KV binding removal driver (ADR-2609132007): one repo per tick, read source, migrate to R2, verify, PR + merge. propose-only for deploy."
+  }
+ ],
+ "sourceSchedules": [
+  "41 */2 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

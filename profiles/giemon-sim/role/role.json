@@ -1,0 +1,30 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "giemon-sim",
+ "derivedFrom": "sha256-tree:5b7fa9681b7c5c4030c766de242f960dc04f9d827335db5046c2257b7d62d04c",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "a8306f09b3fba09c0174ee4dc645520cfd521a03051e5e48fc6caa16b9b466e1",
+  "quote": "giemon シミュレーション学習成熟ループ: giemon-sim (15-30min cron cowork)"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "ea65b52e6d46e9f74097dbf8fbcccb75112fa810778cee381a62fa88d682e8fd",
+   "quote": "権限: giemon/kami-engine へのコード変更可 (PR ベース)。実機への送信は一切しない"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "ea65b52e6d46e9f74097dbf8fbcccb75112fa810778cee381a62fa88d682e8fd",
+   "quote": "(policy, not control の境界)。giemon-sim-falsify/rank/bench/maint の権限を持たない。"
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": []
+}

@@ -1,0 +1,17 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami-souji",
+ "derivedFrom": "sha256-tree:70a3fc6c387c3adead521d508c73b031e5bd4310aa5327ef839ec2156ba1c5b7",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "objective",
+  "limits"
+ ]
+}

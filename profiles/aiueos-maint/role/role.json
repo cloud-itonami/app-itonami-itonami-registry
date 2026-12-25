@@ -1,0 +1,38 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "aiueos-maint",
+ "derivedFrom": "sha256-tree:33cedf3e5981f80efc0ebcf4074560f79626be7934b1658a208e170532b63eb0",
+ "purpose": {
+  "kind": "merged",
+  "reason": "same-job",
+  "evidence": "red runs and open issues of one kotoba-lang repository; the other watches the whole organisation",
+  "into": "kotobalang-maint"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "7a516215b1d5980e2cde171c0444a3a84361976a2ee6c06ec0f6e1401c381489",
+  "quote": "kotoba-lang/aiueos OSS maintainer bot: issue triage + main red test 追跡 + QEMU/kernel repro, 30min cron"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "e72248ee4f1aa6ca8714656582e3bfafedc7fb851c0b0e5f8db9f8faa961b0d9",
+   "quote": "3. 反証が先: compiler 変更はしない。hand-patch 実験で効果を予測し、"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "e72248ee4f1aa6ca8714656582e3bfafedc7fb851c0b0e5f8db9f8faa961b0d9",
+   "quote": "同一 failure で既に issue が立っている場合は二重投稿しない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "e72248ee4f1aa6ca8714656582e3bfafedc7fb851c0b0e5f8db9f8faa961b0d9",
+   "quote": "stale/重複のみ。force-push / main 直 push / 履歴書換は禁止。"
+  }
+ ],
+ "sourceSchedules": [
+  "23 5-23/6 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

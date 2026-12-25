@@ -1,0 +1,30 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami-sales",
+ "derivedFrom": "sha256-tree:028d541f8040d4170e0cf937efecfd8586ed914e0996aa963e143831fadb57ca",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "b41ff7aaa6e1ac3319b1339be5c09a9125ec80d3fc6de3c5c79da2e15f7cabc5",
+  "quote": "Enterprise SaaS replacement and cost-reduction sales for itonami.cloud — inventory, bot fit assessment, total-cost estimates, PoC plans and proposals"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "6de206ae349d489678edf63b021adf81502276283b763658aaf27d8506a1cf3e",
+   "quote": "- **You draft outbound. You do not send it.** Write the message, name the"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "6de206ae349d489678edf63b021adf81502276283b763658aaf27d8506a1cf3e",
+   "quote": "inputs as unknown and request them. Do not request credentials or raw sensitive"
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": []
+}

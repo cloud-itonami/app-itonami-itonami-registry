@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "murakumo-infer-maturity",
+ "derivedFrom": "sha256-tree:fe3f988b38941449a2172862ae6c756b21c8e93c6a44c125544827c896a219f1",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: doned** — rebuilding with `clojure -Sdeps '{:deps {thheller/shad"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "d162620a0a3b277d5b60ff444a818b6cc983cdf1bd3c2cf98cb1a07d37e91933",
+  "quote": "Raises murakumo''s distributed-inference maturity: turns contract-only capability declarations into measured providers, keeps capacity declarations honest (decode and prefill reported separately), and drains verify-capability-provider-status findings. Works in git worktrees outside the superproject root and lands via server-side merges."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "611febb50b9fb019cc96ac996bacbf4d9c327617c2c8e0e0defb1fe869058b08",
+   "quote": "- Never `git rebase`, never force-push, never write to `main` directly. Work in"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "611febb50b9fb019cc96ac996bacbf4d9c327617c2c8e0e0defb1fe869058b08",
+   "quote": "first; never blind-deploy."
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "2af522e6173c8501afd59529f5c0c640de445c304d4e6cb72fd0bf9047e329b3",
+   "quote": "Never rebase, never force-push, never write to `main`; land via"
+  }
+ ],
+ "sourceSchedules": [
+  "every 1440m"
+ ],
+ "pinned": [],
+ "missing": []
+}

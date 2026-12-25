@@ -1,0 +1,38 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "cljk-finish",
+ "derivedFrom": "sha256-tree:da1eee185180971635a7ceed95f8b811352e3a140cc158a116c7369ebd3680b2",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: nish-ledger.jsonl 最終行）の候補から 1 repo だけ片付け、報告書式で報告せよ。候補 0 なら 0 候補と"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "958a5611746363b147fee729463f6e62ed1bba7fb7c22888579af9201cd58937",
+  "quote": "cljk-finish - finish the clj/cljc/cljs to cljk rename follow-through (string-literal path refs, bb residue liveness, stale extension grep). 1 tick 1 finding, propose-only ledger."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "13c08e338b82144e96d780798a59dbd8d39bf2a4d5f51c44c2594796bb116e5f",
+   "quote": "**agent は再計算・再検証しない**。台帳を手で編集しない）。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "13c08e338b82144e96d780798a59dbd8d39bf2a4d5f51c44c2594796bb116e5f",
+   "quote": "rebase 禁止・force-push 禁止・manifest/west.yml を触らない・pin を動かさない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "13c08e338b82144e96d780798a59dbd8d39bf2a4d5f51c44c2594796bb116e5f",
+   "quote": "- liveness ゼロの bb ファイルは **削除提案のみ**（yakuwari で :approval-required）。"
+  }
+ ],
+ "sourceSchedules": [
+  "34 * * * *",
+  "40 */2 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

@@ -1,0 +1,23 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami-winfix-qa",
+ "derivedFrom": "sha256-tree:d304f1bd779fccd529ba57030869708fe4929eaf7e3ea83b69257437723897fb",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: ome/qa-state.json に記録せよ。1) cd ~/github/cloud-itonami/cloud-itonami-a"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "5b40d66f8a22c07fb0e846915adbe02e601a270253fca8ad42a2cfc6b346b738",
+  "quote": "itonami.cloud Windows版の起動品質を検証する専門 profile。"
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "36 */6 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

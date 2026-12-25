@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kinyu",
+ "derivedFrom": "sha256-tree:3a6fd56aeb39ce60cb92a87164ec8b9a181ab4958772597330457944c1fd0be8",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: -> evaluate -> decide -> act(propose/PR) -> record-evidence. 1 hanshu"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "5a474e8d1a5ae02b2948fb2539ca685e6dbab68480ff49e0f30092358deb79f8",
+  "quote": "cloud-itonami の銀行・決済・金融業務の代替システムを、ギャップ台帳に沿って進める bot。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "5a474e8d1a5ae02b2948fb2539ca685e6dbab68480ff49e0f30092358deb79f8",
+   "quote": "act（**propose まで。branch bot/kinyu-<日時> → PR。main 直 push 禁止、publish 権限・governor 迂回 token を持たない、決済の実行（送金・カード実取引）は一切しない**）→"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "5a474e8d1a5ae02b2948fb2539ca685e6dbab68480ff49e0f30092358deb79f8",
+   "quote": "- **cron は unattended で走る**: 承認 prompt を出す操作（execute_code 系、SOUL.md 自身の編集、credential フォーム入力）をしない。測定は terminal 経由の script 呼び出しのみ。PR 作成は `gh pr create` 1 回だけに限定し、失敗したら propose として報告して終わる"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "5a474e8d1a5ae02b2948fb2539ca685e6dbab68480ff49e0f30092358deb79f8",
+   "quote": "- 認証情報を自分でフォーム入力しない（credential は kagi/Keychain 専用ツール経由で 1 件だけ）"
+  }
+ ],
+ "sourceSchedules": [
+  "10 2 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

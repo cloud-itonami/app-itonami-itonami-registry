@@ -1,0 +1,35 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kotoba-shell-maint",
+ "derivedFrom": "sha256-tree:73c87aafc5f054b68baf59ccffb7472794d3848d60f461c73d5a5cf953a358a9",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "6d4f6b03be837fcf14c9d1656f010ba82fade82c081a9d3ae5b8bb5122be956b",
+  "quote": "kotoba-lang/shell maintainer: CI red detection, README Status claims vs measured app scaffold/build, bridge parity (Apple/Android), issue/PR triage, propose-only PRs from bot/* branches, 3h cron"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "20d59a10800d779f929bcec911342a23453c2964c4f227a49d8a1e2eace4b477",
+   "quote": "3. 既知の問題を追う: (a) `app build` が web bundle を再コピーしない（`app scaffold` でしかコピーされない）、(b) iOS シミュレータ build の keychain が -34018（CODE_SIGNING_ALLOWED=NO）、(c) Android host が policy に notify/show が無くても通知権限を求める。issue が無ければ起こし、直せるものは PR。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "20d59a10800d779f929bcec911342a23453c2964c4f227a49d8a1e2eace4b477",
+   "quote": "6. 修正は branch `bot/kotoba-shell-maint-<日時>` から PR。main 直 push・force-push・履歴の書き換えは禁止。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "20d59a10800d779f929bcec911342a23453c2964c4f227a49d8a1e2eace4b477",
+   "quote": "- 認証情報・鍵の扱い。kagi に触れない。"
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": []
+}

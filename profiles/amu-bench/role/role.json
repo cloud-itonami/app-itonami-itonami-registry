@@ -1,0 +1,27 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "amu-bench",
+ "derivedFrom": "sha256-tree:7e312f4a9e50f6c8111e136c17e1452c8dc135dca5ed518f8859b81b2e4b03db",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: ) なら測定せず「host busy (数値)」だけを docs/codegen-coscientist.md の当該仮説 evidence に残して報告して終了。 -"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "b11ee660ba3c4fb5a840845447b5a2432fc4087dfa3ee95b35b0af58b8c965fe",
+  "quote": "amu co-scientist cowork: perfgate/bench 実行と quiet gate 監視専門, 15min cron"
+ },
+ "limits": [
+  {
+   "file": "cron/jobs.json",
+   "sha256": "ab3709beb8b7b8b411cf7905afce9b5651c6f4f3d5ae2389a443903d90ca76e9",
+   "quote": "- compiler 変更はしない。測定条件 (host, load, n, ABBA) を evidence に添える。"
+  }
+ ],
+ "sourceSchedules": [
+  "7 1-23/3 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

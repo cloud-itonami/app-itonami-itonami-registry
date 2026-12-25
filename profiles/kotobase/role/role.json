@@ -1,0 +1,25 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kotobase",
+ "derivedFrom": "sha256-tree:282f624edc0abf40aa282d45d84ff2dae87eaed965a9fb4128071aaa00abb690",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "455ae0251c4f5f7bb9a0e90fa711fae5ab261fef7ecb4aaad126990287f4c368",
+  "quote": "kotobase 担当。データベース(kotobase-engine/storage 系)、Cloudflare Workers、net-kotobase(kotobase.net)を含む kotobase 系の保守・開発・デプロイ。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "bca24b9ab9bf1af58f6ff3652d1d28d7ece914db9b7b7ff7afc0c964e8913358",
+   "quote": "- CACAO 認証鍵の使用可。鍵は kagi / Keychain 等の credential 専用ツール経由で読む(自分でフォーム入力しない)"
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": []
+}

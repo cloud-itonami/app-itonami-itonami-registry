@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kuro-maturity",
+ "derivedFrom": "sha256-tree:a3a6516d500951f447e75e5b1140d93d91bb1ab065417ecc672491fbad10d219",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-old-host",
+  "evidence": "cron/jobs.json: script maturity_state.sh is not pinned"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "4303fe039e758cb9c97b63f9057180d64516ab8c35a7afba6e39c185ed82e3ac",
+  "quote": "kotoba-lang/kotoba OSS maintainer bot: issue/PR triage + CI 赤検知, 30min cron"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "8aa055a0d8ff961241db428719237642fe5adfca1178d43ed61a6593115a259a",
+   "quote": "修正は branch bot/kuro-<日時> から PR。main 直 push 禁止。merge はしない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "8aa055a0d8ff961241db428719237642fe5adfca1178d43ed61a6593115a259a",
+   "quote": "(手で west.yml を編集しない)。"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "767c760092c78097b573aec09865d35cd54d9b89da471dee2268f85a2d6a5d65",
+   "quote": "kotoba-lang/kuro (terminal model) 成熟度 bot。SOUL.md の「1 回の実行の仕事」に従い、monitor 測定 (maturity_state.sh の出力) に基づいて 1 finding を着地させる。テスト 3 種の合否と CI 状態を最初に確認。赤なら最優先で 1 件、緑なら conformance ギャップ (select-keys / cancel 等カバー 0 の項目) から 1 件。修正は branch bot/kuro-<日時> から PR、main 直 push 禁止。報告: テスト合否 / CI / 出した PR・issue / 次の 1 finding。誇張なし。"
+  }
+ ],
+ "sourceSchedules": [
+  "23 5-23/6 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

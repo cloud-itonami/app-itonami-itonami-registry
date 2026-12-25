@@ -18,9 +18,10 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
 import {
-  BOT_RECORDS_SCHEMA, DIMENSIONS, fromManifest, lastRun, score, sourceFiles, summarize, validateBotRecords,
+  BOT_RECORDS_SCHEMA, DIMENSIONS, fromManifest, lastRun, score, sourceFiles, summarize, validateBotRecords, withdrawnRecord, WITHDRAWN,
   type BotRecord, type BotRecords, type Dimension, type GoalRecord, type Measurement, type PinnedManifest, type Reach,
 } from "../ontology/bot-record.mts";
+import { manifests as pinnedManifests } from "./bot-purpose.mts";
 
 const ROOT = join(import.meta.dirname, "..");
 const OUT = join(ROOT, "catalogs/bot-records.json");
@@ -109,6 +110,7 @@ function build(manifests: readonly PinnedManifest[], opt: Record<"goals" | "runs
       { typedProfile: na, sourceFiles: na, authority: na, scheduler: na, lastRun: runMeasure(id), evaluation: na, boundApp: na, disclosure: na },
       goalRecord(goal, runsOf(goal.profile))));
   }
+  records.push(...Object.keys(WITHDRAWN).map(withdrawnRecord));
   const active = new Set((read(opt.timers) as { activates: string }[]).map((t) => t.activates.replace(/\.service$/, "")));
   for (const file of readdirSync(opt.dots, { recursive: true, encoding: "utf8" }).filter((f) => f.endsWith("-dots-receipt.json")).sort()) {
     const doc = read(join(opt.dots, file));
@@ -150,8 +152,7 @@ const { values } = parseArgs({ options: {
   check: { type: "boolean" }, goals: { type: "string" }, runs: { type: "string" }, dots: { type: "string" },
   timers: { type: "string" }, sources: { type: "string" }, "observed-at": { type: "string" },
 } });
-const manifests: PinnedManifest[] = readdirSync(join(ROOT, "profiles")).sort()
-  .filter((id) => existsSync(join(ROOT, "profiles", id, "manifest.json"))).map((id) => ({ ...read(join(ROOT, "profiles", id, "manifest.json")), generatedRun: existsSync(join(ROOT, "profiles", id, "run")) }));
+const manifests: PinnedManifest[] = pinnedManifests();
 if (!values.check) {
   for (const k of ["goals", "runs", "dots", "timers", "sources", "observed-at"] as const) if (!values[k]) throw new Error(`--${k} is required`);
   writeFileSync(OUT, JSON.stringify(build(manifests, values as never), null, 1) + "\n");

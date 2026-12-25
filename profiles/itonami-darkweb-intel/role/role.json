@@ -1,0 +1,21 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami-darkweb-intel",
+ "derivedFrom": "sha256-tree:253372af780e26a4fac5eddb1a6276baaf4b837c7acadc2138f0cfcf3a0c4b75",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "1f0b3dd5aa870008b0eb4460d25ded38b380ef44b2d6f2fc8c95c8a779664eb5",
+  "quote": "darkweb-intel: Tor 経由の .onion 公開面 ingest (ahmia 検索 → R2/hyakka 台帳)"
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

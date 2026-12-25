@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "fleet-alloc",
+ "derivedFrom": "sha256-tree:0cc0d9b303b4c27f3b51bff6af3585b73a67a6ed0fc4ed3d4edd64535a288b05",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-old-host",
+  "evidence": "scripts/cron-econ-audit.hy: IR ((. os.path expanduser) \"~/.hermes/profiles\")) (setv DAYS (int ("
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "c31dd8ce6b93faf1cf34c3f28fe6c37975195578e63850ba01130956317826da",
+  "quote": "murakumo fleet（mac-mini 群）の計算資源を、実測データに基づいて最適分配するための bot。"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "c31dd8ce6b93faf1cf34c3f28fe6c37975195578e63850ba01130956317826da",
+   "quote": "act（**propose まで。assign 実行は murakumo / operator。publish 権限・governor 迂回 token を持たない**）→"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "c31dd8ce6b93faf1cf34c3f28fe6c37975195578e63850ba01130956317826da",
+   "quote": "- append-only 台帳を手で編集しない"
+  }
+ ],
+ "sourceSchedules": [
+  "0 6 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

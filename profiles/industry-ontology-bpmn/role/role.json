@@ -1,0 +1,27 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "industry-ontology-bpmn",
+ "derivedFrom": "sha256-tree:7fda792be382c85c44d372be087ccf1ad794ad1734c5fe69b964aed35139b4a8",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "scripts/industry_ontology_bpmn_evidence.py: rt os import sys import glob SUPERPROJECT = \"~/github/com-junkawasaki\""
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "bb6eb0d79825f6ce52dc02467aa4cb32ede9387a8cfb45b0db013d73627927f7",
+  "quote": "industry-ontology-bpmn — 全産業 (ISIC 21 大分類 A〜U / 467 blueprint) の現状分析と改善活動を行い、オントロジー (wiki.yataverse.com) と BPMN プロセス定義 (app-bpmn) を記録・提案する bot"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "1dec2848cda53cc55f0dbabbb849d6fd06c0635112c6ff69d4b7ac924990cac8",
+   "quote": "- main 直 push / force-push / 本役割外アクターへの編集禁止。"
+  }
+ ],
+ "sourceSchedules": [
+  "0 6 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

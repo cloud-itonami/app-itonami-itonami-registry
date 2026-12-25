@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "aiueos-cfree",
+ "derivedFrom": "sha256-tree:2350f4c2484de8682b249be643339bf8f99bee9498413c1aedcdebdfe4b5cba7",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: ueos kernel C-free programme (ADR-0220) 進行 bot。 あなたは 1 反復で「次の 1"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "6c898805a6a4f67ad042e1f8bb14376a8da53f608a5ee61375ca6749ff19be7b",
+  "quote": "aiueos kernel C-free programme (ADR-0220): 1 step per tick, monitor-gated cron"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "e47418b86210b98739fdbf4509aaf6a85081937e40f9349a9f2ed8e84a475874",
+   "quote": "3. **履歴保全** — `codex/pure-native-k16` を force-push しない。main 直 merge /"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "78027983b44ea67ef668ed5b5da2b820bcabdf992e6461f9ca0ff15e3f1d3dc0",
+   "quote": "branch は `git switch -c cfree/<step>` を origin/main から。**force-push / rebase 禁止。**"
+  }
+ ],
+ "sourceSchedules": [
+  "30 3,15 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

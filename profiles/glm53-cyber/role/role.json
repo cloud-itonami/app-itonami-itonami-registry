@@ -1,0 +1,21 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "glm53-cyber",
+ "derivedFrom": "sha256-tree:92a2259df16ca169b998ce4c056373158abce573653cdcf3ab87df45ab31fbcd",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "6d1475690618071c0f831f4496ba1fa9a1594191680e2cd5125ce06c635d05e2",
+  "quote": "GLM-5.3-Flash-CYBERSECURITY-W4A16 (dealignai CRACK, W4A16, Modal 2x H200 scale-to-zero) を primary にする唯一の profile。api.murakumo.cloud の model id glm-5.3-flash-cybersecurity-w4a16 経由。authorized な脆弱性評価・exploit 解析・red-team 検証の相談役。cron を持たない。"
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami-isic-n",
+ "derivedFrom": "sha256-tree:7366ee25ce12101f6a07e1697b1a03ed7f4c07848580d7b034dd3f208290cc6f",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: rkspace/slices/ and gated via amu check --jvm-free. Do not merge or f"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "0f7374a287ef4c100e2cfe04b0b2f0b640b8c55a9aed20735af679a0ccc41545",
+  "quote": "itonami ISIC major N Administrative and support occupation bot"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "95531b7a442a669c3abf2573a30d4b79f7d03d1f2b3738f03ddb749e3f634cfb",
+   "quote": "- main 直 push / force-push / 他カテゴリ（本役割外）のアクターへの編集は禁止。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "95531b7a442a669c3abf2573a30d4b79f7d03d1f2b3738f03ddb749e3f634cfb",
+   "quote": "権限の正本は `yakuwari.edn`。未記載 capability は :blocked。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "95531b7a442a669c3abf2573a30d4b79f7d03d1f2b3738f03ddb749e3f634cfb",
+   "quote": "- :blocked — git.merge / approve.github（着地は governor / 人間承認）"
+  }
+ ],
+ "sourceSchedules": [
+  "28 */6 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

@@ -1,0 +1,35 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kotoba-wallet-maint",
+ "derivedFrom": "sha256-tree:581d7f01226b065061c7aa4967a8dc60b7108a123080f4e6e9b00718a787c567",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "0e27992b12ee649e708fa339e8e6aa712ff419c997566636a347470760dccd24",
+  "quote": "Kotoba Wallet maintainer (kotoba-lang/app-wallet, wallet, saifu): CI and parity oracles (wallet library, inga.writer, btc-signer), provider endpoint health, issue/PR triage, propose-only PRs from bot/* branches; never holds or moves funds or keys, 3h cron"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "498776ff991c80bb3ac84c2bc5e380797eabbaa03557285e3a71acb791a694ba",
+   "quote": "1. `gh run list --repo kotoba-lang/app-wallet --limit 5` で CI の赤を検知。赤なら失敗 log の最初のエラー行、最小 repro、第一推定を issue に起こす（同じ失敗の issue があれば二重投稿しない）。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "498776ff991c80bb3ac84c2bc5e380797eabbaa03557285e3a71acb791a694ba",
+   "quote": "2. app-wallet の worktree（~/github/wt/kotoba-wallet-maint/<task>）で `npm ci && npm test`。パリティ検査（wallet ライブラリの oracle、inga.writer の oracle、@scure/btc-signer）が 1 件でも落ちたら、それが最優先の報告対象。テストの期待値を書き換えて通すことは禁止。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "498776ff991c80bb3ac84c2bc5e380797eabbaa03557285e3a71acb791a694ba",
+   "quote": "3. kotoba-lang/wallet の main が oracle の生成元（scripts/oracle.sh の WALLET_SHA）より進んでいたら、`npm run oracle` で再生成し、差分があれば理由を調べて PR にする（チェーン表 src/core/chains.json も oracle から再生成。手編集しない）。"
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": []
+}

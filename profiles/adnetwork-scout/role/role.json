@@ -1,0 +1,41 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "adnetwork-scout",
+ "derivedFrom": "sha256-tree:ec963f6ed2cc3f2b6a16b19e1256d39ae9c1db85c667127d99f13b3f0c72b7b0",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: his run. ## Procedure 1. cd ~/github/com-junkawasaki 2. The Kotoba"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "2d4c919f48e0cb04942472832ab8ed00f66f7634ef2737f1edc83558c867f454",
+  "quote": "adnetwork 広告主情報を収集して Cloudflare R2 data catalog (Iceberg) に保存する bot"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "fdf976465a0bfba8fa68c561c8097f5ea0587dacad16233ac64b6fe9b3fd4379",
+   "quote": "- Never write credentials anywhere; the sync script reads the Keychain itself."
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "fdf976465a0bfba8fa68c561c8097f5ea0587dacad16233ac64b6fe9b3fd4379",
+   "quote": "- Do not edit scripts/adnetwork_datalake_sync.py or the table schema."
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "fdf976465a0bfba8fa68c561c8097f5ea0587dacad16233ac64b6fe9b3fd4379",
+   "quote": "- If the catalog token is expired (403/401 from the evidence probe), report REFUSED and stop - do not try alternative credentials."
+  }
+ ],
+ "sourceSchedules": [
+  "40 21 * * *",
+  "40 22 * * *",
+  "every 1m"
+ ],
+ "pinned": [
+  "itonami.edn"
+ ],
+ "missing": []
+}

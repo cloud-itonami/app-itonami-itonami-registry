@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "amu-falsify",
+ "derivedFrom": "sha256-tree:7184113135523177847f5c99b8b95f61750c2e865d8e970ac951c1481edee57c",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: sy」だけを evidence に残して報告して終了。 - docs/codegen-coscientist.md の hypothesis population から op"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "92c1230a71b84bc0c883ce55f02e56715e813d5f014c7d7064c4155d6e345294",
+  "quote": "amu co-scientist cowork: 反証実験専門 (hand-patch 測定で仮説を殺す), 15min cron"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "434ccb1fd686e888616693efcf8db82d82ca543502641cc8389a87f55c7ca97d",
+   "quote": "3. 反証が先: compiler 変更はしない。hand-patch 実験で効果を予測し、"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "06fa3b005abe175decec8367e540f15141b8bdc2bf3b187da2c567a03c72c90e",
+   "quote": "- 反証が先: compiler 変更はしない。hand-patch 実験で効果を予測・実測する。"
+  }
+ ],
+ "sourceSchedules": [
+  "38 2-23/3 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

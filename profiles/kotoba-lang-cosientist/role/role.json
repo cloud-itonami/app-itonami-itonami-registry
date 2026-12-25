@@ -1,0 +1,27 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kotoba-lang-cosientist",
+ "derivedFrom": "sha256-tree:e8ba5c8e8edc8a61ded03b49b1bd1bcf94a024fd8428ebd49f7247dd07bb82da",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: 「分担」に従い、30 分の 1 反復を遂行せよ。状態正本は docs/lang-cosientist.md。jvm-dep-migrator の実測欠落 (文字列リテ"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "98d8880672ac4c454c8323743e2e746b30167dd0d496e17bf25994a2ea4dccad",
+  "quote": "kotoba 言語機能×速度 co-scientist: blocked 機能の実装と速度検証, 30min"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "8956026ea66bf085087ee23087afd21a7b73bb93b380467885f5b3a68f1fa0c2",
+   "quote": "3. 反証が先: compiler 変更はしない。hand-patch 実験で効果を予測し、"
+  }
+ ],
+ "sourceSchedules": [
+  "32 */6 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

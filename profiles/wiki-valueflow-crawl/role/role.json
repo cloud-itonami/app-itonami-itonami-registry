@@ -1,0 +1,41 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "wiki-valueflow-crawl",
+ "derivedFrom": "sha256-tree:f78ca619f8740cef4eaaf9be6ff29bc3ae6ea268d80078caa19eb62279149d40",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "scripts/valueflow_backfill.py: cwd=os.path.expanduser(\"~/github/com-junkawasaki\"),"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "4d8a8d941d4d0bee1e880389c7826baf6db815b2b37d1b3a1ad3cb667d8a2137",
+  "quote": "Valueflow / XMILE economic analysis bot for wiki.yataverse.com — BLS QCEW NAICS industry wage -> valueflow recipe analysis -> propose"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "a602c54e5c87071d08482534fedf4ed849132e3c3bee9c17aab06da3fa02e5e6",
+   "quote": "- **propose-only。** merge も main 直 push もしてはならない。アウトプットは"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "a602c54e5c87071d08482534fedf4ed849132e3c3bee9c17aab06da3fa02e5e6",
+   "quote": "- 権限の正本は yakuwari.edn。ここに権限を複製しない (drift 防止)。"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "79d3de49be3d4118732d3a400807505212016eee0a8cbca937afa64ab9a66c91",
+   "quote": "If SCANNED: read ONLY the MEASURE<TAB>key<TAB>value lines."
+  }
+ ],
+ "sourceSchedules": [
+  "45 5 * * *",
+  "50 16 * * *",
+  "55 7 1 * *",
+  "55 7 1 1,4,7,10 *",
+  "0 13 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

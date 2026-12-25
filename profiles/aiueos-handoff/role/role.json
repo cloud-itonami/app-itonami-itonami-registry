@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "aiueos-handoff",
+ "derivedFrom": "sha256-tree:a1a954c56d5e248e3b946c13e0d50d3cc9ab52e31ebfbedfd44a0d66b72fa9c6",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: aiueos-handoff — ADR-2609031030 (AIUEOS K16 pure-Ko"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "866c617eedfc28732bb4fbfa682cf3de704ffe244b906e66cbe394501bab6513",
+  "quote": "AIUEOS K16 pure-Kotoba handoff (ADR-2609031030): gate N1-N6 progression, 1 gate per tick, monitor-gated cron"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "a627c5c07cc1dd7811ea5a1db5ccae49e8af88b3d7bcb7e898a98928629e833c",
+   "quote": "3. **履歴保全** — `codex/pure-native-k16` を force-push しない。main 直 merge /"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "9be23928e6e1551ae70a6f3036821f828ac5f06c834d95523dfece0a773e3b8f",
+   "quote": "**force-push / 履歴書き換え禁止。main 直 merge / rebase / root pin 前進禁止。**"
+  }
+ ],
+ "sourceSchedules": [
+  "30 1 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

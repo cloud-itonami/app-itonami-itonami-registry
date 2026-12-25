@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "yata-contrib-gate",
+ "derivedFrom": "sha256-tree:578a2ee55db593a42f0a6defcbbac5eaa04cdc91d71913908f24fcd904f606d4",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-old-host",
+  "evidence": "cron/jobs.json: STAGE 行を実測として読む。 STAGE 実測行を ~/.hermes/profiles/yata-contrib-gate/wo"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "b7f2bf663a5208c31569a1acf888c165b83f86ca183b061aa74146c4bd29834b",
+  "quote": "yata-contrib-gate: measures the member-contribution path (submit - sign - governor - commit) for the yataverse/kenchi membrane; reports one gap per tick."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "82a548629a1b5a643858afc68e07b9b1eda7586e72050f7953117a7315e769c0",
+   "quote": "(手編集禁止、追記のみ)。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "82a548629a1b5a643858afc68e07b9b1eda7586e72050f7953117a7315e769c0",
+   "quote": "main 直 push 禁止。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "82a548629a1b5a643858afc68e07b9b1eda7586e72050f7953117a7315e769c0",
+   "quote": "- cron は unattended: 承認 prompt を出す操作をしない。測定は script 呼び出しのみ。"
+  }
+ ],
+ "sourceSchedules": [
+  "3 7-23/8 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

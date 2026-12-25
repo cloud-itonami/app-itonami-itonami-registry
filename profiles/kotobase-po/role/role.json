@@ -1,0 +1,24 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kotobase-po",
+ "derivedFrom": "sha256-tree:40f58bdebd3c953d10fbeaf31813e752cf82aa392c68eab91558c8f2e9f31948",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "job-off",
+  "evidence": "cron/jobs.json: 1 of 1 jobs disabled"
+ },
+ "limits": [
+  {
+   "file": "cron/jobs.json",
+   "sha256": "738cac7fc49837edb031e9ad3e2093ca66c31e97085486031ed9ebe375a57ff5",
+   "quote": "- Do NOT send email, post, deploy, or contact anyone."
+  }
+ ],
+ "sourceSchedules": [
+  "every 30m"
+ ],
+ "pinned": [],
+ "missing": [
+  "objective"
+ ]
+}

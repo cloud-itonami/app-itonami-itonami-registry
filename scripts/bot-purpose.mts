@@ -12,15 +12,23 @@ import { join } from "node:path";
 import { parseArgs } from "node:util";
 import { NO_RECIPIENT, RUNS_ITS_OWN_SCRIPT, SAME_JOB, STOPPED_DOTS, WATCHES, decidePurpose, runFiles, watchErrors, watchFile, withCatalogue, type PinnedText, type PurposeRecord, type WatchFile } from "../ontology/bot-purpose.mts";
 import { fromManifest, score, summarize, type BotRecords, type PinnedManifest } from "../ontology/bot-record.mts";
+import { MISSING, type RoleFile } from "../ontology/bot-role.mts";
 
 const ROOT = join(import.meta.dirname, "..");
 const RECORDS = join(ROOT, "catalogs/bot-records.json");
 const read = (p: string) => JSON.parse(readFileSync(p, "utf8"));
 type Manifest = PinnedManifest & { readonly profile: { readonly checksum: string; readonly files: readonly { path: string; sha256: string }[] } };
 
+/** What profiles/<id>/role/ holds, for the records (written by scripts/bot-role.mts). */
+function roleOf(id: string): Pick<PinnedManifest, "role"> {
+  const dir = join(ROOT, "profiles", id, "role");
+  if (!existsSync(dir)) return {};
+  return { role: { files: readdirSync(dir).sort(), missing: (read(join(dir, "role.json")) as RoleFile).missing.map((k) => MISSING[k]) } };
+}
+
 export const manifests = (): Manifest[] => readdirSync(join(ROOT, "profiles")).sort()
   .filter((id) => existsSync(join(ROOT, "profiles", id, "manifest.json")))
-  .map((id) => ({ ...read(join(ROOT, "profiles", id, "manifest.json")), generatedRun: existsSync(join(ROOT, "profiles", id, "run")) }));
+  .map((id) => ({ ...read(join(ROOT, "profiles", id, "manifest.json")), generatedRun: existsSync(join(ROOT, "profiles", id, "run")), ...roleOf(id) }));
 
 /** Text files of one profile without its skills. A byte that differs from the pin stops everything. */
 export function pinnedText(m: Manifest, dir: string): PinnedText {

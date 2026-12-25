@@ -1,0 +1,27 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kotobase-b2",
+ "derivedFrom": "sha256-tree:459040c54de27bd1a9f6bc8c60cb58dfbd256acf8cf03c5bec1afbfbd420c609",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-credential",
+  "evidence": "scripts/b2_soak_tick.py: path = os.path.expanduser(\"~/.wrangler/config/default.toml\") try"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "cce8287e1d9b715330ab0e2d02e12c65f14c05f64a6e0119343d4a86836a28da",
+  "quote": "kotobase bytes plane の B2 bytes storage 担当。Backblaze B2 (kotobase-cf-wasm-production) の storage cost / operations、Cloudflare Bandwidth Alliance 経由の alliance 配信監視、R2→B2 移行の soak、KOTOBASE_ORIGIN_B2 フラグの責任を持つ。propose-only (publish/rollback は owner go-ahead)。"
+ },
+ "limits": [
+  {
+   "file": "profile.yaml",
+   "sha256": "cce8287e1d9b715330ab0e2d02e12c65f14c05f64a6e0119343d4a86836a28da",
+   "quote": "kotobase bytes plane の B2 bytes storage 担当。Backblaze B2 (kotobase-cf-wasm-production) の storage cost / operations、Cloudflare Bandwidth Alliance 経由の alliance 配信監視、R2→B2 移行の soak、KOTOBASE_ORIGIN_B2 フラグの責任を持つ。propose-only (publish/rollback は owner go-ahead)。"
+  }
+ ],
+ "sourceSchedules": [
+  "every 60m"
+ ],
+ "pinned": [],
+ "missing": []
+}

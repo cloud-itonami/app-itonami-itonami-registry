@@ -1,0 +1,21 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "tsukuru-design-review",
+ "derivedFrom": "sha256-tree:575f1a0aa5754cc3a1df97e353905a00de7983bf6dfd89aacf433b0a274e5d05",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "83a648575f4a6b15a879730e7a943f5076854837ab7d89674810204a564dade9",
+  "quote": "tsukuru 運営 fleet: 商品設計 sim/審査/RFQ 進行"
+ },
+ "limits": [],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

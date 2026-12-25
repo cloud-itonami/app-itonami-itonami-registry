@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1",
-  "generated": "2026-12-24T21:04:28.378958Z",
+  "generated": "2026-12-25T03:12:41.236939Z",
   "types": [
     {
       "type": "agent",
@@ -19,7 +19,7 @@
     },
     {
       "type": "profile",
-      "count": 239,
+      "count": 238,
       "categories": []
     },
     {

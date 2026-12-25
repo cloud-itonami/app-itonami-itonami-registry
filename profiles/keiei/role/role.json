@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "keiei",
+ "derivedFrom": "sha256-tree:3f950d9d23793399dea88080832a06ce6acf5715b36172f9381471998c57457e",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "scripts/keiei_evidence.py: /usr/bin/env python3 \"\"\"keiei repo evidence. read-only. MEASURE<"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "05e2adb7e5da7377b4d54fd06f1d14a7c4971462165521b10209691caa49d881",
+  "quote": "keiei C-suite ledger resident bot (propose-only)"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "2dacb88e55299bf5ec6fb1c90b53db56adb1c5341f1137d10653c5652f820154",
+   "quote": "- 台帳: `~/.hermes/profiles/keiei/workspace/keiei-ledger.jsonl`（append-only。手で編集しない）"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "2dacb88e55299bf5ec6fb1c90b53db56adb1c5341f1137d10653c5652f820154",
+   "quote": "push → `gh api repos/cloud-itonami/keiei/merges` で着地。main 直 push 禁止。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "2dacb88e55299bf5ec6fb1c90b53db56adb1c5341f1137d10653c5652f820154",
+   "quote": "- 承認 prompt を出す操作をしない。測定・git 読みは terminal 経由の script 呼び出しのみ。"
+  }
+ ],
+ "sourceSchedules": [
+  "50 2 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

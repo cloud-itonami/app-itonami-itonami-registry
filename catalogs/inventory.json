@@ -111345,10 +111345,6 @@
           "entry": "agent/compute-allocation-observer"
         },
         {
-          "sourceCommit": "aa8a3d0243e8275694321c12cb45c2f9c5d24682",
-          "entry": "profile/zap-scanner"
-        },
-        {
           "sourceCommit": "f0c18361293ddde8203f63e5786e5bb033b6429b",
           "entry": "skill/itonami-compute-allocation-observation"
         }

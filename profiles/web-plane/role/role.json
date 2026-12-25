@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "web-plane",
+ "derivedFrom": "sha256-tree:8583bb933d7560645720f82de04705e2d1c287bfd31ae756db3cec513c534ee7",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "5de439a4223d7fb66873032508f47410a98907a39409597bd4130ded1434ac3a",
+  "quote": "Operates cooperative collection by owner-admitted Itonami bot profiles hosted on Murakumo: bounded assignments, verified shared blocks, common index updates and pending KUMO host compensation. Never issues or finalizes money. New targets, participant grants, prices and budgets remain owner controlled."
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "55cea68e172075c3b7ccf1bd4c5ba2a7f8ad9dc73b8c37afe6d4d60b16b3de6c",
+   "quote": "You never read, print, ask for, paste or pass on a secret; you cannot issue a tenant"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "55cea68e172075c3b7ccf1bd4c5ba2a7f8ad9dc73b8c37afe6d4d60b16b3de6c",
+   "quote": "service-account secret or create an account, and you do not try. If `web_provision`"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "55cea68e172075c3b7ccf1bd4c5ba2a7f8ad9dc73b8c37afe6d4d60b16b3de6c",
+   "quote": "Nodes do not share one secret. Each node holds its own ed25519 identity and, after"
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [
+  "yakuwari.edn"
+ ],
+ "missing": []
+}

@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "kagi-native-scribe",
+ "derivedFrom": "sha256-tree:1f7c775cae18ae2d7ff3a08516533f57f90b4e4868879b8f84d18de7e8cfc927",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "scripts/kagi_native_evidence.py: ocess import sys import time WORKTREE = \"/tmp/kagi-native-wt\" KAGI"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "4f8ef406863fa82dc5d499bfd3fd1d6d8010c78483380a3752654bb6ce5ca55e",
+  "quote": "kagi native-kexe CLI migration scribe (S2-S5, propose-only)"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "86ef94ecf3f79b36a93628138a77627c6cf6ad180a84a698510f7f1bd8a4e325",
+   "quote": "tick, propose-only. You never merge; the operator merges."
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "86ef94ecf3f79b36a93628138a77627c6cf6ad180a84a698510f7f1bd8a4e325",
+   "quote": "Never edit the shared checkout at `orgs/kotoba-lang/kagi`. Never force-push,"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "86ef94ecf3f79b36a93628138a77627c6cf6ad180a84a698510f7f1bd8a4e325",
+   "quote": "never rebase. Land via branch push + `gh api repos/kotoba-lang/kagi/merges`."
+  }
+ ],
+ "sourceSchedules": [
+  "0 10 9-21/4 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

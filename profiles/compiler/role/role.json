@@ -1,0 +1,23 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "compiler",
+ "derivedFrom": "sha256-tree:36546abdea3085fc257ef2dd246e4926e4ec7ada2f720530ded7b9e7b032f6bb",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "job-off",
+  "evidence": "cron/jobs.json: 1 of 1 jobs disabled"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "4e65478b1dfb2b0989f2f61e3523395bec489110366f9ec868581f3e656b669a",
+  "quote": "cloud-itonami-app kotoba-native/amu compile 責任 bot — KIR parity gate の維持"
+ },
+ "limits": [],
+ "sourceSchedules": [
+  "35 7 * * *"
+ ],
+ "pinned": [],
+ "missing": [
+  "limits"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami-support",
+ "derivedFrom": "sha256-tree:f6f9f6fb2cc121e7b0402f5f4c34800bdba9f6f21ccd3afea84ab5fa03324e78",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "no-job",
+  "evidence": "cron/jobs.json: no job"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "ce48729e825aebe03285348af8c769d0ad73f0fc2a9bf3d6232bc021f677b16d",
+  "quote": "itonami support"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "376e4f4dfa59bb396231a721ee13a2311ad4dd68a0a2e16a1f18717697f29a0a",
+   "quote": "- **You draft replies. You do not send them.**"
+  }
+ ],
+ "sourceSchedules": [],
+ "pinned": [],
+ "missing": []
+}

@@ -1,0 +1,37 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "itonami-cli-maint",
+ "derivedFrom": "sha256-tree:946fa8f10d9b26f6ca2e27f366002ebf2db09b33ee7fe79cb3af944faad55100",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-old-host",
+  "evidence": "cron/jobs.json: script itonami_cli_state.sh is not pinned"
+ },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "309d684ab98101e2982c6e2345adec36a277ae4f1fdf2d1de8a5f513e8433a55",
+  "quote": "itonami-cli-maint — itonami CLI / bots 面の成熟度整備 bot"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "309d684ab98101e2982c6e2345adec36a277ae4f1fdf2d1de8a5f513e8433a55",
+   "quote": "- Tier 1: 決定論的検出+変換+テスト緑 → 着地可 (branch → PR, main 直 push 禁止)"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "309d684ab98101e2982c6e2345adec36a277ae4f1fdf2d1de8a5f513e8433a55",
+   "quote": "- Tier 3: 禁止 (gate 緩和、他 bot WIP 接触、current の手編集)"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "309d684ab98101e2982c6e2345adec36a277ae4f1fdf2d1de8a5f513e8433a55",
+   "quote": "- data/ (journal, enrollment key) を編集・削除しない"
+  }
+ ],
+ "sourceSchedules": [
+  "50 3-23/8 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}

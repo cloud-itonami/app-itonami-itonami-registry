@@ -1,0 +1,38 @@
+{
+ "schemaVersion": "itonami.bot-role.v1",
+ "id": "utsushi-maint",
+ "derivedFrom": "sha256-tree:db2c0b9cd2cc2ae839523b39d17dc486020e621623b3c21b45233506d9a8160a",
+ "purpose": {
+  "kind": "definition-only",
+  "reason": "needs-checkout",
+  "evidence": "cron/jobs.json: 実行し MEASURE 行を読む。次に 1 wave だけ worktree（/tmp/utsushi-jvmfree-<date>、b"
+ },
+ "objective": {
+  "file": "profile.yaml",
+  "sha256": "70a55900ea98a6629f2963b829253ac5c3a7bcde85dca2df5ed1ea22f4332056",
+  "quote": "utsushi-maint: maintainer bot for kotoba-lang/utsushi (utsushi): health scan, CI red detection, propose-only PRs, 30min cron"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "9540d5f44c688ff6a7f651827c090d39ddd22721e49e206cc8e5fe03188b4162",
+   "quote": "commit (never rebase, never force-push)."
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "9540d5f44c688ff6a7f651827c090d39ddd22721e49e206cc8e5fe03188b4162",
+   "quote": "already carries one; never delete `:clj` branches."
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "9540d5f44c688ff6a7f651827c090d39ddd22721e49e206cc8e5fe03188b4162",
+   "quote": "- suite-ledger.jsonl is append-only. Never edit past entries."
+  }
+ ],
+ "sourceSchedules": [
+  "*/20 * * * *",
+  "15 */2 * * *"
+ ],
+ "pinned": [],
+ "missing": []
+}
