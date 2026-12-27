@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "itonami.pins.v1",
+  "dappId": "dapp:shinario",
+  "specId": "itonami.shinario.rules",
+  "specVersion": "1.0.0",
+  "cleanRoom": true,
+  "zeroMiroFishCodeBundled": true,
+  "implementationLanguage": "pure-isomorphic-typescript",
+  "vendoredThirdParty": [],
+  "files": {},
+  "thirdPartyAudit": [
+    {
+      "project": "github.com/666ghj/MiroFish",
+      "license": "AGPL-3.0",
+      "codeBundled": false,
+      "relationship": "conceptual-design-reference-only",
+      "reviewedOn": "2026-12-25",
+      "clause": "SHINARIO-2.1"
+    },
+    {
+      "project": "camel-ai/oasis",
+      "license": "Apache-2.0",
+      "codeBundled": false,
+      "relationship": "not-used"
+    },
+    {
+      "project": "@noble/hashes",
+      "license": "MIT",
+      "codeBundled": false,
+      "vendoredHere": false,
+      "role": "host-package-sha256-dependency"
+    }
+  ],
+  "source": {
+    "repository": "cloud-itonami/itonami",
+    "pullRequest": "https://github.com/cloud-itonami/itonami/pull/533",
+    "commit": "fd0ff1602a744103f35e2df28e3fcb045daefc17",
+    "license": "Apache-2.0",
+    "targetPublicReleaseLicense": "AGPL-3.0-or-later",
+    "files": [
+      {
+        "path": "ontology/applications/rules/apps/shinario.mts",
+        "bytes": 19565,
+        "sha256": "40ca3971cff9ad6a3745998a71b1665261cb17fb2a62f5995b6fd7935a7426f6"
+      },
+      {
+        "path": "ontology/applications/rules/common.mts",
+        "bytes": 15932,
+        "sha256": "d232dc533588b8dc800e1e3ef9093fffcd8ec78d601d8ebf637ada97c6e46e0d"
+      },
+      {
+        "path": "src/lib/shinario.ts",
+        "bytes": 58405,
+        "sha256": "1d953717983baac7dd1d424bc1a5e6d98fc2172bf183287e8ee6c9803021aff4"
+      },
+      {
+        "path": "src/lib/shinario-feedback.ts",
+        "bytes": 14006,
+        "sha256": "086099b59a7b4e63045c470bd9d3b76a262226b26b9388eee85c7dc7e60ce3ac"
+      },
+      {
+        "path": "src/shell/ShinarioPanel.tsx",
+        "bytes": 43727,
+        "sha256": "1c2fa22681be3de7f85f24bfaf1a37785a79e6834d278bd43a0f122cfc81e4e8"
+      },
+      {
+        "path": "src/shell/ManimaniBotsHome.tsx",
+        "bytes": 325260,
+        "sha256": "fd62e16c0720c9a220184c54908c5762b28712df398f2493ecb9d863b341af97"
+      },
+      {
+        "path": "src/test/shinario.test.ts",
+        "bytes": 21785,
+        "sha256": "e3686ca4163665e0b884f15422140d1dbed3622d119b2824ff6c4de2c5289f87"
+      },
+      {
+        "path": "src/test/shinario-feedback.test.ts",
+        "bytes": 6632,
+        "sha256": "a95e48573fcf32b5a7f314c6e0400e2495ae1480714931df06cf4fa6e006026c"
+      },
+      {
+        "path": "src/test/shinario-panel.test.tsx",
+        "bytes": 6738,
+        "sha256": "c66bdd6596368a090b7e69a078b93b444564876c0f75014aa07a083adba900a2"
+      }
+    ]
+  },
+  "proposalArtifacts": [
+    {
+      "path": "blueprint.edn",
+      "bytes": 888,
+      "sha256": "69e0832aa6064ea024bc246c9bf78987e41c3581b271054a3681b4b0516a96a5"
+    },
+    {
+      "path": "app-descriptor.json",
+      "bytes": 1334,
+      "sha256": "c1a5ef2920d27843d597313c2fe90767af6132052cc4fc0188c7a6f76c7ae6ea"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 2229,
+      "sha256": "2b923080795faf68922ead1d8eb930335dec3d710aea40092139b0ba74111adc"
+    }
+  ]
+}

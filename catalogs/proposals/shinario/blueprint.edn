@@ -1,0 +1,17 @@
+{:itonami.blueprint/id "shinario"
+ :itonami.blueprint/name "Shinario（類型エージェントのシナリオ）"
+ :itonami.blueprint/dapp-id "dapp:shinario"
+ :itonami.blueprint/spec-id "itonami.shinario.rules"
+ :itonami.blueprint/spec-version "1.0.0"
+ :itonami.blueprint/domain :analysis/scenario-forecast
+ :itonami.blueprint/governor :scenario-governor
+ :itonami.blueprint/license "AGPL-3.0-or-later"
+ :itonami.blueprint/status :public-oss
+ :itonami.blueprint/robotics false
+ :itonami.blueprint/adjudicating false
+ :itonami.blueprint/source-repository "cloud-itonami/itonami"
+ :itonami.blueprint/source-pull-request "cloud-itonami/itonami#533"
+ :itonami.blueprint/source-commit "fd0ff1602a744103f35e2df28e3fcb045daefc17"
+ :itonami.blueprint/linear-issues ["AWAI-3963" "AWAI-3955" "AWAI-4699"]
+ :itonami.blueprint/handan-scope "codex:AWAI-3963"
+ :itonami.blueprint/requires-owner true}

@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "itonami.registry-proposal-review.v1",
+  "status": "pending-owner-review",
+  "targetRegistry": "cloud-itonami/app-itonami-itonami-registry",
+  "repository": "cloud-itonami/itonami",
+  "upstreamReview": {
+    "pullRequest": "https://github.com/cloud-itonami/itonami/pull/533",
+    "mergeCommit": "fd0ff1602a744103f35e2df28e3fcb045daefc17",
+    "state": "MERGED",
+    "rulesSpec": {
+      "path": "ontology/applications/rules/apps/shinario.mts",
+      "sha256": "40ca3971cff9ad6a3745998a71b1665261cb17fb2a62f5995b6fd7935a7426f6"
+    },
+    "runtimeFiles": [
+      {
+        "path": "ontology/applications/rules/apps/shinario.mts",
+        "bytes": 19565,
+        "sha256": "40ca3971cff9ad6a3745998a71b1665261cb17fb2a62f5995b6fd7935a7426f6"
+      },
+      {
+        "path": "ontology/applications/rules/common.mts",
+        "bytes": 15932,
+        "sha256": "d232dc533588b8dc800e1e3ef9093fffcd8ec78d601d8ebf637ada97c6e46e0d"
+      },
+      {
+        "path": "src/lib/shinario.ts",
+        "bytes": 58405,
+        "sha256": "1d953717983baac7dd1d424bc1a5e6d98fc2172bf183287e8ee6c9803021aff4"
+      },
+      {
+        "path": "src/lib/shinario-feedback.ts",
+        "bytes": 14006,
+        "sha256": "086099b59a7b4e63045c470bd9d3b76a262226b26b9388eee85c7dc7e60ce3ac"
+      },
+      {
+        "path": "src/shell/ShinarioPanel.tsx",
+        "bytes": 43727,
+        "sha256": "1c2fa22681be3de7f85f24bfaf1a37785a79e6834d278bd43a0f122cfc81e4e8"
+      },
+      {
+        "path": "src/shell/ManimaniBotsHome.tsx",
+        "bytes": 325260,
+        "sha256": "fd62e16c0720c9a220184c54908c5762b28712df398f2493ecb9d863b341af97"
+      },
+      {
+        "path": "src/test/shinario.test.ts",
+        "bytes": 21785,
+        "sha256": "e3686ca4163665e0b884f15422140d1dbed3622d119b2824ff6c4de2c5289f87"
+      },
+      {
+        "path": "src/test/shinario-feedback.test.ts",
+        "bytes": 6632,
+        "sha256": "a95e48573fcf32b5a7f314c6e0400e2495ae1480714931df06cf4fa6e006026c"
+      },
+      {
+        "path": "src/test/shinario-panel.test.tsx",
+        "bytes": 6738,
+        "sha256": "c66bdd6596368a090b7e69a078b93b444564876c0f75014aa07a083adba900a2"
+      }
+    ]
+  },
+  "linearIssues": [
+    "AWAI-3963",
+    "AWAI-3955",
+    "AWAI-4699"
+  ],
+  "handanScope": "codex:AWAI-3963",
+  "authority": {
+    "grants": false,
+    "default": "blocked"
+  },
+  "releaseGate": {
+    "requiresOwner": true,
+    "liveStorePointerPromoted": false,
+    "autoMergeAllowed": false,
+    "mergeOwner": "Organizer",
+    "formalReleaseRequirements": [
+      "Organizer/Owner review and merge of AWAI-3963 registry PR",
+      "Owner confirmation of public Store release and AGPL-3.0-or-later public distribution boundary",
+      "Live Store pointer promotion after owner approval (SHINARIO-7.6 / SHINARIO-7.7)"
+    ]
+  },
+  "dapp": {
+    "dappId": "dapp:shinario",
+    "appId": "shinario",
+    "identifier": "network.itonami.shinario",
+    "specId": "itonami.shinario.rules",
+    "specVersion": "1.0.0",
+    "repository": "cloud-itonami/itonami",
+    "sourceCommit": "fd0ff1602a744103f35e2df28e3fcb045daefc17",
+    "runtime": "restricted-wasm-v1",
+    "handlesUserDataOrExternalComms": false,
+    "operations": [],
+    "blueprint": {
+      "domain": "analysis/scenario-forecast",
+      "governor": "scenario-governor",
+      "license": "AGPL-3.0-or-later",
+      "status": "public-oss",
+      "robotics": false,
+      "adjudicating": false
+    },
+    "storeDescription": "類型の人たちの反応をシミュレーションして、判断の材料を作ります。未来を言い当てるものではありません。実在の個人は演じません。外れた結果も公開します。",
+    "cleanRoom": {
+      "zeroMiroFishCodeBundled": true,
+      "implementation": "pure-isomorphic-typescript",
+      "vendoredThirdPartyCount": 0
+    }
+  },
+  "artifacts": [
+    {
+      "path": "catalogs/proposals/shinario/blueprint.edn",
+      "bytes": 888,
+      "sha256": "69e0832aa6064ea024bc246c9bf78987e41c3581b271054a3681b4b0516a96a5"
+    },
+    {
+      "path": "catalogs/proposals/shinario/app-descriptor.json",
+      "bytes": 1334,
+      "sha256": "c1a5ef2920d27843d597313c2fe90767af6132052cc4fc0188c7a6f76c7ae6ea"
+    },
+    {
+      "path": "catalogs/proposals/shinario/NOTICE",
+      "bytes": 2229,
+      "sha256": "2b923080795faf68922ead1d8eb930335dec3d710aea40092139b0ba74111adc"
+    },
+    {
+      "path": "catalogs/proposals/shinario/PINS.json",
+      "bytes": 3231,
+      "sha256": "47a439badf742754124e52b6977307b0a1bab257159edfc406d5475da7852749"
+    }
+  ],
+  "acceptance": {
+    "APP-13.1": {
+      "status": "pass",
+      "evidence": "catalogs/proposals/shinario/blueprint.edn declares domain, governor, license AGPL-3.0-or-later, status public-oss, robotics false, adjudicating false"
+    },
+    "APP-13.2": {
+      "status": "pass",
+      "evidence": "catalogs/proposals/shinario/app-descriptor.json declares operations: [] (matches pure isomorphic runtime with zero node:* imports and zero fetch calls)"
+    },
+    "APP-13.3": {
+      "status": "pending-live-android-manifest",
+      "evidence": "Staged descriptor declares operations: [] and handlesUserDataOrExternalComms: false; live AndroidManifest check remains in SHINARIO-7.7"
+    },
+    "APP-13.4": {
+      "status": "pass",
+      "evidence": "catalogs/proposals/shinario/NOTICE and PINS.json declare clean-room implementation with zero MiroFish AGPL-3.0 code bundled and vendoredThirdParty: []"
+    },
+    "APP-13.5": {
+      "status": "pass",
+      "evidence": "app-descriptor.json carries exact SHINARIO-7.5 Store description with required limits and zero banned advice/guarantee terms"
+    },
+    "APP-13.6": {
+      "status": "pending-owner-confirmation",
+      "registryCheck": "pass",
+      "ownerConfirmed": false,
+      "evidence": "Acceptance checks pass in PR; public Store release and live pointer promotion require Organizer/Owner confirmation"
+    },
+    "APP-13.7": {
+      "status": "pass",
+      "evidence": "secret_scan rules report zero credential-shaped strings across staged artifacts"
+    },
+    "SHINARIO-2.1": {
+      "status": "pass",
+      "evidence": "MiroFish consulted at conceptual workflow level only; clean-room pure isomorphic TS implementation"
+    },
+    "SHINARIO-2.2": {
+      "status": "pass",
+      "evidence": "NOTICE and PINS.json present with SHA-256 verification tests"
+    },
+    "SHINARIO-7.2": {
+      "status": "pass",
+      "evidence": "operations: [] declared in app-descriptor.json"
+    },
+    "SHINARIO-7.5": {
+      "status": "pass",
+      "evidence": "Exact Store description string verified byte-for-byte against SHINARIO-7.5"
+    },
+    "SHINARIO-7.6": {
+      "status": "pending-owner-review",
+      "evidence": "Staged proposal PR awaiting Organizer/Owner review and merge; live Store pointers untouched"
+    }
+  },
+  "validation": {
+    "proposalArtifacts": "sha256-checked-and-acceptance-tested",
+    "secretScan": "pass",
+    "runtime": "isomorphic-unit-tested-in-itonami-pr-533",
+    "live": false
+  }
+}

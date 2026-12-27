@@ -1,0 +1,39 @@
+Shinario (dapp:shinario / itonami.shinario.rules v1.0.0) — Clean-Room & License Notice
+=====================================================================================
+
+Linear: AWAI-3963 (parent AWAI-3955, related AWAI-4699)
+Handan scope: codex:AWAI-3963
+Source repository: cloud-itonami/itonami (private, Apache-2.0)
+Source pull request: https://github.com/cloud-itonami/itonami/pull/533
+Source commit: fd0ff1602a744103f35e2df28e3fcb045daefc17
+
+Clean-Room Implementation Declaration (SHINARIO-2.1, SHINARIO-2.2, APP-13.4)
+----------------------------------------------------------------------------
+Zero code, binaries, prompts, assets, or vendored files from MiroFish
+(https://github.com/666ghj/MiroFish, AGPL-3.0) or OASIS (camel-ai/oasis,
+Apache-2.0) are bundled, copied, or derived from.
+
+Shinario was written fresh from scratch in pure isomorphic TypeScript
+(src/lib/shinario.ts, src/lib/shinario-feedback.ts, src/shell/ShinarioPanel.tsx)
+in cloud-itonami/itonami at commit fd0ff1602a744103f35e2df28e3fcb045daefc17
+(cloud-itonami/itonami#533), with zero node:* imports, zero network calls
+(operations: []), and only @noble/hashes/sha2.js (MIT, host package dependency,
+not vendored in this registry) for SHA-256 hashing.
+
+MiroFish's public README was consulted solely at the high-level conceptual
+workflow level on 2026-12-25 (SHINARIO-2.1). No MiroFish AGPL-3.0 code is
+included in the runtime or in this staged registry proposal.
+
+License & Release Gate
+----------------------
+- Target public OSS Store blueprint license: AGPL-3.0-or-later
+  (LICENSES/itonami-dapps-AGPL-3.0.txt, per AWAI-3963 and APP-13.1).
+- The pinned implementation commit fd0ff1602a744103f35e2df28e3fcb045daefc17
+  resides in cloud-itonami/itonami (Apache-2.0).
+- No third-party files are vendored in this proposal directory; PINS.json
+  records vendoredThirdParty: [] and files: {}, along with SHA-256 digests and
+  byte counts for the pinned clean-room source files and staged proposal files.
+- Staging this proposal in cloud-itonami/app-itonami-itonami-registry grants
+  no runtime authority (authority: { grants: false, default: "blocked" }) and
+  promotes no live Store pointers (requiresOwner: true, awaiting
+  Organizer/Owner review).
