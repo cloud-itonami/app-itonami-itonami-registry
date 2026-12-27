@@ -95,6 +95,10 @@ export const DEFERRAL = {
       glob: "profiles/*/role/*.edn",
       reason: "written from ontology/bot-role.mts; scripts/bot-role.mts --check compares every byte with that typed source (ADR 0025)",
     },
+    {
+      glob: "catalogs/proposals/shinario/blueprint.edn",
+      reason: "staged Shinario Store acceptance blueprint awaiting owner review (AWAI-3963 / SHINARIO-7.6); verified by tests/test_shinario_proposal.py and tests/shinario-proposal.test.mts",
+    },
   ],
 } as const;
 

@@ -1,0 +1,45 @@
+{
+  "schema": "kotoba.app.client-runtime.v1",
+  "target": "desktop-tauri",
+  "profile": "restricted-wasm-v1",
+  "appId": "shinario",
+  "dappId": "dapp:shinario",
+  "identifier": "network.itonami.shinario",
+  "specId": "itonami.shinario.rules",
+  "specVersion": "1.0.0",
+  "entry": "index.html",
+  "local-state": {
+    "adapter": "localstorage",
+    "schema": "itonami.shinario.local.v1",
+    "version": 1
+  },
+  "workers": [],
+  "operations": [],
+  "handlesUserDataOrExternalComms": false,
+  "store": {
+    "name": "Shinario",
+    "description": "類型の人たちの反応をシミュレーションして、判断の材料を作ります。未来を言い当てるものではありません。実在の個人は演じません。外れた結果も公開します。",
+    "descriptionClause": "SHINARIO-7.5",
+    "screens": [
+      "input",
+      "report",
+      "history"
+    ],
+    "license": "AGPL-3.0-or-later",
+    "releaseGate": {
+      "requiresOwner": true,
+      "liveStorePointerPromoted": false
+    }
+  },
+  "provenance": {
+    "sourceRepository": "cloud-itonami/itonami",
+    "sourcePullRequest": "cloud-itonami/itonami#533",
+    "sourceCommit": "fd0ff1602a744103f35e2df28e3fcb045daefc17",
+    "linearIssues": [
+      "AWAI-3963",
+      "AWAI-3955",
+      "AWAI-4699"
+    ],
+    "handanScope": "codex:AWAI-3963"
+  }
+}
