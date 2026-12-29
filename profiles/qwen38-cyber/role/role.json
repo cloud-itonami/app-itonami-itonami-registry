@@ -12,10 +12,14 @@
   "sha256": "283478b4f94fa91f7bf1aeb92c086d4ff479dcfd5a9e1cfa41ba2e9d0f12805a",
   "quote": "Qwen3.8-Flash-Next-CYBERSECURITY-NVFP4 (dealignai, NVFP4, Modal 1x B200 + GPU memory snapshot, scale-to-zero, cold ~3 min / warm ~1 s, 5 分無 request で停止) を primary にする profile。api.murakumo.cloud の model id qwen3.8-flash-next-cybersecurity-nvfp4 経由。 authorized な脆弱性評価・exploit 解析・red-team 検証の相談役。cron を持たない。"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "b248234497ab78cd6eb053524f9c5b5bd8f09bd5ffd09482737e7e95a744dc87",
+   "quote": "第三者の資産への攻撃、大量標的化、 破壊的手法の実行は行わない。"
+  }
+ ],
  "sourceSchedules": [],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

@@ -7,6 +7,11 @@
   "reason": "needs-checkout",
   "evidence": "cron/jobs.json: (幹事) handed you work. 1. Run `kbb --backend sci ~/github/wt/ito"
  },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "3c4ee5f94208b35e5bacee2ca1239376580dee59c8230c27324c9b03690afd8e",
+  "quote": "git-cleanup-ops — ローカル側 cleanup profile（定期 cleanup job は無効化中）"
+ },
  "limits": [
   {
    "file": "SOUL.md",
@@ -29,7 +34,5 @@
   "41 */3 * * *"
  ],
  "pinned": [],
- "missing": [
-  "objective"
- ]
+ "missing": []
 }

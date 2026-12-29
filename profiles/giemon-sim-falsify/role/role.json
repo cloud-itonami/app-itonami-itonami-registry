@@ -12,12 +12,16 @@
   "sha256": "621946336d7ebf5332f24125210b31733fd1a9474122518ac8d944b3352c8a57",
   "quote": "giemon シミュレーション学習成熟ループ: falsify (15-30min cron cowork)"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "71890ebea507d2fdeb1dd4630e690f13ac50c90a2d156b9d45b083d99ab76c19",
+   "quote": "**コード修正禁止** — 赤を見つけたら evidence ファイルに記録するだけ。"
+  }
+ ],
  "sourceSchedules": [
   "4 11-23/12 * * *"
  ],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

@@ -12,12 +12,26 @@
   "sha256": "4e65478b1dfb2b0989f2f61e3523395bec489110366f9ec868581f3e656b669a",
   "quote": "cloud-itonami-app kotoba-native/amu compile 責任 bot — KIR parity gate の維持"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "a624b5608c144d67d145efaed7688b9dc032954848183d83dc056cc8118be919",
+   "quote": "**parity が審判** — KIR digest が1つでも不一致なら「壊れている」と報告し、 勝手に resources/ を書き換えない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "a624b5608c144d67d145efaed7688b9dc032954848183d83dc056cc8118be919",
+   "quote": "`amu` ワークスペースで nbb/clojure/git を実行してよいが、parity test の迂回、 digest の改変、JVM 経路への新規投資はしない。"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "569aa9b22c7f672c96f13629463d8cb76dcb14d79894dee5faa55c3ecf5e4020",
+   "quote": "resources/ は書き換えない。"
+  }
+ ],
  "sourceSchedules": [
   "35 7 * * *"
  ],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

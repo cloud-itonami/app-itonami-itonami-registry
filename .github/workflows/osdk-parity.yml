@@ -27,8 +27,9 @@ jobs:
         run: |
           node scripts/bot-records.mts --check
           node scripts/bot-purpose.mts --check
+          node scripts/bot-role.mts --check
           node scripts/bot-run-observation.mts --check
-          node --test tests/bot-records.test.mts tests/bot-purpose.test.mts tests/bot-run-observation.test.mts
+          node --test tests/bot-records.test.mts tests/bot-purpose.test.mts tests/bot-role.test.mts tests/bot-run-observation.test.mts
       - name: Install @osdk/maker
         run: pnpm install --frozen-lockfile
       - name: Compile ontology.mts with @osdk/maker

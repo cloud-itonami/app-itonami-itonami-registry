@@ -7,6 +7,11 @@
   "reason": "job-off",
   "evidence": "cron/jobs.json: 1 of 1 jobs disabled"
  },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "0a5e6d41a27d1d25be1c33a447210b1b7d6670bfe29b96da1c51a476e550dfcf",
+  "quote": "kotobase-po — product owner for kotobase.net"
+ },
  "limits": [
   {
    "file": "cron/jobs.json",
@@ -18,7 +23,5 @@
   "every 30m"
  ],
  "pinned": [],
- "missing": [
-  "objective"
- ]
+ "missing": []
 }

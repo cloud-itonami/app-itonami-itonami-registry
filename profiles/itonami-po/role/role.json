@@ -7,6 +7,11 @@
   "reason": "job-off",
   "evidence": "cron/jobs.json: 1 of 1 jobs disabled"
  },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "28c410a362f4543fb23b079194fa7870ace57f953a1081d302d35a6fbde3fc35",
+  "quote": "itonami-po — product owner for itonami.cloud"
+ },
  "limits": [
   {
    "file": "cron/jobs.json",
@@ -18,7 +23,5 @@
   "every 10m"
  ],
  "pinned": [],
- "missing": [
-  "objective"
- ]
+ "missing": []
 }

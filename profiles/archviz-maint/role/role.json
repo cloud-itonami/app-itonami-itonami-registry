@@ -12,10 +12,14 @@
   "sha256": "7740a3bf3c416036077653d18bef1ba36ad7840730851f6e6cb9e99794bd07ec",
   "quote": "archviz-maint: maintainer bot for kotoba-lang/render (render): health scan, CI red detection, propose-only PRs, 30min cron"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "profile.yaml",
+   "sha256": "7740a3bf3c416036077653d18bef1ba36ad7840730851f6e6cb9e99794bd07ec",
+   "quote": "archviz-maint: maintainer bot for kotoba-lang/render (render): health scan, CI red detection, propose-only PRs, 30min cron"
+  }
+ ],
  "sourceSchedules": [],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

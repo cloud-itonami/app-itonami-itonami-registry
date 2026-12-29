@@ -12,10 +12,19 @@
   "sha256": "83a648575f4a6b15a879730e7a943f5076854837ab7d89674810204a564dade9",
   "quote": "tsukuru 運営 fleet: 商品設計 sim/審査/RFQ 進行"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "58834a7208097c5733f526ce8895b00ad3ca23c285d7e6d479563f0f48efc21f",
+   "quote": "**自分でコードを直さない** (修正は maint 系 bot か人)。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "58834a7208097c5733f526ce8895b00ad3ca23c285d7e6d479563f0f48efc21f",
+   "quote": "既存行を書き換えない。"
+  }
+ ],
  "sourceSchedules": [],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

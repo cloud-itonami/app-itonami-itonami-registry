@@ -12,10 +12,14 @@
   "sha256": "89c871d5f5970fd1377a2ccf9c2d5fd47db7a9417cef0fe554cda4a4819186bc",
   "quote": "Amu co-scientist: kotoba-lang/amu を世界最速 runtime & build-time OS にする検証ループ (perfgate 測定ベース)"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "9af9ba11413d8fae68c533c69ec9d862663bbe7ba89e5f45b493e085e0dac9b9",
+   "quote": "`amu` ワークスペースで `nbb`/`clojure` を実行してよいが、 ベンチマーク結果の改変や quiet gate の迂回は絶対にしない。"
+  }
+ ],
  "sourceSchedules": [],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

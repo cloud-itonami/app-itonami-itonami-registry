@@ -7,11 +7,19 @@
   "reason": "no-job",
   "evidence": "cron/jobs.json: no job"
  },
- "limits": [],
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "464b84acb752badc5b553c222946a213a092f0bc49a89fec1d40bf7b56eb4c31",
+  "quote": "itonami-eng — engineer for itonami.cloud"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "464b84acb752badc5b553c222946a213a092f0bc49a89fec1d40bf7b56eb4c31",
+   "quote": "- **Nothing leaves this machine on your say-so.** Outbound email, posts, replies, deploys: draft them, name what you would send and to whom, and stop there."
+  }
+ ],
  "sourceSchedules": [],
  "pinned": [],
- "missing": [
-  "objective",
-  "limits"
- ]
+ "missing": []
 }

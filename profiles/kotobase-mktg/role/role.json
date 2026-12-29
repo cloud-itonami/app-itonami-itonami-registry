@@ -7,11 +7,29 @@
   "reason": "no-job",
   "evidence": "cron/jobs.json: no job"
  },
- "limits": [],
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "198b7b6b379fc5d49922621101efdcdd47972a933b41b5e80070eb60b280b41b",
+  "quote": "kotobase-mktg — marketing for kotobase.net"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "198b7b6b379fc5d49922621101efdcdd47972a933b41b5e80070eb60b280b41b",
+   "quote": "Publishing is a separate, human decision.**"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "198b7b6b379fc5d49922621101efdcdd47972a933b41b5e80070eb60b280b41b",
+   "quote": "- You have no tools: you cannot open the site or read the repo."
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "198b7b6b379fc5d49922621101efdcdd47972a933b41b5e80070eb60b280b41b",
+   "quote": "**You have no tools** -- this profile runs on the Claude bridge, which does not carry tool schemas."
+  }
+ ],
  "sourceSchedules": [],
  "pinned": [],
- "missing": [
-  "objective",
-  "limits"
- ]
+ "missing": []
 }

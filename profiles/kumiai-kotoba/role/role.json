@@ -7,14 +7,27 @@
   "reason": "needs-checkout",
   "evidence": "scripts/kotoba_migration_tick.py: acceptance.cljs` in the child repo — build AND accep"
  },
- "limits": [],
+ "objective": {
+  "file": "cron/jobs.json",
+  "sha256": "d22a24c19acf3c6a45a9dbeb641371bc8e19b464fa4db6325615d7b8bb423005",
+  "quote": "measure the Kotoba migration frontier: the JVM-free gate, amu#835, and slice qualification (propose-only; silent when nothing changed)"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "a0f72bc43b1f6be3b88b806923f95370444d4256aaee686518a31a3db945a623",
+   "quote": "移行を進めない。**"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "d22a24c19acf3c6a45a9dbeb641371bc8e19b464fa4db6325615d7b8bb423005",
+   "quote": "Read the last two lines of ~/.hermes/profiles/kumiai-kotoba/workspace/kotoba-migration-ledger.jsonl (the gate job writes one line per run; do NOT run the gate yourself)."
+  }
+ ],
  "sourceSchedules": [
   "0 */12 * * *",
   "15 16 * * *"
  ],
  "pinned": [],
- "missing": [
-  "objective",
-  "limits"
- ]
+ "missing": []
 }

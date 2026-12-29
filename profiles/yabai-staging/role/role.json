@@ -13,14 +13,23 @@
   "sha256": "ad2f9edc8c47471c28a2c672757ec952cd810223d349b99bd96a78b3e0da63f9",
   "quote": "R2 `ai-gftd-staging` バケットへ大規模 dataset を chunk 保存する fetcher bot。"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "ad2f9edc8c47471c28a2c672757ec952cd810223d349b99bd96a78b3e0da63f9",
+   "quote": "raw オブジェクトの内容を wiki に書かない。"
+  },
+  {
+   "file": "cron/jobs.json",
+   "sha256": "743bd89a3032e87409e9600e6dbfaed566a30f293d5d5006c5ccefd2e34a0aa6",
+   "quote": "raw の中身を wiki に書かない。"
+  }
+ ],
  "sourceSchedules": [
   "40 16 * * *"
  ],
  "pinned": [
   "itonami.edn"
  ],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

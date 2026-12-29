@@ -12,12 +12,26 @@
   "sha256": "a0d25388f7442bd3186c4da0770834b6d374f4a708c6c1e753d50abe1ea2695b",
   "quote": "Worldwide standards-body activity (ISO/IEC/IEEE/ITU/IETF) activity crawl bot for wiki.yataverse.com - world-standards corpus"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "7397cb3dc98859eea2fe5bf4c21d07cf55834f15259939dd7f324435cd9a602a",
+   "quote": "gate が reject したら PR を開かない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "7397cb3dc98859eea2fe5bf4c21d07cf55834f15259939dd7f324435cd9a602a",
+   "quote": "merge / main 直 push / force-push はない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "7397cb3dc98859eea2fe5bf4c21d07cf55834f15259939dd7f324435cd9a602a",
+   "quote": "knowledge/ledger/ と knowledge/receipts/ は触らない（append-only history）。"
+  }
+ ],
  "sourceSchedules": [
   "35 8 * * *"
  ],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

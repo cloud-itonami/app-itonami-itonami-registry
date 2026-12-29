@@ -12,12 +12,16 @@
   "sha256": "7580c432905f8639cad79d8bde275bfa6921d4101cf63df4e6dfd9c7471433d9",
   "quote": "Self-hosted DNS & Content-Addressed Web mesh operator for amano app-chain."
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "1a8c669b4c990f925c21f2457ecb3d11d6cac5439813241fceca0e5aa4968631",
+   "quote": "No direct unvetted mutations on production root zones."
+  }
+ ],
  "sourceSchedules": [
   "0 */2 * * *"
  ],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

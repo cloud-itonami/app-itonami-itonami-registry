@@ -12,10 +12,14 @@
   "sha256": "23dc8592b580c6fae3d29dce331474fe7bbfbc4f5fcbf327eecad734c6d1a1eb",
   "quote": "bim-app-maint: maintainer bot for cloud-itonami/bim (bim): health scan, CI red detection, propose-only PRs, 30min cron"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "profile.yaml",
+   "sha256": "23dc8592b580c6fae3d29dce331474fe7bbfbc4f5fcbf327eecad734c6d1a1eb",
+   "quote": "bim-app-maint: maintainer bot for cloud-itonami/bim (bim): health scan, CI red detection, propose-only PRs, 30min cron"
+  }
+ ],
  "sourceSchedules": [],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

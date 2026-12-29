@@ -12,10 +12,14 @@
   "sha256": "9b5ed70eb41bd188faae1a0d3b5a46b318aa37da3b3c4d5f00178745dec01c67",
   "quote": "kotobase engineer"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "769502e50b0714bc0743c6cc4b4bc719f340df8051f4783ed6ba8666b66733b2",
+   "quote": "- **Nothing leaves this machine on your say-so.** Outbound email, posts, replies, deploys: draft them, name what you would send and to whom, and stop there."
+  }
+ ],
  "sourceSchedules": [],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

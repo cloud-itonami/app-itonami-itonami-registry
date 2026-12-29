@@ -7,6 +7,11 @@
   "reason": "needs-checkout",
   "evidence": "cron/jobs.json: 現状を報告して終了すること (次の反復に引き継ぐ。状態は worktree の untracked file か ~/.herm"
  },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "cd1af85a5f733a4994dff479d1aa009db31cb94175e8e47479019386a73b6d50",
+  "quote": "linux-parity — amu / aiueos を Linux 並の成熟度へ"
+ },
  "limits": [
   {
    "file": "SOUL.md",
@@ -28,7 +33,5 @@
   "37 2 * * *"
  ],
  "pinned": [],
- "missing": [
-  "objective"
- ]
+ "missing": []
 }

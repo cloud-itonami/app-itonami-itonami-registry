@@ -12,12 +12,16 @@
   "sha256": "75c807d6e1dfda09588cafb5e153a9aa80b1eb216fa94eedc1c23ee6901af8e2",
   "quote": "giemon シミュレーション学習成熟ループ: bench (15-30min cron cowork)"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "4898e605891d870b908493a85bf65fafa2a2f543c3c55d55ce12968cca870fd5",
+   "quote": "コードを修正しない。"
+  }
+ ],
  "sourceSchedules": [
   "4 1-23/3 * * *"
  ],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }
