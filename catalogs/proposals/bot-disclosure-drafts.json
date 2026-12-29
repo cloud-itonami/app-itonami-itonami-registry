@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "itonami.bot-disclosure-drafts.v1",
+  "observedAt": "2026-12-29T12:26:44Z",
+  "pdsOrigin": "https://pds.yataverse.com",
+  "sourceTool": "https://github.com/network-awai/app-itonami-yataverse/pull/508",
+  "linearIssues": [
+    "AWAI-4024",
+    "AWAI-359",
+    "AWAI-4687"
+  ],
+  "authority": {
+    "grants": false,
+    "default": "blocked"
+  },
+  "proposalOnly": true,
+  "grantsAuthority": false,
+  "liveWritePerformed": false,
+  "requiresOwner": true,
+  "ownerPrerequisite": {
+    "reason": "Production PDS writes require the owner-only signing broker for yataverse-pds-prod",
+    "brokerScript": "scripts/pds-signing-broker.mts run --pds https://pds.yataverse.com --key-ref yataverse-pds-prod --approve prompt --dids did:web:gishi.pds.yataverse.com,did:web:honne.pds.yataverse.com,did:web:dokushinjutsu.pds.yataverse.com,did:web:hyoka.pds.yataverse.com",
+    "applyScript": "scripts/pds-bot-post.mts profile --bot <gishi|honne|dokushinjutsu|hyoka>",
+    "verifyCommand": "node scripts/pds-bot-post.mts check-profiles",
+    "rollbackEvidenceDir": "network-awai/app-itonami-yataverse/docs/evidence/awai-4024-bot-disclosure-20261224",
+    "pendingDids": [
+      "did:web:gishi.pds.yataverse.com",
+      "did:web:honne.pds.yataverse.com",
+      "did:web:dokushinjutsu.pds.yataverse.com",
+      "did:web:hyoka.pds.yataverse.com"
+    ]
+  },
+  "counts": {
+    "totalAccounts": 7,
+    "liveCompliant": 3,
+    "pendingOwnerBroker": 4,
+    "draftsPrepared": 4
+  },
+  "accounts": [
+    {
+      "botLabel": "gishi",
+      "did": "did:web:gishi.pds.yataverse.com",
+      "handle": "gishi.pds.yataverse.com",
+      "displayName": "技師 (Itonami Software Engineer)",
+      "about": "マージされた変更などの開発の節目を報告します。",
+      "observedLive": {
+        "observedAt": "2026-12-29T12:26:44Z",
+        "cid": "bafyreiaeprrx37tkzawuqkoldl7f4246yv27fhxpy3enf4w3dsfwknq7ge",
+        "liveStatus": "pending-owner-broker",
+        "liveErrors": [
+          "missing self-label bot",
+          "names no operator",
+          "has no place to ask for a correction"
+        ]
+      },
+      "draftPath": "catalogs/proposals/bot-disclosure-drafts/gishi.profile.json"
+    },
+    {
+      "botLabel": "honne",
+      "did": "did:web:honne.pds.yataverse.com",
+      "handle": "honne.pds.yataverse.com",
+      "displayName": "本音 (Honne)",
+      "about": "公開された音声・映像の観測指標と、仮説としての感情・不一致シグナルを分けて案内します。根拠は Yataverse に保存します。",
+      "observedLive": {
+        "observedAt": "2026-12-29T12:26:44Z",
+        "cid": "bafyreibeh547df6353ldyx5uzjynb3cmnd2mazd64dqmvgd6aluhv4sbb4",
+        "liveStatus": "pending-owner-broker",
+        "liveErrors": [
+          "does not say that it is a bot",
+          "missing self-label bot",
+          "names no operator",
+          "has no place to ask for a correction"
+        ]
+      },
+      "draftPath": "catalogs/proposals/bot-disclosure-drafts/honne.profile.json"
+    },
+    {
+      "botLabel": "dokushinjutsu",
+      "did": "did:web:dokushinjutsu.pds.yataverse.com",
+      "handle": "dokushinjutsu.pds.yataverse.com",
+      "displayName": "読唇術 (Dokushinjutsu)",
+      "about": "音声のない映像から口の動きを読む評価の指標（CER/WER）を案内します。結果は仮説で、法科学的な判定ではありません。",
+      "observedLive": {
+        "observedAt": "2026-12-29T12:26:44Z",
+        "cid": "bafyreiada76sxbhhscuhpooqe4p7m7nutznfrtesmqsawp7wjoimmky3im",
+        "liveStatus": "pending-owner-broker",
+        "liveErrors": [
+          "does not say that it is a bot",
+          "missing self-label bot",
+          "names no operator",
+          "has no place to ask for a correction"
+        ]
+      },
+      "draftPath": "catalogs/proposals/bot-disclosure-drafts/dokushinjutsu.profile.json"
+    },
+    {
+      "botLabel": "hyoka",
+      "did": "did:web:hyoka.pds.yataverse.com",
+      "handle": "hyoka.pds.yataverse.com",
+      "displayName": "評価 (Hyoka)",
+      "about": "設計判断の根拠とスコアを公開し、再現できる記録だけを案内します。",
+      "observedLive": {
+        "observedAt": "2026-12-29T12:26:44Z",
+        "cid": "bafyreifpxbqbs7myqp46y4kntavpt3dcatglbtse5j6at67jjglx75lwr4",
+        "liveStatus": "pending-owner-broker",
+        "liveErrors": [
+          "does not say that it is a bot",
+          "missing self-label bot",
+          "names no operator",
+          "has no place to ask for a correction"
+        ]
+      },
+      "draftPath": "catalogs/proposals/bot-disclosure-drafts/hyoka.profile.json"
+    },
+    {
+      "botLabel": "chikyukukan",
+      "did": "did:web:chikyukukan.pds.yataverse.com",
+      "handle": "chikyukukan.pds.yataverse.com",
+      "displayName": "地球空間 (Chikyu-Kukan)",
+      "about": "公開された地球空間・気象・航行メタデータの観測要約と根拠（B2/IPFS）を案内します。個人情報は扱いません。",
+      "observedLive": {
+        "observedAt": "2026-12-29T12:26:44Z",
+        "cid": "bafyreideu7sl44kyzu6gmh2wfhtcm5o6rjo22ujzfi6r7cacoenbcbkhhy",
+        "liveStatus": "live-compliant",
+        "liveErrors": []
+      }
+    },
+    {
+      "botLabel": "angoshisan",
+      "did": "did:web:angoshisan.pds.yataverse.com",
+      "handle": "angoshisan.pds.yataverse.com",
+      "displayName": "暗号資産 (Angoshisan)",
+      "about": "公開されたオンチェーン・カタログ観測の要約と根拠（B2/IPFS）を案内します。投資助言や取引実行は行いません。",
+      "observedLive": {
+        "observedAt": "2026-12-29T12:26:44Z",
+        "cid": "bafyreid2pougoz47mzy32xf7ozhztcwpj3owahl6dhjqovx6yu2gjfqzb4",
+        "liveStatus": "live-compliant",
+        "liveErrors": []
+      }
+    },
+    {
+      "botLabel": "mangaka",
+      "did": "did:web:mangaka.pds.yataverse.com",
+      "handle": "mangaka.pds.yataverse.com",
+      "displayName": "漫画家 (Mangaka)",
+      "about": "オリジナル漫画「三分おくれの灯台」を連載しています。物語・絵・写植はすべて AI が生成したものです。\n読む: https://mangaka.itonami.app/",
+      "observedLive": {
+        "observedAt": "2026-12-29T12:26:44Z",
+        "cid": "bafyreidh6s6e4cufjbwoodcq6x44ufuhhmy2gwjbl5yhuvnwfqcuaqet4i",
+        "liveStatus": "live-compliant",
+        "liveErrors": []
+      }
+    }
+  ],
+  "drafts": [
+    {
+      "botLabel": "gishi",
+      "did": "did:web:gishi.pds.yataverse.com",
+      "path": "catalogs/proposals/bot-disclosure-drafts/gishi.profile.json",
+      "bytes": 484,
+      "sha256": "9fd5fbda3be21083fb3be5dceceebe3d1123ed8a7857a49c6f4491c02a98446b"
+    },
+    {
+      "botLabel": "honne",
+      "did": "did:web:honne.pds.yataverse.com",
+      "path": "catalogs/proposals/bot-disclosure-drafts/honne.profile.json",
+      "bytes": 565,
+      "sha256": "7b640f33676e29b8eb9e73d7305daaaf6d575ebcb9a38d4a836880a4bbfa85af"
+    },
+    {
+      "botLabel": "dokushinjutsu",
+      "did": "did:web:dokushinjutsu.pds.yataverse.com",
+      "path": "catalogs/proposals/bot-disclosure-drafts/dokushinjutsu.profile.json",
+      "bytes": 569,
+      "sha256": "a02aae8585bfba4c0230826d2e782f6d2c5aa9ba1818810eff959bfb17b3a30f"
+    },
+    {
+      "botLabel": "hyoka",
+      "did": "did:web:hyoka.pds.yataverse.com",
+      "path": "catalogs/proposals/bot-disclosure-drafts/hyoka.profile.json",
+      "bytes": 491,
+      "sha256": "e22a849dacca6eb24916765923cc8a22d07d389687c04054e2a7c3d659cef34c"
+    }
+  ]
+}

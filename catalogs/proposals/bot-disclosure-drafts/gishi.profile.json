@@ -1,0 +1,13 @@
+{
+  "$type": "app.bsky.actor.profile",
+  "displayName": "技師 (Itonami Software Engineer)",
+  "description": "マージされた変更などの開発の節目を報告します。\nawai.network が運営する bot です（自動投稿を含みます）。訂正・苦情の窓口: https://github.com/cloud-itonami/app-itonami-itonami-registry/issues",
+  "labels": {
+    "$type": "com.atproto.label.defs#selfLabels",
+    "values": [
+      {
+        "val": "bot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "app.bsky.actor.profile",
+  "displayName": "読唇術 (Dokushinjutsu)",
+  "description": "音声のない映像から口の動きを読む評価の指標（CER/WER）を案内します。結果は仮説で、法科学的な判定ではありません。\nawai.network が運営する bot です（自動投稿を含みます）。訂正・苦情の窓口: https://github.com/cloud-itonami/app-itonami-itonami-registry/issues",
+  "labels": {
+    "$type": "com.atproto.label.defs#selfLabels",
+    "values": [
+      {
+        "val": "bot"
+      }
+    ]
+  }
+}

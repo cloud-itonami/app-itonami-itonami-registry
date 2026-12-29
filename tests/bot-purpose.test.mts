@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { test } from "node:test";
-import { SAME_JOB, WATCHES, decidePurpose, runFiles, watchErrors, type WatchFile } from "../ontology/bot-purpose.mts";
+import { OWN_SCRIPT_CONTRACTS, SAME_JOB, WATCHES, decidePurpose, runFiles, startContractErrors, watchErrors, watchStartContracts, type StartContractJob, type WatchFile } from "../ontology/bot-purpose.mts";
 import { manifests, problems } from "../scripts/bot-purpose.mts";
 import { validateBotRecords, type BotRecords } from "../ontology/bot-record.mts";
 
@@ -70,4 +70,46 @@ test("a record without a purpose is refused", () => {
   const doc = published() as any;
   delete doc.records.find((r: any) => r.id === "samu").purpose;
   assert.throws(() => validateBotRecords(doc, all), /samu: purpose/);
+});
+test("all 19 runnable profiles satisfy the start contract and watch itonami.edn declares owner, stop, budget", () => {
+  for (const id of Object.keys(WATCHES)) {
+    const w = JSON.parse(readFileSync(join(ROOT, "profiles", id, "run/watch.json"), "utf8")) as WatchFile;
+    const files = runFiles(w);
+    const ie = readFileSync(join(ROOT, "profiles", id, "run/itonami.edn"), "utf8");
+    const ye = readFileSync(join(ROOT, "profiles", id, "run/yakuwari.edn"), "utf8");
+    assert.equal(ie, files["itonami.edn"], id);
+    assert.match(ie, /:profile\/owner "itonami-bot-runtime"/, id);
+    assert.match(ie, /:stop \{:timeout-sec 300 :max-consecutive-failures 3\}/, id);
+    assert.match(ie, /:budget \{:runs-per-day \d+ :tokens-per-run 6000 :tokens-per-day \d+\}/, id);
+    if (WATCHES[id]!.peer) assert.match(ie, /:peer-job \{:job-id "goal" :bot-id "awai-arb" :peer-job-id "watch"/, id);
+    assert.deepEqual(startContractErrors(id, watchStartContracts(w), ye), [], id);
+  }
+  const gic = all.find((m) => m.id === "global-infra-capacity")!;
+  const gicYe = readFileSync(join(ROOT, "profiles/global-infra-capacity/substance/yakuwari.edn"), "utf8");
+  const gicCron = readFileSync(join(ROOT, "profiles/global-infra-capacity/substance/cron/jobs.json"), "utf8");
+  assert.deepEqual(
+    startContractErrors("global-infra-capacity", OWN_SCRIPT_CONTRACTS["global-infra-capacity"]!, gicYe, gic.profile.files.map((f) => f.path), gicCron),
+    [],
+  );
+  assert.equal(Object.keys(WATCHES).length + Object.keys(OWN_SCRIPT_CONTRACTS).length, 19);
+});
+test("startContractErrors rejects missing owner, bad schedule, excessive timeout, nonzero script budget, missing or forbidden capabilities", () => {
+  const base: StartContractJob = {
+    jobId: "watch",
+    owner: "itonami-bot-runtime",
+    kind: "public-watch",
+    needs: ["read_public_source", "save_finding"],
+    start: { source: "0 1 * * *", onCalendar: "*-*-* 01:00:00 Asia/Tokyo", everyHours: 24 },
+    stop: { timeoutSec: 300, maxConsecutiveFailures: 3 },
+    budget: { runsPerDay: 7, tokensPerRun: 6000, tokensPerDay: 42000 },
+  };
+  const okYak = "[{:capability :read_public_source :decision :autonomous}\n {:capability :save_finding :decision :autonomous}\n {:capability :publish :decision :blocked}]";
+  assert.deepEqual(startContractErrors("x", [base], okYak), []);
+  assert.match(startContractErrors("x", [{ ...base, owner: "" }], okYak).join("\n"), /owner is missing/);
+  assert.match(startContractErrors("x", [{ ...base, start: { ...base.start, onCalendar: "daily" } }], okYak).join("\n"), /invalid start\.onCalendar/);
+  assert.match(startContractErrors("x", [{ ...base, start: { ...base.start, everyHours: 0 } }], okYak).join("\n"), /everyHours must be > 0/);
+  assert.match(startContractErrors("x", [{ ...base, stop: { ...base.stop, timeoutSec: 1801 } }], okYak).join("\n"), /timeoutSec must be integer 1\.\.1800/);
+  assert.match(startContractErrors("x", [{ ...base, kind: "profile-script", script: "scripts/a.py", budget: { runsPerDay: 7, tokensPerRun: 100, tokensPerDay: 100 } }], okYak).join("\n"), /0 token budget/);
+  assert.match(startContractErrors("x", [base], "[{:capability :read_public_source :decision :autonomous}]").join("\n"), /save_finding is not :autonomous/);
+  assert.match(startContractErrors("x", [base], "[{:capability :read_public_source :decision :autonomous}\n {:capability :save_finding :decision :autonomous}\n {:capability :publish :decision :autonomous}]").join("\n"), /forbidden capability publish is :autonomous/);
 });

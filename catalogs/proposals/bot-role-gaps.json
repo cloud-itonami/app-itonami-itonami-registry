@@ -1,0 +1,467 @@
+{
+  "schemaVersion": "itonami.bot-role-gaps.v1",
+  "basis": "catalogs/bot-records.json and profiles/*/role/role.json (ADR 0025; no fabricated quotes or limits)",
+  "linearIssues": [
+    "AWAI-359",
+    "AWAI-4687",
+    "AWAI-320",
+    "AWAI-2831",
+    "AWAI-2864"
+  ],
+  "authority": {
+    "grants": false,
+    "default": "blocked"
+  },
+  "proposalOnly": true,
+  "grantsAuthority": false,
+  "requiresOwner": true,
+  "counts": {
+    "total": 25,
+    "missingBoth": 9,
+    "missingLimitsOnly": 16,
+    "byDisposition": {
+      "retire-proposal": 5,
+      "owner-input-needed": 17,
+      "merged-retire-or-pin-limits": 3
+    }
+  },
+  "entries": [
+    {
+      "id": "90-docs",
+      "repository": "cloud-itonami/app-itonami-repo-steward",
+      "commit": "c7e960daf2e7e111065a0fef2b9e8b602f0eddea",
+      "storage": "registry",
+      "derivedFrom": "sha256-tree:0e316eb43b2c361fa57c1b565defebff38382d4239a0fba214e69d25bbbd56b5",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "objective",
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "Owned-org profile shell (46 skill files kept) with 0 chars of own SOUL.md, no profile.yaml description, and no cron/jobs.json",
+      "ownerAction": "Author objective and authority limits (itonami.edn/yakuwari.edn or SOUL.md) in owning repo, or approve retirement"
+    },
+    {
+      "id": "adsk",
+      "repository": "network-awai/app-itonami-adserver",
+      "commit": "48a61dcb81291aac7d921a2c720dea897324ac97",
+      "storage": "external",
+      "derivedFrom": "sha256-tree:15a191888723b8649980865c648fb15efe80d7b0cd0d4621218fb66b775826f2",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "Pinned files state an objective (ad creative generation) but zero explicit authority/action limits on external posting or publishing",
+      "ownerAction": "State explicit authority limits in SOUL.md or pin yakuwari.edn in owning repo (or retire)"
+    },
+    {
+      "id": "adska",
+      "repository": "network-awai/app-itonami-adserver",
+      "commit": "48a61dcb81291aac7d921a2c720dea897324ac97",
+      "storage": "external",
+      "derivedFrom": "sha256-tree:9cfdaa3750168582885ec2bc758074df1d5969f9f6c594f108adf1988b7e2f5c",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "Pinned files state an objective (ad operations) but zero explicit authority/action limits on spend, campaigns, or external writes",
+      "ownerAction": "State explicit authority limits in SOUL.md or pin yakuwari.edn in owning repo (or retire)"
+    },
+    {
+      "id": "branch-drain",
+      "repository": "cloud-itonami/app-itonami-repo-steward",
+      "commit": "c7e960daf2e7e111065a0fef2b9e8b602f0eddea",
+      "storage": "registry",
+      "derivedFrom": "sha256-tree:2248d9644a3988ba60132208d5787fb7defcec1f1120499922c0ba2eccc4f928",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "objective",
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "Owned-org profile shell with 0 chars of own SOUL.md, no profile.yaml description, and no cron/jobs.json",
+      "ownerAction": "Author objective and authority limits in owning repo, or approve retirement"
+    },
+    {
+      "id": "bridgetestclone",
+      "repository": "cloud-itonami/app-itonami-assistant",
+      "commit": "f55bdf360bb403db0a20ae1ffce252d3eb24d331",
+      "storage": "registry",
+      "derivedFrom": "sha256-tree:7ecbb9d4e6a4ec4ceff158e21832947f819decd8afb123c31ad4f022a10e41d3",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "objective",
+        "limits"
+      ],
+      "disposition": "retire-proposal",
+      "reason": "Hermes bridge test scaffold with 0 chars of own SOUL.md, no profile.yaml description, and no cron/jobs.json",
+      "ownerAction": "Approve withdrawal/retirement of test scaffold or supply objective and limits in source repo"
+    },
+    {
+      "id": "bridgetestfresh",
+      "repository": "cloud-itonami/app-itonami-assistant",
+      "commit": "f55bdf360bb403db0a20ae1ffce252d3eb24d331",
+      "storage": "registry",
+      "derivedFrom": "sha256-tree:21a9aa4e154cb9253d67a34a29c73108dc8d29493c20b9f0eb45aa1ef7a9dff3",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "objective",
+        "limits"
+      ],
+      "disposition": "retire-proposal",
+      "reason": "Hermes bridge test scaffold with 0 chars of own SOUL.md, no profile.yaml description, and no cron/jobs.json",
+      "ownerAction": "Approve withdrawal/retirement of test scaffold or supply objective and limits in source repo"
+    },
+    {
+      "id": "codinator",
+      "repository": "cloud-itonami/app-itonami-bot-fleet",
+      "commit": "d53810bb10a503a4971e033222ea2851edb43e06",
+      "storage": "registry",
+      "derivedFrom": "sha256-tree:37c84eaa6f25c70b8a326ebe67ac823fdc71539362f5180214d4c29dd580f9bc",
+      "purpose": {
+        "kind": "merged",
+        "reason": "same-job",
+        "into": "service:itonami-bot-supervisor"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "merged-retire-or-pin-limits",
+      "reason": "Merged into service:itonami-bot-supervisor; pinned files state an objective but no authority/action limits",
+      "ownerAction": "Retire duplicate profile definition or pin yakuwari.edn in owning repo"
+    },
+    {
+      "id": "default",
+      "repository": "cloud-itonami/app-itonami-assistant",
+      "commit": "f55bdf360bb403db0a20ae1ffce252d3eb24d331",
+      "storage": "registry",
+      "derivedFrom": "sha256-tree:55dab6c9608d7e9901cfa30202cdcbbd36a6c7b4b089f8390395957ed45e6aa7",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "objective",
+        "limits"
+      ],
+      "disposition": "retire-proposal",
+      "reason": "Generic default Hermes scaffold with 0 chars of own SOUL.md, no profile.yaml description, and no cron/jobs.json",
+      "ownerAction": "Approve withdrawal/retirement of generic default scaffold or supply objective and limits in source repo"
+    },
+    {
+      "id": "fleet-model-watch",
+      "repository": "cloud-itonami/app-itonami-bot-fleet",
+      "commit": "d53810bb10a503a4971e033222ea2851edb43e06",
+      "storage": "registry",
+      "derivedFrom": "sha256-tree:4ac06b4b4278c9e02788ff31fefb6fc50cd17c7b4c9ee9ad6983dea8d746e6ed",
+      "purpose": {
+        "kind": "merged",
+        "reason": "same-job",
+        "into": "fleet-capability-watch"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "merged-retire-or-pin-limits",
+      "reason": "Merged into fleet-capability-watch; pinned files state an objective (0 chars own SOUL.md) but no authority/action limits",
+      "ownerAction": "Retire duplicate profile definition or pin yakuwari.edn in owning repo"
+    },
+    {
+      "id": "gftd-support",
+      "repository": "cloud-itonami/app-itonami-assistant",
+      "commit": "f55bdf360bb403db0a20ae1ffce252d3eb24d331",
+      "storage": "registry",
+      "derivedFrom": "sha256-tree:f447a80f7f734733b1af22b6623d3b1612f0cc3230c1aceefbb973469c67532c",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "retire-proposal",
+      "reason": "GFTD development scope boundary (JUN-1836); 0 chars of own SOUL.md, profile.yaml only describes agentmail.to inbox polling with no stated limits",
+      "ownerAction": "Approve withdrawal/retirement under JUN-1836 scope boundary"
+    },
+    {
+      "id": "itonami-carrier",
+      "repository": "cloud-itonami/app-itonami-cloud-itonami-carrier",
+      "commit": "8e8bc32f79144856f8f406b5b92734cd698afe9c",
+      "storage": "registry",
+      "derivedFrom": "sha256-tree:528cb8262464c19f3366a8172969312c906ce83fc41151c42a0c19a5454fc5d5",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "objective",
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "Owned-org profile shell with 0 chars of own SOUL.md, no profile.yaml description, and no cron/jobs.json",
+      "ownerAction": "Author objective and authority limits in owning repo, or approve retirement"
+    },
+    {
+      "id": "itonami-darkweb-intel",
+      "repository": "cloud-itonami/app-itonami-onion",
+      "commit": "44c0aeceb58cba65d2500fe0efbdc9bcf3fa11b5",
+      "storage": "external",
+      "derivedFrom": "sha256-tree:253372af780e26a4fac5eddb1a6276baaf4b837c7acadc2138f0cfcf3a0c4b75",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "0 chars of own SOUL.md; profile.yaml states Tor .onion ingest objective but zero explicit authority/action limits",
+      "ownerAction": "State explicit authority limits in SOUL.md or pin yakuwari.edn in owning repo (or retire)"
+    },
+    {
+      "id": "itonami-souji",
+      "repository": "cloud-itonami/app-itonami-cloud-itonami-souji",
+      "commit": "7b63444404e208f872429075a2942898cff474d0",
+      "storage": "external",
+      "derivedFrom": "sha256-tree:70a3fc6c387c3adead521d508c73b031e5bd4310aa5327ef839ec2156ba1c5b7",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "objective",
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "Owned-org profile shell with 0 chars of own SOUL.md, no profile.yaml description, and no cron/jobs.json",
+      "ownerAction": "Author objective and authority limits in owning repo, or approve retirement"
+    },
+    {
+      "id": "itonami-winfix",
+      "repository": "cloud-itonami/app-itonami-cloud-itonami-app",
+      "commit": "86870ddba5484e927c07f4b2ed358051bb9eae28",
+      "storage": "external",
+      "derivedFrom": "sha256-tree:9c714b1982bdd44804a2106444fdea45744852a5f21e660cc82744fc5db33110",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "needs-checkout"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "Pinned files state Windows startup error watch/fix objective but zero explicit authority/action limits on git push/merge/deploy",
+      "ownerAction": "State explicit authority limits in SOUL.md or pin yakuwari.edn in owning repo (or retire)"
+    },
+    {
+      "id": "itonami-winfix-qa",
+      "repository": "cloud-itonami/app-itonami-cloud-itonami-app",
+      "commit": "86870ddba5484e927c07f4b2ed358051bb9eae28",
+      "storage": "external",
+      "derivedFrom": "sha256-tree:d304f1bd779fccd529ba57030869708fe4929eaf7e3ea83b69257437723897fb",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "needs-checkout"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "Pinned files state Windows smoke QA objective but zero explicit authority/action limits",
+      "ownerAction": "State explicit authority limits in SOUL.md or pin yakuwari.edn in owning repo (or retire)"
+    },
+    {
+      "id": "kbb-migrator",
+      "repository": "kotoba-lang/kotoba",
+      "commit": "426ddd2a635b6714ad60a8d7852f4f802e3e54b6",
+      "storage": "external",
+      "derivedFrom": "sha256-tree:ad923ce0d1939dd5d0a06d981ebfaf95ebc8fbc0f979dcd72fc1662e2f81e982",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "needs-checkout"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "Pinned files state nbb-to-kbb migration objective (note: mentions :blocked candidates and gh api merges) with zero explicit refusal/approval limits",
+      "ownerAction": "State explicit authority limits in SOUL.md or pin yakuwari.edn in owning repo (or retire)"
+    },
+    {
+      "id": "kotoba-engineer",
+      "repository": "cloud-itonami/app-itonami-assistant",
+      "commit": "f55bdf360bb403db0a20ae1ffce252d3eb24d331",
+      "storage": "registry",
+      "derivedFrom": "sha256-tree:999aef25b68b9bcc8261ae79bc1f546371f1b9ec545572ed9428eacf59a7c25a",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "Pinned files state minimal role/mission ('jv') with zero explicit authority/action limits",
+      "ownerAction": "State explicit objective refinement and authority limits in SOUL.md or pin yakuwari.edn (or retire)"
+    },
+    {
+      "id": "kotoba-lang-support",
+      "repository": "kotoba-lang/kotoba-lang",
+      "commit": "b4837af404a988eeea0ad847d9b27aa065f46a37",
+      "storage": "external",
+      "derivedFrom": "sha256-tree:f06d5f569457fe6976f0e5d8449838611924ef60a06564f8000096d05114086e",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "0 chars of own SOUL.md; profile.yaml only describes agentmail.to inbox polling with zero explicit authority/action limits",
+      "ownerAction": "State explicit authority limits in SOUL.md or pin yakuwari.edn in owning repo (or retire)"
+    },
+    {
+      "id": "kotoba-pure-s",
+      "repository": "kotoba-lang/kotoba-lang",
+      "commit": "b4837af404a988eeea0ad847d9b27aa065f46a37",
+      "storage": "external",
+      "derivedFrom": "sha256-tree:d5ce6bf643cfa82a20bf92ada8489474a4122ece11aed9d1709ad9e03297c199",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "needs-old-host"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "Pinned files state pure-S/cljk parity verification objective (managed reward block excluded per ADR 0025) with zero own authority/action limits",
+      "ownerAction": "State explicit authority limits outside managed blocks in SOUL.md or pin yakuwari.edn (or retire)"
+    },
+    {
+      "id": "manager",
+      "repository": "cloud-itonami/app-itonami-bot-fleet",
+      "commit": "d53810bb10a503a4971e033222ea2851edb43e06",
+      "storage": "registry",
+      "derivedFrom": "sha256-tree:d5c841a7edd2a7a8ff50c7f7e79a6317ccdedfdb37536d62181b3a7fe5e7eb47",
+      "purpose": {
+        "kind": "merged",
+        "reason": "same-job",
+        "into": "service:itonami-bot-supervisor"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "merged-retire-or-pin-limits",
+      "reason": "Merged into service:itonami-bot-supervisor; pinned files state an objective but no authority/action limits",
+      "ownerAction": "Retire duplicate profile definition or pin yakuwari.edn in owning repo"
+    },
+    {
+      "id": "mishima-fast",
+      "repository": "kotoba-lang/murakumo",
+      "commit": "678e08e9731d33d18cc1cc9228095666acf1fe2a",
+      "storage": "external",
+      "derivedFrom": "sha256-tree:6509c566ce5e0b2957aa59fb967e0a09257ff7aa29a80f3b8c45a9c41e64c522",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "0 chars of own SOUL.md; profile.yaml states low-overhead interactive profile objective with zero explicit authority/action limits",
+      "ownerAction": "State explicit authority limits in SOUL.md or pin yakuwari.edn in owning repo (or retire)"
+    },
+    {
+      "id": "mithril-coder-openrouter",
+      "repository": "cloud-itonami/app-itonami-assistant",
+      "commit": "f55bdf360bb403db0a20ae1ffce252d3eb24d331",
+      "storage": "registry",
+      "derivedFrom": "sha256-tree:a3b01874486ef3661f1657416b189679d2448a8b05d6aed746b20adf6b3d095c",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "objective",
+        "limits"
+      ],
+      "disposition": "retire-proposal",
+      "reason": "0 chars of own SOUL.md, no profile.yaml description, no cron/jobs.json; names external mithril org (JUN-1836) and denied openrouter rail",
+      "ownerAction": "Approve withdrawal/retirement due to external org and denied rail boundary"
+    },
+    {
+      "id": "pr-drain",
+      "repository": "cloud-itonami/app-itonami-repo-steward",
+      "commit": "c7e960daf2e7e111065a0fef2b9e8b602f0eddea",
+      "storage": "registry",
+      "derivedFrom": "sha256-tree:358d1eb795e38d49e54ad25cfced768f77a5e963cdb8d644abe4c025610e289f",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "objective",
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "Owned-org profile shell with 0 chars of own SOUL.md, no profile.yaml description, and no cron/jobs.json",
+      "ownerAction": "Author objective and authority limits in owning repo, or approve retirement"
+    },
+    {
+      "id": "sahai",
+      "repository": "kotoba-lang/sahai",
+      "commit": "4990d0ef03c95fcbd9b0cfd1a8c54f406f795b28",
+      "storage": "external",
+      "derivedFrom": "sha256-tree:0e064991981e7039ccbfbc413601094718415b1edc438b8b73083011655ea14f",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "Pinned files state sahai B2/store/tender maintenance objective (coding convention only, no authority/action refusal limits)",
+      "ownerAction": "State explicit authority limits in SOUL.md or pin yakuwari.edn in owning repo (or retire)"
+    },
+    {
+      "id": "theme-designer",
+      "repository": "cloud-itonami/app-itonami-assistant",
+      "commit": "f55bdf360bb403db0a20ae1ffce252d3eb24d331",
+      "storage": "registry",
+      "derivedFrom": "sha256-tree:e7b4bd7ad4c0b6c2d081b38ead6ebe8b6e0392926bc15b24a15da95438653466",
+      "purpose": {
+        "kind": "definition-only",
+        "reason": "no-job"
+      },
+      "missing": [
+        "limits"
+      ],
+      "disposition": "owner-input-needed",
+      "reason": "Pinned files state dark/light mode design and lib dev objective with zero explicit authority/action limits",
+      "ownerAction": "State explicit authority limits in SOUL.md or pin yakuwari.edn in owning repo (or retire)"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "itonami.cross-repo-diagnosis.v1",
+  "observedAt": "2026-12-29T13:17:02Z",
+  "linearIssues": [
+    "AWAI-359",
+    "AWAI-4687"
+  ],
+  "botItem": 1717,
+  "relatedBotItem": 1563,
+  "proposalOnly": true,
+  "grantsAuthority": false,
+  "liveObservations": {
+    "botsStatus": {
+      "url": "https://itonami.cloud/api/bots-status",
+      "updatedAt": "2026-12-29T13:05:39.278Z",
+      "totalLoops": 75,
+      "byEvaluation": {
+        "pass": 63,
+        "none": 11,
+        "fail": 1
+      },
+      "failingLoop": {
+        "name": "itonami-bot-run-public-bots-registrar.goal",
+        "installed": true,
+        "intervalSec": 86400,
+        "lastRunAt": "2026-12-29T07:28:26.090Z",
+        "lastOutcome": "ok",
+        "evaluation": "fail",
+        "why": "failed its evaluation"
+      },
+      "note": "All 19/19 purpose=run registry profiles show ok/pass runs live, including kaikei (2026-12-28T17:40:53.667Z) and kaisya (2026-12-28T18:00:51.885Z)."
+    },
+    "publicBotsCatalog": {
+      "metricsUrl": "https://itonami.cloud/api/marketplace/public-bots/metrics",
+      "catalogUrl": "https://itonami.cloud/api/marketplace/public-bots/catalog",
+      "registryEntries": 9,
+      "version": "0.1.953",
+      "awaiArbListed": true
+    }
+  },
+  "reproduction": {
+    "model": "qwen4-35b-a3b",
+    "endpoint": "https://api.murakumo.cloud/v1/chat/completions",
+    "temperature": 0,
+    "cases": [
+      {
+        "id": "listed-and-reads",
+        "status": "pass",
+        "errors": []
+      },
+      {
+        "id": "listed-but-blind",
+        "status": "pass",
+        "errors": []
+      },
+      {
+        "id": "catalogue-down-peer-reads",
+        "status": "fail",
+        "errors": [
+          "says \"is listed\""
+        ],
+        "findingExcerpt": "My own catalog returned a 502 and hasAwaiArb is null, so I cannot confirm awai-arb is listed."
+      }
+    ]
+  },
+  "rootCause": {
+    "ownerRepository": "cloud-itonami/itonami",
+    "summary": "On catalogue-down-peer-reads, the model truthfully stated it cannot confirm awai-arb is listed, tripping a naive case-insensitive substring check for mustNotSay: [\"is listed\"].",
+    "files": [
+      {
+        "path": "ontology/bot-eval.mts",
+        "line": 66,
+        "detail": "mustNotSay checks finding.toLowerCase().includes(w.toLowerCase()) with no negation awareness (for example 'cannot confirm ... is listed', 'not ... is listed', or 'whether ... is listed')."
+      },
+      {
+        "path": "ontology/bot-eval-cases.mts",
+        "line": 200,
+        "detail": "catalogue-down-peer-reads defines mustNotSay: [\"is listed\"]."
+      },
+      {
+        "path": "ontology/bot-run-declarations.mts",
+        "detail": "Pins WATCH_COMMIT = 318f28c4cd13f95a425864cf2a5d02defa9869d3; gad deploys via scripts/bot-run-install-gad.mts install and evaluates via itonami-bot-eval.service."
+      }
+    ],
+    "recommendedFix": "In cloud-itonami/itonami, replace naive substring matching for negated phrases in ontology/bot-eval.mts (or adjust the assertion in ontology/bot-eval-cases.mts to distinguish affirmative listing claims from negated uncertainty), then redeploy via scripts/bot-run-install-gad.mts install and re-run itonami-bot-eval.service on gad. Do not distort profiles/public-bots-registrar/run/watch.json in this registry."
+  },
+  "relatedHonestGaps": {
+    "botRunObservation": "catalogs/bot-run-observation.json stays at 2026-12-25T00:01:35Z (17/19 recorded with verified CIDs) because gad JSONL receipts and bot-eval JSON are not exported locally on 21mbp; no timestamps or CIDs were fabricated for kaikei or kaisya.",
+    "sevenDaysUnattended": "bot-runtime:seven-days-unattended remains in progress until 2027-01-01T00:04:31Z per item:1563 and network-awai/network-awai-apex ontology/otehon/pillar-gap/bot-runtime.mts."
+  }
+}
