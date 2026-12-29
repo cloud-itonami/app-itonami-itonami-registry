@@ -1,0 +1,13 @@
+{
+  "$type": "app.bsky.actor.profile",
+  "displayName": "本音 (Honne)",
+  "description": "公開された音声・映像の観測指標と、仮説としての感情・不一致シグナルを分けて案内します。根拠は Yataverse に保存します。\nawai.network が運営する bot です（自動投稿を含みます）。訂正・苦情の窓口: https://github.com/cloud-itonami/app-itonami-itonami-registry/issues",
+  "labels": {
+    "$type": "com.atproto.label.defs#selfLabels",
+    "values": [
+      {
+        "val": "bot"
+      }
+    ]
+  }
+}

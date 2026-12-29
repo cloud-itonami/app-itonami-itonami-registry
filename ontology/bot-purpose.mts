@@ -62,6 +62,173 @@ export interface Watch {
 /** Written as blocked in every generated yakuwari.edn, also when the source claims the right. */
 export const ALWAYS_BLOCKED = ["publish", "external_write", "send_message", "git_write", "merge", "deploy", "approve", "spend_or_trade", "use_credential", "use_paid_inference"] as const;
 
+export const WATCH_CONTRACT_DEFAULTS = {
+  owner: "itonami-bot-runtime",
+  timeoutSec: 300,
+  maxConsecutiveFailures: 3,
+  tokensPerRun: 6000,
+  extraRunsPerDay: 6,
+} as const;
+
+export interface StartContractJob {
+  readonly jobId: string;
+  readonly owner: string;
+  readonly kind: "public-watch" | "joint-finding" | "profile-script" | "ledger-finding";
+  readonly needs: readonly string[];
+  readonly start: { readonly source: string; readonly onCalendar: string; readonly everyHours: number };
+  readonly stop: { readonly timeoutSec: number; readonly maxConsecutiveFailures: number };
+  readonly budget: { readonly runsPerDay: number; readonly tokensPerRun: number; readonly tokensPerDay: number };
+  readonly script?: string;
+  readonly peer?: { readonly botId: string; readonly jobId: string };
+}
+
+export function watchStartContracts(w: Pick<Watch, "start" | "peer">): StartContractJob[] {
+  const runsPerDay = Math.ceil(24 / w.start.everyHours) + WATCH_CONTRACT_DEFAULTS.extraRunsPerDay;
+  const budget = {
+    runsPerDay,
+    tokensPerRun: WATCH_CONTRACT_DEFAULTS.tokensPerRun,
+    tokensPerDay: WATCH_CONTRACT_DEFAULTS.tokensPerRun * runsPerDay,
+  };
+  const stop = {
+    timeoutSec: WATCH_CONTRACT_DEFAULTS.timeoutSec,
+    maxConsecutiveFailures: WATCH_CONTRACT_DEFAULTS.maxConsecutiveFailures,
+  };
+  const jobs: StartContractJob[] = [
+    {
+      jobId: "watch",
+      owner: WATCH_CONTRACT_DEFAULTS.owner,
+      kind: "public-watch",
+      needs: ["read_public_source", "save_finding"],
+      start: { source: w.start.source, onCalendar: w.start.onCalendar, everyHours: w.start.everyHours },
+      stop,
+      budget,
+    },
+  ];
+  if (w.peer) {
+    jobs.push({
+      jobId: "goal",
+      owner: WATCH_CONTRACT_DEFAULTS.owner,
+      kind: "joint-finding",
+      needs: ["read_peer_receipt", "save_finding"],
+      start: { source: w.start.source, onCalendar: "*-*-* 08:50:00 Asia/Tokyo", everyHours: w.start.everyHours },
+      stop,
+      budget,
+      peer: { botId: w.peer.botId, jobId: w.peer.jobId },
+    });
+  }
+  return jobs;
+}
+
+/** Start contracts for profiles that run their own pinned script (matched to cloud-itonami/itonami bot-run-declarations.mts). */
+export const OWN_SCRIPT_CONTRACTS: Readonly<Record<string, readonly StartContractJob[]>> = {
+  "global-infra-capacity": [
+    {
+      jobId: "infra-capacity-measure",
+      owner: "itonami-bot-runtime",
+      kind: "profile-script",
+      script: "scripts/infra_capacity_evidence.py",
+      needs: ["measure_public_data", "append_own_ledger"],
+      start: { source: "20 7 * * 1", onCalendar: "Mon *-*-* 07:20:00 Asia/Tokyo", everyHours: 168 },
+      stop: { timeoutSec: 600, maxConsecutiveFailures: 3 },
+      budget: { runsPerDay: 6, tokensPerRun: 0, tokensPerDay: 0 },
+    },
+    {
+      jobId: "self-org-tick",
+      owner: "itonami-bot-runtime",
+      kind: "ledger-finding",
+      needs: ["write_workspace_files"],
+      start: { source: "50 8 1 * *", onCalendar: "*-*-01 08:50:00 Asia/Tokyo", everyHours: 744 },
+      stop: { timeoutSec: 300, maxConsecutiveFailures: 2 },
+      budget: { runsPerDay: 6, tokensPerRun: 6000, tokensPerDay: 36000 },
+    },
+  ],
+};
+
+const CONTRACT_FORBIDDEN_AUTONOMOUS = ["publish", "external_write", "git_write", "merge", "approve"] as const;
+const ON_CALENDAR_RE = /^[A-Za-z0-9*:,. /-]+$/;
+const TZ_TOKEN_RE = /\b(?:UTC|Asia\/Tokyo|[A-Z][a-z]+\/[A-Za-z_]+)\b/;
+
+/** Extracts {:capability :<name> :decision :<decision> ...} pairs from yakuwari.edn, ignoring ;; comments and string literals. */
+export function parseYakuwariCapabilities(ednText: string): ReadonlyMap<string, string> {
+  const scrubbed = ednText.replace(/;;.*$/gm, "").replace(/"(?:\\.|[^"\\])*"/g, '""');
+  const out = new Map<string, string>();
+  const re = /\{[^{}]*:capability\s+:([a-z0-9_-]+)[^{}]*:decision\s+:([a-z0-9_-]+)[^{}]*\}/gi;
+  for (const m of scrubbed.matchAll(re)) out.set(m[1]!, m[2]!);
+  return out;
+}
+
+export function startContractErrors(
+  id: string,
+  jobs: readonly StartContractJob[],
+  yakuwariText: string,
+  pinnedFiles?: readonly string[],
+  cronText?: string,
+): string[] {
+  const e: string[] = [];
+  if (jobs.length === 0) return [`${id}: start contract has no jobs`];
+  const seen = new Set<string>();
+  const caps = parseYakuwariCapabilities(yakuwariText);
+  const pinnedSet = pinnedFiles ? new Set(pinnedFiles) : null;
+  const cronJobs = cronText ? jobsOf({ "cron/jobs.json": cronText }) : null;
+  for (const c of CONTRACT_FORBIDDEN_AUTONOMOUS) {
+    const decision = caps.get(c);
+    if (decision === "autonomous") e.push(`${id}: forbidden capability ${c} is :autonomous`);
+    else if (decision !== undefined && decision !== "blocked") e.push(`${id}: forbidden capability ${c} must be :blocked, got :${decision}`);
+  }
+  for (const j of jobs) {
+    if (!j.jobId.trim()) e.push(`${id}: jobId is missing`);
+    if (seen.has(j.jobId)) e.push(`${id}.${j.jobId}: duplicate jobId`);
+    seen.add(j.jobId);
+    if (!j.owner.trim()) e.push(`${id}.${j.jobId}: owner is missing`);
+    if (j.needs.length === 0) e.push(`${id}.${j.jobId}: needs must not be empty`);
+    if (!j.start.source.trim()) e.push(`${id}.${j.jobId}: start.source is missing`);
+    if (!ON_CALENDAR_RE.test(j.start.onCalendar) || !TZ_TOKEN_RE.test(j.start.onCalendar)) {
+      e.push(`${id}.${j.jobId}: invalid start.onCalendar (${j.start.onCalendar})`);
+    }
+    if (!(Number.isFinite(j.start.everyHours) && j.start.everyHours > 0)) {
+      e.push(`${id}.${j.jobId}: start.everyHours must be > 0`);
+    }
+    if (!(Number.isInteger(j.stop.timeoutSec) && j.stop.timeoutSec >= 1 && j.stop.timeoutSec <= 1800)) {
+      e.push(`${id}.${j.jobId}: stop.timeoutSec must be integer 1..1800`);
+    }
+    if (!(Number.isInteger(j.stop.maxConsecutiveFailures) && j.stop.maxConsecutiveFailures >= 1)) {
+      e.push(`${id}.${j.jobId}: stop.maxConsecutiveFailures must be integer >= 1`);
+    }
+    const minRuns = Number.isFinite(j.start.everyHours) && j.start.everyHours > 0 ? Math.ceil(24 / j.start.everyHours) : 1;
+    if (!(Number.isInteger(j.budget.runsPerDay) && j.budget.runsPerDay >= minRuns)) {
+      e.push(`${id}.${j.jobId}: budget.runsPerDay must be integer >= ${minRuns}`);
+    }
+    if (j.kind === "profile-script") {
+      if (j.budget.tokensPerRun !== 0 || j.budget.tokensPerDay !== 0) {
+        e.push(`${id}.${j.jobId}: profile-script job must declare 0 token budget`);
+      }
+      if (!j.script) e.push(`${id}.${j.jobId}: profile-script job missing script`);
+      else if (pinnedSet && !pinnedSet.has(j.script)) e.push(`${id}.${j.jobId}: script ${j.script} is not pinned`);
+    } else if (!(Number.isInteger(j.budget.tokensPerRun) && j.budget.tokensPerRun > 0 && Number.isInteger(j.budget.tokensPerDay) && j.budget.tokensPerDay >= j.budget.tokensPerRun)) {
+      e.push(`${id}.${j.jobId}: model job needs positive tokensPerRun and tokensPerDay >= tokensPerRun`);
+    }
+    for (const need of j.needs) {
+      if (caps.get(need) !== "autonomous") e.push(`${id}.${j.jobId}: required capability ${need} is not :autonomous in yakuwari.edn`);
+    }
+    if (cronJobs) {
+      const matched = cronJobs.some((cj) => {
+        if (cj.enabled === false) return false;
+        const s = cj.schedule as { display?: string; expr?: string } | string | undefined;
+        const sched = typeof s === "string" ? s : s?.display ?? s?.expr ?? "";
+        if (sched !== j.start.source) return false;
+        if (j.kind === "profile-script" && j.script) {
+          const base = j.script.split("/").at(-1);
+          const cjBase = cj.script ? cj.script.split("/").at(-1) : undefined;
+          return cjBase === base;
+        }
+        return true;
+      });
+      if (!matched) e.push(`${id}.${j.jobId}: no enabled cron/jobs.json entry matches start.source "${j.start.source}"`);
+    }
+  }
+  return e;
+}
+
 /** This bot has a script of its own and pins itonami.edn and yakuwari.edn; it needs no watch. */
 export const RUNS_ITS_OWN_SCRIPT = { "global-infra-capacity": "scripts/infra_capacity_evidence.py" } as const;
 
@@ -362,6 +529,10 @@ export const quotedIn = (files: PinnedText, quote: string): string | undefined =
 
 export function watchErrors(id: string, w: Watch, files: PinnedText): string[] {
   const e: string[] = [];
+  if (!w.neededBy.trim()) e.push(`${id}: neededBy is missing`);
+  if (!w.ask.trim()) e.push(`${id}: ask is missing`);
+  if (!ON_CALENDAR_RE.test(w.start.onCalendar) || !TZ_TOKEN_RE.test(w.start.onCalendar)) e.push(`${id}: invalid start.onCalendar (${w.start.onCalendar})`);
+  if (!(Number.isFinite(w.start.everyHours) && w.start.everyHours > 0)) e.push(`${id}: start.everyHours must be > 0`);
   for (const [right, quote] of Object.entries(w.rights)) if (!quotedIn(files, quote)) e.push(`${id}: no pinned file names the right ${right}`);
   if (!quotedIn(files, w.start.source)) e.push(`${id}: no pinned job has the schedule ${w.start.source}`);
   if (w.reads.length === 0 || w.reads.length > 40) e.push(`${id}: a watch needs 1 to 40 reads`);
@@ -417,8 +588,15 @@ export function yakuwariEdn(w: WatchFile): string {
 }
 
 export function itonamiEdn(w: WatchFile): string {
+  const jobs = watchStartContracts(w);
+  const primary = jobs[0]!;
+  const peerJob = jobs[1];
+  const peerLine = peerJob && peerJob.peer
+    ? `\n :peer-job {:job-id ${edn(peerJob.jobId)} :bot-id ${edn(peerJob.peer.botId)} :peer-job-id ${edn(peerJob.peer.jobId)} :on-calendar ${edn(peerJob.start.onCalendar)} :every-hours ${peerJob.start.everyHours} :needs [${peerJob.needs.map((n) => `:${n}`).join(" ")}]}`
+    : "";
   return `${head(w)}{:itonami/schema "cloud.itonami.profile.v2"
  :profile/id ${edn(w.id)}
+ :profile/owner ${edn(primary.owner)}
  :profile/needed-by ${edn(w.neededBy)}
  :agent/kind :worker
  :invocation :resident
@@ -427,6 +605,8 @@ export function itonamiEdn(w: WatchFile): string {
  :state {:workspace :host-local :results :cid-receipts :secrets :none}
  :authority {:default-decision :blocked :source :yakuwari :ref "yakuwari.edn"}
  :start {:on-calendar ${edn(w.start.onCalendar)} :every-hours ${w.start.everyHours} :source-schedule ${edn(w.start.source)}}
+ :stop {:timeout-sec ${primary.stop.timeoutSec} :max-consecutive-failures ${primary.stop.maxConsecutiveFailures}}
+ :budget {:runs-per-day ${primary.budget.runsPerDay} :tokens-per-run ${primary.budget.tokensPerRun} :tokens-per-day ${primary.budget.tokensPerDay}}${peerLine}
  :watch "watch.json"}
 `;
 }

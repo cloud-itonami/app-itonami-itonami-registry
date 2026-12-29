@@ -10,7 +10,7 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
-import { NO_RECIPIENT, RUNS_ITS_OWN_SCRIPT, SAME_JOB, STOPPED_DOTS, WATCHES, decidePurpose, runFiles, watchErrors, watchFile, withCatalogue, type PinnedText, type PurposeRecord, type WatchFile } from "../ontology/bot-purpose.mts";
+import { NO_RECIPIENT, OWN_SCRIPT_CONTRACTS, RUNS_ITS_OWN_SCRIPT, SAME_JOB, STOPPED_DOTS, WATCHES, decidePurpose, runFiles, startContractErrors, watchErrors, watchFile, watchStartContracts, withCatalogue, type PinnedText, type PurposeRecord, type WatchFile } from "../ontology/bot-purpose.mts";
 import { fromManifest, score, summarize, type BotRecords, type PinnedManifest } from "../ontology/bot-record.mts";
 import { MISSING, type RoleFile } from "../ontology/bot-role.mts";
 
@@ -69,6 +69,23 @@ export function problems(records: BotRecords, all: readonly Manifest[]): string[
     if (existsSync(own)) { if (!same(decidePurpose(m.id, pinnedText(m, own)))) out.push(`${m.id}: the rule gives another purpose`); }
     else if ((p.kind === "run") !== (m.id in WATCHES || m.id in RUNS_ITS_OWN_SCRIPT) || (p.kind === "merged") !== (m.id in SAME_JOB)) out.push(`${m.id}: the tables give another purpose`);
     const dir = join(ROOT, "profiles", m.id, "run");
+    if (p.kind === "run") {
+      if (!(m.id in WATCHES) && !(m.id in OWN_SCRIPT_CONTRACTS)) out.push(`${m.id}: purpose is run, but no start contract is defined`);
+      if (m.id in RUNS_ITS_OWN_SCRIPT) {
+        const contract = OWN_SCRIPT_CONTRACTS[m.id];
+        if (!contract) out.push(`${m.id}: missing OWN_SCRIPT_CONTRACTS entry`);
+        else {
+          const pinnedPaths = m.profile.files.map((f) => f.path);
+          for (const req of ["itonami.edn", "yakuwari.edn", "cron/jobs.json", RUNS_ITS_OWN_SCRIPT[m.id as keyof typeof RUNS_ITS_OWN_SCRIPT]]) {
+            if (!pinnedPaths.includes(req)) out.push(`${m.id}: missing pinned start-contract file ${req}`);
+          }
+          if (existsSync(own)) {
+            const ownFiles = pinnedText(m, own);
+            out.push(...startContractErrors(m.id, contract, ownFiles["yakuwari.edn"] ?? "", pinnedPaths, ownFiles["cron/jobs.json"]));
+          }
+        }
+      }
+    }
     if (existsSync(dir) !== (m.id in WATCHES)) { out.push(`${m.id}: run files and watch table disagree`); continue; }
     if (!(m.id in WATCHES)) continue;
     const w: WatchFile = read(join(dir, "watch.json"));
@@ -82,14 +99,32 @@ export function problems(records: BotRecords, all: readonly Manifest[]): string[
     const files = runFiles(w);
     if (readdirSync(dir).sort().join() !== Object.keys(files).sort().join()) out.push(`${m.id}: unexpected run file`);
     for (const [name, body] of Object.entries(files)) if (!existsSync(join(dir, name)) || readFileSync(join(dir, name), "utf8") !== body) out.push(`${m.id}: run/${name} was edited by hand`);
+    out.push(...startContractErrors(m.id, watchStartContracts(w), files["yakuwari.edn"]!));
   }
   return out;
 }
 
 if (import.meta.main) {
-  const { values } = parseArgs({ options: { check: { type: "boolean" }, sources: { type: "string" } } });
-  if (!values.check && !values.sources) throw new Error("usage: bot-purpose.mts --check | --sources DIR");
+  const { values } = parseArgs({ options: { check: { type: "boolean" }, "refresh-run": { type: "boolean" }, sources: { type: "string" } } });
+  if (!values.check && !values["refresh-run"] && !values.sources) throw new Error("usage: bot-purpose.mts --check | --refresh-run | --sources DIR");
   let all = manifests();
+  if (values["refresh-run"]) {
+    for (const m of all) {
+      if (!(m.id in WATCHES)) continue;
+      const dir = join(ROOT, "profiles", m.id, "run");
+      const w: WatchFile = read(join(dir, "watch.json"));
+      const table = withCatalogue(WATCHES[m.id]!, catalogue());
+      if (w.derivedFrom !== m.profile.checksum) throw new Error(`${m.id}: watch.json comes from an older pin`);
+      if (JSON.stringify([w.reads, w.start, w.ask, w.neededBy, w.peer]) !== JSON.stringify([table.reads, table.start, table.ask, table.neededBy, table.peer])) throw new Error(`${m.id}: watch.json differs from the table`);
+      for (const [right, q] of Object.entries(w.rights)) {
+        if (q.quote !== (right === "read_peer_receipt" ? table.peer?.named : table.rights[right as keyof typeof table.rights])) throw new Error(`${m.id}: right ${right} differs from the table`);
+        if (m.profile.files.find((f) => f.path === q.file)?.sha256 !== q.sha256) throw new Error(`${m.id}: quote for ${right} differs from pinned ${q.file}`);
+      }
+      const files = runFiles(w);
+      writeFileSync(join(dir, "itonami.edn"), files["itonami.edn"]!);
+    }
+    all = manifests();
+  }
   if (values.sources) {
     const purposes = new Map<string, PurposeRecord>();
     for (const m of all) {
