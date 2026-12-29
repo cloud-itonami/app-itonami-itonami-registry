@@ -12,14 +12,28 @@
   "sha256": "81f4afb8de4ea5ca7a9fa77628c778bec27d2f0fb733eb948f610580eaa4acb7",
   "quote": "yabai-classify — R2 staging の chunk を 1 つ/回 claim して admission → candidate facts にする分類 bot。fetch はしない。"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "9d85cf3dbbda666b4dccaea43a3ee5157223012dd2ba6bbd72b6c428b684f603",
+   "quote": "admission を bypass しない: candidate は resident ingest path (config/knowledge-ingest.edn の allow-list + corpus policy) を通る 前提の形で出す。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "9d85cf3dbbda666b4dccaea43a3ee5157223012dd2ba6bbd72b6c428b684f603",
+   "quote": "この bot が直接 ledger を書かない。"
+  },
+  {
+   "file": "profile.yaml",
+   "sha256": "81f4afb8de4ea5ca7a9fa77628c778bec27d2f0fb733eb948f610580eaa4acb7",
+   "quote": "yabai-classify — R2 staging の chunk を 1 つ/回 claim して admission → candidate facts にする分類 bot。fetch はしない。"
+  }
+ ],
  "sourceSchedules": [
   "25 0 * * *"
  ],
  "pinned": [
   "itonami.edn"
  ],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

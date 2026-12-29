@@ -7,11 +7,19 @@
   "reason": "no-job",
   "evidence": "cron/jobs.json: no job"
  },
- "limits": [],
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "6678de15e0837fa0e16cc6619a96d1c1284b183e968759f80c3737d826a7ea2c",
+  "quote": "kotobase-qa — QA for kotobase.net"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "6678de15e0837fa0e16cc6619a96d1c1284b183e968759f80c3737d826a7ea2c",
+   "quote": "- **Nothing leaves this machine on your say-so.** Outbound email, posts, replies, deploys: draft them, name what you would send and to whom, and stop there."
+  }
+ ],
  "sourceSchedules": [],
  "pinned": [],
- "missing": [
-  "objective",
-  "limits"
- ]
+ "missing": []
 }

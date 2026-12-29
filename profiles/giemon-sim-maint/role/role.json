@@ -12,12 +12,16 @@
   "sha256": "662f64a75a64114780cf65154afb8f4f25bab3b4fc9f337bb4896e6122b37a4e",
   "quote": "giemon シミュレーション学習成熟ループ: maint (15-30min cron cowork)"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "f97102387d7d7e4126f59eaa10ba121ae9662ca5fb2e756dcba21bd847cb83dc",
+   "quote": "**読み取り専用・コード修正禁止** — 赤を見つけたら報告するだけ。"
+  }
+ ],
  "sourceSchedules": [
   "23 0-23/6 * * *"
  ],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

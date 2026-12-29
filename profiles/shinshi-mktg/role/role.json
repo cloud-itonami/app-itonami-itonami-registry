@@ -7,6 +7,11 @@
   "reason": "publishes",
   "evidence": "cron/jobs.json: (メタ/構造化データ/sitemap 等) として実施。外部投稿は draft のみ。結果を簡潔に報告。"
  },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "4038007ea8aeba22d7efb3ec6a565c52d23d48ec195126db060ec1d70588d483",
+  "quote": "shinshi-mktg — growth for shinshi.club"
+ },
  "limits": [
   {
    "file": "SOUL.md",
@@ -18,7 +23,5 @@
   "0 13 * * *"
  ],
  "pinned": [],
- "missing": [
-  "objective"
- ]
+ "missing": []
 }

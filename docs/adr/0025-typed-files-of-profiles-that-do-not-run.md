@@ -35,3 +35,4 @@ a proposal: no business goal is reached by it, and these five bots still do not 
 - CI writes the files again only for profiles whose files the registry holds; for the others it checks the pin, the
   sha256 of each quoted file and that no file was edited by hand.
 - An owner who adds the missing sentence, or pins the typed files, takes the profile off the list.
+- 2026-12-29: `objectiveOf` accepts an H1 title `# <id> — <description>` (including after a `##` preamble) and a concise non-boilerplate first sentence of a pinned cron prompt; `limitsOf` adds a sentence-joined fallback for wrapped/Japanese limits and `propose-only PRs` only when the raw-line pass finds none. `typedProfile` moved 217 → 229 and `authority` 175 → 213 of 238, with 0 changes to the 175 previously passing profiles; 9 blank profiles and 16 without stated limits remain listed as missing.

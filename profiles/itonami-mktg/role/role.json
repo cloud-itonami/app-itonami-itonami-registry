@@ -7,13 +7,31 @@
   "reason": "needs-old-host",
   "evidence": "cron/jobs.json: script mithril_growth_tick.sh is not pinned"
  },
- "limits": [],
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "57324ee987901309d5b99f0c8616fb04cc5a07b7a8f32c89c611fdafce3094f8",
+  "quote": "itonami-mktg — marketing for itonami.cloud"
+ },
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "57324ee987901309d5b99f0c8616fb04cc5a07b7a8f32c89c611fdafce3094f8",
+   "quote": "Publishing is a separate, human decision.**"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "57324ee987901309d5b99f0c8616fb04cc5a07b7a8f32c89c611fdafce3094f8",
+   "quote": "- You have no tools: you cannot open the site or read the repo."
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "57324ee987901309d5b99f0c8616fb04cc5a07b7a8f32c89c611fdafce3094f8",
+   "quote": "**You have no tools** -- this profile runs on the Claude bridge, which does not carry tool schemas."
+  }
+ ],
  "sourceSchedules": [
   "every 360m"
  ],
  "pinned": [],
- "missing": [
-  "objective",
-  "limits"
- ]
+ "missing": []
 }

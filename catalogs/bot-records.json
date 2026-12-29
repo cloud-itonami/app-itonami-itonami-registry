@@ -12,8 +12,8 @@
   "byDimension": {
    "registry-profile": {
     "typedProfile": {
-     "pass": 217,
-     "partial": 21,
+     "pass": 229,
+     "partial": 9,
      "fail": 0,
      "unmeasured": 0,
      "not-applicable": 0
@@ -26,8 +26,8 @@
      "not-applicable": 0
     },
     "authority": {
-     "pass": 175,
-     "partial": 63,
+     "pass": 213,
+     "partial": 25,
      "fail": 0,
      "unmeasured": 0,
      "not-applicable": 0
@@ -613,9 +613,9 @@
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/amu/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/amu/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -638,7 +638,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -711,9 +711,9 @@
      "evidence": "https://github.com/kotoba-lang/amu"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/amu-claim/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/amu-claim/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "fail",
@@ -738,7 +738,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 60,
+   "score": 70,
    "coveragePct": 62,
    "goal": {
     "goal": "利用者が推論・保存・通信を使い、独立node間で状態を継続・復旧できるようにする。",
@@ -1076,9 +1076,9 @@
      "evidence": "profiles/anim-app-maint/substance"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/anim-app-maint/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/anim-app-maint/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -1101,7 +1101,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -1125,9 +1125,9 @@
      "evidence": "profiles/animeka/substance"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/animeka/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/animeka/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -1150,7 +1150,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -1174,9 +1174,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-render"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/archviz-maint/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/archviz-maint/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -1199,7 +1199,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -1452,9 +1452,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-bim"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/bim-app-maint/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/bim-app-maint/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -1477,7 +1477,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -1697,9 +1697,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-cad"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/cad-app-maint/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/cad-app-maint/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -1722,7 +1722,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -1746,9 +1746,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-cad-registry"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/cad-registry-maint/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/cad-registry-maint/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -1771,7 +1771,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -1795,9 +1795,9 @@
      "evidence": "profiles/chain-amano-dns/substance"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/chain-amano-dns/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/chain-amano-dns/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -1820,7 +1820,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -1923,9 +1923,9 @@
      "evidence": "profiles/codec-maturation/substance"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/codec-maturation/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/codec-maturation/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -1948,7 +1948,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -2052,9 +2052,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/compiler/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/compiler/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -2077,7 +2077,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -5532,9 +5532,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-giemon"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/giemon-sim-bench/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/giemon-sim-bench/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -5557,7 +5557,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -5581,9 +5581,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-giemon"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/giemon-sim-falsify/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/giemon-sim-falsify/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -5606,7 +5606,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -5630,9 +5630,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-giemon"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/giemon-sim-maint/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/giemon-sim-maint/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -5655,7 +5655,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -5718,9 +5718,9 @@
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn; no pinned file says what this bot is for",
-     "evidence": "profiles/git-cleanup-ops/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files, starts nothing",
+     "evidence": "profiles/git-cleanup-ops/role/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -5728,9 +5728,9 @@
      "evidence": "profiles/git-cleanup-ops/substance"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot is for",
-     "evidence": "profiles/git-cleanup-ops/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/git-cleanup-ops/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "fail",
@@ -5755,7 +5755,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
+   "score": 70,
    "coveragePct": 62,
    "goal": {
     "goal": "AI・アプリ・作品を試し、制作し、共有し、改善を返せる参加導線を育てる。",
@@ -5807,9 +5807,9 @@
      "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/glm53-cyber/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/glm53-cyber/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -5832,7 +5832,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -5908,9 +5908,9 @@
      "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/graphpr/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/graphpr/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -5933,7 +5933,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -6577,9 +6577,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/itonami-dispatch/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/itonami-dispatch/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -6602,7 +6602,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -6616,9 +6616,9 @@
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn; no pinned file says what this bot is for and no pinned file says what this bot may not do alone",
-     "evidence": "profiles/itonami-eng/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files, starts nothing",
+     "evidence": "profiles/itonami-eng/role/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -6626,9 +6626,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot is for and no pinned file says what this bot may not do alone",
-     "evidence": "profiles/itonami-eng/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/itonami-eng/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -6651,7 +6651,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -8243,9 +8243,9 @@
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn; no pinned file says what this bot is for and no pinned file says what this bot may not do alone",
-     "evidence": "profiles/itonami-mktg/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files, starts nothing",
+     "evidence": "profiles/itonami-mktg/role/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -8253,9 +8253,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot is for and no pinned file says what this bot may not do alone",
-     "evidence": "profiles/itonami-mktg/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/itonami-mktg/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "fail",
@@ -8280,7 +8280,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
+   "score": 70,
    "coveragePct": 62,
    "goal": {
     "goal": "Botチームで日常業務を完了し、人が成果と主導権を持つ。",
@@ -8322,9 +8322,9 @@
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn; no pinned file says what this bot is for",
-     "evidence": "profiles/itonami-po/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files, starts nothing",
+     "evidence": "profiles/itonami-po/role/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -8332,9 +8332,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot is for",
-     "evidence": "profiles/itonami-po/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/itonami-po/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -8357,7 +8357,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -8420,9 +8420,9 @@
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn; no pinned file says what this bot is for and no pinned file says what this bot may not do alone",
-     "evidence": "profiles/itonami-qa/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files, starts nothing",
+     "evidence": "profiles/itonami-qa/role/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -8430,9 +8430,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-app"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot is for and no pinned file says what this bot may not do alone",
-     "evidence": "profiles/itonami-qa/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/itonami-qa/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -8455,7 +8455,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -10205,9 +10205,9 @@
      "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/kotobase-eng/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/kotobase-eng/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -10230,7 +10230,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -10293,9 +10293,9 @@
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn; no pinned file says what this bot is for and no pinned file says what this bot may not do alone",
-     "evidence": "profiles/kotobase-mktg/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files, starts nothing",
+     "evidence": "profiles/kotobase-mktg/role/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -10303,9 +10303,9 @@
      "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot is for and no pinned file says what this bot may not do alone",
-     "evidence": "profiles/kotobase-mktg/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/kotobase-mktg/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -10328,7 +10328,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -10342,9 +10342,9 @@
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn; no pinned file says what this bot is for",
-     "evidence": "profiles/kotobase-po/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files, starts nothing",
+     "evidence": "profiles/kotobase-po/role/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -10352,9 +10352,9 @@
      "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot is for",
-     "evidence": "profiles/kotobase-po/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/kotobase-po/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -10377,7 +10377,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -10391,9 +10391,9 @@
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn; no pinned file says what this bot is for and no pinned file says what this bot may not do alone",
-     "evidence": "profiles/kotobase-qa/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files, starts nothing",
+     "evidence": "profiles/kotobase-qa/role/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -10401,9 +10401,9 @@
      "evidence": "https://github.com/kotoba-lang/kotobase"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot is for and no pinned file says what this bot may not do alone",
-     "evidence": "profiles/kotobase-qa/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/kotobase-qa/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -10426,7 +10426,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -10440,9 +10440,9 @@
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn; no pinned file says what this bot is for and no pinned file says what this bot may not do alone",
-     "evidence": "profiles/kumiai-kotoba/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files, starts nothing",
+     "evidence": "profiles/kumiai-kotoba/role/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -10450,9 +10450,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-cloud-itonami-isic-6820"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot is for and no pinned file says what this bot may not do alone",
-     "evidence": "profiles/kumiai-kotoba/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/kumiai-kotoba/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -10475,7 +10475,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -10590,9 +10590,9 @@
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn; no pinned file says what this bot is for",
-     "evidence": "profiles/linux-parity/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files, starts nothing",
+     "evidence": "profiles/linux-parity/role/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -10600,9 +10600,9 @@
      "evidence": "https://github.com/kotoba-lang/aiueos"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot is for",
-     "evidence": "profiles/linux-parity/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/linux-parity/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -10625,7 +10625,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -14112,9 +14112,9 @@
      "evidence": "https://github.com/kotoba-lang/murakumo"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/qwen38-cyber/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/qwen38-cyber/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -14137,7 +14137,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -14289,9 +14289,9 @@
      "evidence": "profiles/research/substance"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/research/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/research/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -14314,7 +14314,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -14338,9 +14338,9 @@
      "evidence": "profiles/review/substance"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/review/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/review/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -14363,7 +14363,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -14685,9 +14685,9 @@
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn; no pinned file says what this bot is for",
-     "evidence": "profiles/sec-sentinel/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files, starts nothing",
+     "evidence": "profiles/sec-sentinel/role/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -14695,9 +14695,9 @@
      "evidence": "https://github.com/kotoba-lang/kotoba"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot is for",
-     "evidence": "profiles/sec-sentinel/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/sec-sentinel/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "fail",
@@ -14722,7 +14722,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 50,
+   "score": 70,
    "coveragePct": 62,
    "goal": {
     "goal": "フィードバック・開発・創作・資源提供から検証された成果と利用を記録し、合意した条件へつなぐ。",
@@ -14911,9 +14911,9 @@
    },
    "dimensions": {
     "typedProfile": {
-     "status": "partial",
-     "detail": "hermes layout only, no itonami.edn; no pinned file says what this bot is for",
-     "evidence": "profiles/shinshi-mktg/manifest.json"
+     "status": "pass",
+     "detail": "itonami.edn generated from the pinned files, starts nothing",
+     "evidence": "profiles/shinshi-mktg/role/itonami.edn"
     },
     "sourceFiles": {
      "status": "pass",
@@ -14921,9 +14921,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-shinshi-growth"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot is for",
-     "evidence": "profiles/shinshi-mktg/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/shinshi-mktg/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -14946,7 +14946,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 66,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -15621,9 +15621,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-tsukuru"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/tsukuru-design-review/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/tsukuru-design-review/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -15646,7 +15646,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -15768,9 +15768,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-tsukuru"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/tsukuru-sim/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/tsukuru-sim/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -15793,7 +15793,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -16191,9 +16191,9 @@
      "evidence": "profiles/wiki-standards-crawl/substance"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/wiki-standards-crawl/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/wiki-standards-crawl/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -16216,7 +16216,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -16338,9 +16338,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-yabai-actor"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/yabai-classify/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/yabai-classify/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -16363,7 +16363,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {
@@ -16490,9 +16490,9 @@
      "evidence": "https://github.com/cloud-itonami/app-itonami-yabai-actor"
     },
     "authority": {
-     "status": "partial",
-     "detail": "registry default blocked, no yakuwari.edn; no pinned file says what this bot may not do alone",
-     "evidence": "profiles/yabai-staging/itonami.json"
+     "status": "pass",
+     "detail": "everything blocked, limits quoted from the source",
+     "evidence": "profiles/yabai-staging/role/yakuwari.edn"
     },
     "scheduler": {
      "status": "unmeasured",
@@ -16515,7 +16515,7 @@
      "detail": "no public account known"
     }
    },
-   "score": 83,
+   "score": 100,
    "coveragePct": 37
   },
   {

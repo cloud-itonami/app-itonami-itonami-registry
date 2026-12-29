@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1",
-  "generated": "2026-12-25T03:12:41.236939Z",
+  "generated": "2026-12-29T07:13:40.947407Z",
   "count": 1363,
   "entries": [
     {
@@ -23139,7 +23139,7 @@
         "itonami": "*"
       },
       "path": "profiles/amu",
-      "checksum": "sha256:15a2a08d9c4231b43d976440af9a0521213c142a02faf6b4fad2d18805976cce",
+      "checksum": "sha256:3aa76b3137226b31cea2efd2dfde3b693ef8b94e8aab2e2a0283e1b079add4d1",
       "profileChecksum": "sha256-tree:0f4b52b6439e1a11be1aa6a8a093b9e8b11a5cb2248ef595f3a1c0a8c18ad6fb"
     },
     {
@@ -23171,7 +23171,7 @@
         "itonami": "*"
       },
       "path": "profiles/amu-claim",
-      "checksum": "sha256:511e16f2177b20a5ad0f85e71249b057b1efde8f037021ec2c625cdf2f384cfd",
+      "checksum": "sha256:4f7bdd30e63545d3ca8874a35af4279cf61a97951cb178e681e708f9426aa27c",
       "profileChecksum": "sha256-tree:e486e2451beca39fc9f8f837990bf614e59dee4166b01ef495fe9765c4fdcf71"
     },
     {
@@ -23251,7 +23251,7 @@
         "itonami": "*"
       },
       "path": "profiles/anim-app-maint",
-      "checksum": "sha256:dcd144301cf133117b3dfa5a6cbcf403acb0a89d2cb16a29f1303144731d8408",
+      "checksum": "sha256:93c1ab869ee601d75528fafc5bb4934443ecfe0e81636c6f7946ca5181283358",
       "profileChecksum": "sha256-tree:65af2a1b7783ac85b6e489308f4b79d1b08fed84ca8a3e979eea19888e5c2608"
     },
     {
@@ -23267,7 +23267,7 @@
         "itonami": "*"
       },
       "path": "profiles/animeka",
-      "checksum": "sha256:59ef1e8118ad20a5f21dd3804e5c16763a1efd121ee1c1a0fdf813dd83d48b21",
+      "checksum": "sha256:6e5e07981c935ce3d54f77b2e71053e88d1b0150933eae129312f5932d334fa8",
       "profileChecksum": "sha256-tree:46615174e75fad887ad71419a42f0ee1e2e762c7219c157d3cfe67abe02400de"
     },
     {
@@ -23283,7 +23283,7 @@
         "itonami": "*"
       },
       "path": "profiles/archviz-maint",
-      "checksum": "sha256:38b8f97ba5395dfff7587b9d4aa41064b71d270a172f1f262766ec101ea827e6",
+      "checksum": "sha256:228d13bef4e5cf9e56f5a364fa2965f6d266e43c8751f92ae62e55d7522d98a0",
       "profileChecksum": "sha256-tree:4b35251009f6dc0963e320c3873464793711bce4019fdcea9794cd7b9ab9b00f"
     },
     {
@@ -23363,7 +23363,7 @@
         "itonami": "*"
       },
       "path": "profiles/bim-app-maint",
-      "checksum": "sha256:b213e79e11fed97f4221e3e33f144efc6f10afa5bfdb878505c9d69c6370aa01",
+      "checksum": "sha256:c2f64bcc1890ae3475888e3c2999b53a7705534dc2b0cd86621b6a83c36cd8bc",
       "profileChecksum": "sha256-tree:ec4c7fa189355e4e46743f59debe2dd26b638b88d6fde09782b01d5e3ee9ae44"
     },
     {
@@ -23443,7 +23443,7 @@
         "itonami": "*"
       },
       "path": "profiles/cad-app-maint",
-      "checksum": "sha256:c842811525768ad8724e048cf100c0e7b2f020c13ea6e8f602e430cb9f0af914",
+      "checksum": "sha256:86b31c83ec40b2bdc2a7c1e35b4717d06916aed6bf8fb55b5ed28258a67e5ec1",
       "profileChecksum": "sha256-tree:ab3d370a7494d1fb742cb479433457321aa9e6efc5b06afd502f18561a9bec69"
     },
     {
@@ -23459,7 +23459,7 @@
         "itonami": "*"
       },
       "path": "profiles/cad-registry-maint",
-      "checksum": "sha256:b3b673055a91e10fff93ce3efa2fa19181ac5e44a0143788203611c681c724da",
+      "checksum": "sha256:56045371fcf339e5e5b37ffc0de83a275a496d4d3572baa64f7baf97a561fcb5",
       "profileChecksum": "sha256-tree:0b62c9372f033b5014140d7a919749b27df917a987b1337fa4f6cc1a8de9d52a"
     },
     {
@@ -23475,7 +23475,7 @@
         "itonami": "*"
       },
       "path": "profiles/chain-amano-dns",
-      "checksum": "sha256:42647dc097a7ae01fc4c0a79a15306a56d79dcbf9e2d5c9af7ea2a7747d24a41",
+      "checksum": "sha256:9e5977b2286a55d5f2ec725c49ff9598e4ec529d5a6d0fd7996bd8bdb5d75b8c",
       "profileChecksum": "sha256-tree:53dc543a6521ed64c3e4868c8191acd147224d065377ef9fe4d1a894c8fd3a96"
     },
     {
@@ -23507,7 +23507,7 @@
         "itonami": "*"
       },
       "path": "profiles/codec-maturation",
-      "checksum": "sha256:023780272d49b99ee293471437bf7d35d0f06dae727f0205f7003fbed16fb49c",
+      "checksum": "sha256:ba9b181bb474abdf8567a4b36903995a3e350f0f42724294e9fa374e5515a03b",
       "profileChecksum": "sha256-tree:9ebe30b99ac98666e18897c5d72896bc7f25e30671f3f2bc96610fa56ad4e96a"
     },
     {
@@ -23539,7 +23539,7 @@
         "itonami": "*"
       },
       "path": "profiles/compiler",
-      "checksum": "sha256:cc71defc294d81784edd7f41409d416fad95fa1b91b76f446ce309843c290112",
+      "checksum": "sha256:64c7ad1866ce8c9369907ebe421d85f57d266c5aed6dbf7f86e7c48cd8123890",
       "profileChecksum": "sha256-tree:36546abdea3085fc257ef2dd246e4926e4ec7ada2f720530ded7b9e7b032f6bb"
     },
     {
@@ -23891,7 +23891,7 @@
         "itonami": "*"
       },
       "path": "profiles/giemon-sim-bench",
-      "checksum": "sha256:85c00941fa5fc3458d561d3953ee7b8bf00417411792ae85fbdcf83617f0f0b6",
+      "checksum": "sha256:8eda540c5983c891a22b9fb460994cce9f16bf809a8b0505a6986bedc689fe1e",
       "profileChecksum": "sha256-tree:31bc0ac021801e46bbb5972098dc4778c42d481217f06dd643a610e96c241fb7"
     },
     {
@@ -23907,7 +23907,7 @@
         "itonami": "*"
       },
       "path": "profiles/giemon-sim-falsify",
-      "checksum": "sha256:45d79b14a698d7645e105e87be67b920e79cf902581fc55e0357bca474fd1436",
+      "checksum": "sha256:15c1757252bf88a116189c2bde4daeed9bc2afdbdb87ce30202ab200e6aebcd0",
       "profileChecksum": "sha256-tree:b49080578e338351346bcf7d6b99656630e5c2204e7cb98e433d4e6c02684b30"
     },
     {
@@ -23923,7 +23923,7 @@
         "itonami": "*"
       },
       "path": "profiles/giemon-sim-maint",
-      "checksum": "sha256:3c5a1496a677fe4b74999873e57b9a6a45dd7ac4ad8c129ab73ace781880bc2d",
+      "checksum": "sha256:c589028a8a9f809c8e60e89f034ef0e37dd2ad81d8af542c4a48fc9de6a0ce03",
       "profileChecksum": "sha256-tree:66b7f2b82486470f988730fe9739832b3e719bcaca42d3ef9a767077b5ee8aba"
     },
     {
@@ -23955,7 +23955,7 @@
         "itonami": "*"
       },
       "path": "profiles/git-cleanup-ops",
-      "checksum": "sha256:bbc7b0abc1122a62ed53d59af4b29dba03b187e894cdbee03ce671389cdfeda9",
+      "checksum": "sha256:1ec2aaf8bec00c0a0566ace5b33f8c4e1dc24711076d6b3616810eaea0a56dcb",
       "profileChecksum": "sha256-tree:cd520d2883b466cde65a5bf274de58dcf97970715a7557d9e5b1c426ee5d19c0"
     },
     {
@@ -23971,7 +23971,7 @@
         "itonami": "*"
       },
       "path": "profiles/glm53-cyber",
-      "checksum": "sha256:6cca34cdd3abde559a1034c4c12bd0eeb3cc67e6305962ee4e1beeec5e4e9df2",
+      "checksum": "sha256:b44ca3d8810a463fffdbc696035f55e8fe57884707f30b85aa113765f7b75b95",
       "profileChecksum": "sha256-tree:92a2259df16ca169b998ce4c056373158abce573653cdcf3ab87df45ab31fbcd"
     },
     {
@@ -24003,7 +24003,7 @@
         "itonami": "*"
       },
       "path": "profiles/graphpr",
-      "checksum": "sha256:709728076674a2e9b26fa530b9686bc3db78ed6ea4fb23b7574abdc12e2fd2c6",
+      "checksum": "sha256:59b0066aa5dc6884c5585c6cc727e168e0bae3fc6dcace515678d3462a3d8bcb",
       "profileChecksum": "sha256-tree:8b26291c48bbf03756a2c60aec5ccee9cdca8d4fb4eed96ab6d379fc85fc287f"
     },
     {
@@ -24211,7 +24211,7 @@
         "itonami": "*"
       },
       "path": "profiles/itonami-dispatch",
-      "checksum": "sha256:89883353a03364f3ad8f5e5e0d186512ee7ceee2021129f5ae8c0873e61f628a",
+      "checksum": "sha256:5850f532c7012869e339a806d9dcb350bedfb09182663b48999bd1d9f2f3365d",
       "profileChecksum": "sha256-tree:c52fa7515545ddd7c3fdcbd7df0c351b55da0bb02b9a73a029989215f9099d69"
     },
     {
@@ -24227,7 +24227,7 @@
         "itonami": "*"
       },
       "path": "profiles/itonami-eng",
-      "checksum": "sha256:fb53ad41b590f0bcbf6741243394e13bb787e86bc46b306620887f3931735e47",
+      "checksum": "sha256:d9ba6e86e571c246a631e970495b9962741fbc6e8b80dfd91a250737d0724c49",
       "profileChecksum": "sha256-tree:a3e343a80cc95a381d8db64c1d31416fadb8c4dd779892c72711598ed6872432"
     },
     {
@@ -24739,7 +24739,7 @@
         "itonami": "*"
       },
       "path": "profiles/itonami-mktg",
-      "checksum": "sha256:311218d5c03c565fe9b0d8a81e92858d9f2b2d91b8a735a2917ff30070b90703",
+      "checksum": "sha256:eefbf6995be97ba53b0e972c5309f0047c7e53f671f46d817579cedbe41d6e12",
       "profileChecksum": "sha256-tree:e1923efa4022aa54616c0a775c88879746fda2b002cd182e4a1dd1e4b3b5d450"
     },
     {
@@ -24755,7 +24755,7 @@
         "itonami": "*"
       },
       "path": "profiles/itonami-po",
-      "checksum": "sha256:601562ed5380eec3e6be6445d216c7168c5bb46f239476805e97008dd3e08d4b",
+      "checksum": "sha256:caa847ad579c2a34d8ef008b8649a3cd86f7bc679e1f87cf0b9c254ca6254bf6",
       "profileChecksum": "sha256-tree:132ec87a47b848ed6a23fd8adef9a52f227fbfc73232ad4edf65c813c5a266f9"
     },
     {
@@ -24787,7 +24787,7 @@
         "itonami": "*"
       },
       "path": "profiles/itonami-qa",
-      "checksum": "sha256:eb3f5484661a9a4ffed4d66b72a6a9dff1aaa6f545a93d143d94a5dd56ba33d3",
+      "checksum": "sha256:6a7a76b9b4d399ac428bde1cf568956696f008714d026214e2327169ca7c4832",
       "profileChecksum": "sha256-tree:d8058d88db235d27d863a60028bafa6bf8ea7a685137420495aaa2fad3f90497"
     },
     {
@@ -25315,7 +25315,7 @@
         "itonami": "*"
       },
       "path": "profiles/kotobase-eng",
-      "checksum": "sha256:85d91f81a5ab4ffa61efb6f8fcc9471eb3785a0b0e779baa518a5c3914838775",
+      "checksum": "sha256:0dd838dbd8703d8065c693a3fd57f72aa280f89b8b160bfa3402aad2f31b63f4",
       "profileChecksum": "sha256-tree:35ac5f33759badcb7655d74082b62f4ebe14673461f5b9e773883e7ac75cf9c0"
     },
     {
@@ -25347,7 +25347,7 @@
         "itonami": "*"
       },
       "path": "profiles/kotobase-mktg",
-      "checksum": "sha256:2c5491cade5955d9fa3620e96b0ddd73bb5767bf5d1682c31a298c69eceb4477",
+      "checksum": "sha256:c69ea1d7103bc6fbefe30387f909dc4dfa6dbe688c2e456a7a9218d5fe219ba3",
       "profileChecksum": "sha256-tree:ac6f258f5e97fc85df5f91e17ceec545f6f6b3f7cf79e1d319f7a91b84fa563d"
     },
     {
@@ -25363,7 +25363,7 @@
         "itonami": "*"
       },
       "path": "profiles/kotobase-po",
-      "checksum": "sha256:61c0ea489785d999decaa200004a0eac82866b5a5b6e97a7422124d3256d79a0",
+      "checksum": "sha256:488afb7940911bf5767af2dee19256ac1e3302bd85bb71dfcb704b06aae48220",
       "profileChecksum": "sha256-tree:40f58bdebd3c953d10fbeaf31813e752cf82aa392c68eab91558c8f2e9f31948"
     },
     {
@@ -25379,7 +25379,7 @@
         "itonami": "*"
       },
       "path": "profiles/kotobase-qa",
-      "checksum": "sha256:61b13942b41e5fbb9f399a33f7c1144353800b766ded37963a4fe3157e63cae9",
+      "checksum": "sha256:6a8ef6f3c61248047b39315be925acad9d0164a793ad2b66b1d4cb2734b73db2",
       "profileChecksum": "sha256-tree:e6094e40347410588712f950d03eae4a10b50fc6b08250d122d840fafd5db635"
     },
     {
@@ -25395,7 +25395,7 @@
         "itonami": "*"
       },
       "path": "profiles/kumiai-kotoba",
-      "checksum": "sha256:ca65df9fc498736e4ab4e55d061120f20bad9465db94fb5a2638aa6970c7f452",
+      "checksum": "sha256:6ba74c3d30f9d4c385eb9a13632caa8495072da657348b6925643bce4e95ced2",
       "profileChecksum": "sha256-tree:3423b661f28099ac0c965703000fcb780d32e7fea272d4f6d9dbef53caa7cbae"
     },
     {
@@ -25443,7 +25443,7 @@
         "itonami": "*"
       },
       "path": "profiles/linux-parity",
-      "checksum": "sha256:4a70979c170fb6de9d015ab07dddb9d1bd899c74ea78f51eb51ff1356700265d",
+      "checksum": "sha256:15bfc434c69d8721fc8a8a0f931e86c27913b412597da8c068b9c54bbec2487c",
       "profileChecksum": "sha256-tree:b9ab47f13eb9c05e0f38f45f835dfa3ef8d74fdab4838be0dae2b8d89f7f64dc"
     },
     {
@@ -26019,7 +26019,7 @@
         "itonami": "*"
       },
       "path": "profiles/qwen38-cyber",
-      "checksum": "sha256:1c94d25d655d64cb0d2d2fac745cff012797ca02c2ce3266a79ccf2be1e1e6d4",
+      "checksum": "sha256:798a9b8f504384581bdfb570b2a456cfbf19366aeeaa9e1cbd798e70a3292677",
       "profileChecksum": "sha256-tree:8c15d413d3da6d34d5c456e558c030bde0f5713f0417d074a0dac2e6cde0cb08"
     },
     {
@@ -26067,7 +26067,7 @@
         "itonami": "*"
       },
       "path": "profiles/research",
-      "checksum": "sha256:2000c00ca333ca5acb58661e5c0bae8d7bf762720e2ff6b68317b3ee29796792",
+      "checksum": "sha256:7eeb107437c123fcb136d7700c0dd73083963c69e48c4666a6dd596ea93b9bec",
       "profileChecksum": "sha256-tree:7b60e62a64d2fb0710331c5b129b19e3dde262d297e36fd9def32f76223af61f"
     },
     {
@@ -26083,7 +26083,7 @@
         "itonami": "*"
       },
       "path": "profiles/review",
-      "checksum": "sha256:2667c156cb6fbc3892beb7bf8953b933665c752fb655c2c393f6b207b347b011",
+      "checksum": "sha256:5ef9040bdc06fdb6fbe1e4f5a75d53292c4d123aca4a31556ba32bb4a4586cff",
       "profileChecksum": "sha256-tree:08049ccf968b3a874b0b9161c32748609448de3f8620697782af35a992d5b8d1"
     },
     {
@@ -26179,7 +26179,7 @@
         "itonami": "*"
       },
       "path": "profiles/sec-sentinel",
-      "checksum": "sha256:c7bb7f48a91034085cbaf26d6bfd6b79af07d50a63a4da4a85e94075026f4bf2",
+      "checksum": "sha256:8c887ddea621f0c013d11f33c74abf5293a93454347027322026140ed7a11585",
       "profileChecksum": "sha256-tree:27be31a040603501fd4d7cb62ec7f76d89caf61ab22b3a4d1b3eb4ebee792df6"
     },
     {
@@ -26243,7 +26243,7 @@
         "itonami": "*"
       },
       "path": "profiles/shinshi-mktg",
-      "checksum": "sha256:ec68d2cc5576ca50ed4722d06afe9165692064a502335bf5f564b4434473a27d",
+      "checksum": "sha256:e317390017154ffcfdf7a13aee6ebbcd41a752695feccd2008fdd26937a2e93a",
       "profileChecksum": "sha256-tree:ebaa84d0bbc6690d8c80546f7c3f97f5a2af4fae04b0a63cc04871698b96f43b"
     },
     {
@@ -26451,7 +26451,7 @@
         "itonami": "*"
       },
       "path": "profiles/tsukuru-design-review",
-      "checksum": "sha256:c65dc8fd048d6e4d934a0523c0d617706258398a1b30618ca84127c673206671",
+      "checksum": "sha256:05e5ef6693d89669e1089261b66833694112d07acc856ba6120c96a6a190352f",
       "profileChecksum": "sha256-tree:575f1a0aa5754cc3a1df97e353905a00de7983bf6dfd89aacf433b0a274e5d05"
     },
     {
@@ -26499,7 +26499,7 @@
         "itonami": "*"
       },
       "path": "profiles/tsukuru-sim",
-      "checksum": "sha256:ea08fa0a0752e54e95dbd0e567abba45d043b8857f1f2195dc0903667a3bba15",
+      "checksum": "sha256:a7a337377a895bf16cd5078b54b1b6888a95fa39c3bc97826a891064f62d7fdc",
       "profileChecksum": "sha256-tree:1e4618620e72c3d7c51ebb4e350dbff9fb3b5ea03c5101479df8449b5fe71704"
     },
     {
@@ -26627,7 +26627,7 @@
         "itonami": "*"
       },
       "path": "profiles/wiki-standards-crawl",
-      "checksum": "sha256:b4df881689563b55eca9345a05a3648fca2ceaeab246236a6380b59735e51c93",
+      "checksum": "sha256:37061204ebe6c8e36247ae4338a9e9cb73abe92d1e2ee8b5ba0a568412703c76",
       "profileChecksum": "sha256-tree:26103bfd9465edb5b66fa00ce15c2a44e5cc6f4add74c23683a726794341086a"
     },
     {
@@ -26675,7 +26675,7 @@
         "itonami": "*"
       },
       "path": "profiles/yabai-classify",
-      "checksum": "sha256:5077caa4b7d134a7b01e5d3a5d33d34a2f3c98275892a382ffc6eb4fdc5b199c",
+      "checksum": "sha256:12798a9c535598244e54f99fbe51eb201b844f3724fe809e814a048d11ea82ac",
       "profileChecksum": "sha256-tree:ac88d81a5ed846932db8e0fbbc7e56fe65459620bb5895138c767bc27a0d713d"
     },
     {
@@ -26723,7 +26723,7 @@
         "itonami": "*"
       },
       "path": "profiles/yabai-staging",
-      "checksum": "sha256:71bb6112bae5338ae2684d4faf20992046d6d4e392b298a6bbc8697c12a5c902",
+      "checksum": "sha256:ac2b05e8ffd89c5861082cec0c6f8232099506cd61f7a72f61c8f739e4fe4da3",
       "profileChecksum": "sha256-tree:ae57ecfe3011308d92cfabdb6f69fbb269e325b19876a6a4cc2733f43e7fa233"
     },
     {

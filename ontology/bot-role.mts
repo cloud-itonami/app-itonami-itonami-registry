@@ -45,6 +45,9 @@ const usable = (s: string, min: number): boolean => !/[:：]$/.test(s) && s.leng
 const ACT = /merge|マージ|\bpush\b|deploy|デプロイ|publish|公開|投稿|送信|\bsend\b|\bemail\b|課金|支払|\bspend|payment|削除|delete|権限|credential|secret|秘密|\bkey\b|鍵|approv|承認|署名|\bsign|git\.|外部|external|契約|編集|\bedit|modify|変更/i;
 /** … together with a refusal of it, or a duty to ask first. */
 const REFUSAL = /:blocked|禁止|しない|できない|してはいけない|持たない|触れない|承認が?必要|承認待ち|\bnever\b|must not|do not|don't|not allowed|propose[- ]only|提案のみ|提案まで|read[- ]only|読み取り専用|requires? (?:human |owner )?approval|\bno (?:merge|push|deploy|publish)/i;
+/** Broader verbatim fallback patterns used only when the raw-line pass above finds no limit. */
+const EXT_ACT = /merge|マージ|\bpush\b|force-push|rebase|deploy|デプロイ|publish|公開|投稿|送信|\bsend\b|\bemail\b|課金|支払|\bspend|payment|削除|delete|\brm -rf\b|権限|authority|credential|secret|秘密|(?<!:)\bkey\b(?!-)|鍵|approv|承認|署名|\bsign|git\.|外部|external|契約|編集|\bedit|modify|変更|修正|書き換え|改変|mutation|直さない|\bPRs?\b|\btools?\b|daemon|(?<!candidate )ledger|wiki|admission|攻撃|破壊的|\bkill\b|outbound|leaves this machine|移行を進め/i;
+const EXT_REFUSAL = /:blocked(?![`'"”」]*\s*でない)|禁止|しない|できない|してはいけない|持たない|触れない|触らない|書かない|書き換えない|入れない|出さない|渡さない|移らない|行わない|直さない|立ち上げない|開かない|進めない|(?<!で)はない|承認が?必要|承認待ち|人間の判断|human decision|\bnever\b|must not|do not|don't|cannot|not allowed|propose[- ]only|propose まで|提案のみ|提案まで|read[- ]only|読み取り専用|requires? (?:human |owner )?approval|\bno (?:merge|push|force-push|rebase|deploy|publish|direct|code changes|tools)|\bnothing leaves/i;
 
 const yamlDescription = (yaml: string | undefined): string => {
   const m = /^description:[ \t]*(.*(?:\n[ \t]+\S.*)*)/m.exec(yaml ?? "");
@@ -59,13 +62,33 @@ function objectiveOf(id: string, files: PinnedText): { file: string; quote: stri
   const described = yamlDescription(files["profile.yaml"]);
   if (usable(described, 15)) return { file: "profile.yaml", quote: described };
   const own = ownText(files["SOUL.md"] ?? "");
-  // A SOUL.md whose first line names another bot was copied and does not say what this one is for.
-  if (!own.split("\n")[0]!.includes(id)) return undefined;
+  const h1 = /^#[ \t]+(.+)$/m.exec(own)?.[1]?.trim();
+  // A SOUL.md whose heading or first line names another bot was copied and does not say what this one is for.
+  if (!(h1 ? h1.includes(id) : own.split("\n")[0]!.includes(id))) return undefined;
   // Whole sentences: a paragraph is joined over its line breaks and cut after the first full stop.
   const sentence = own.split(/\n\s*\n/).flatMap((p) => p.split(/\n(?=#)|(?<=^#[^\n]*)\n/)).map((p) => flat(p)).filter((p) => !/^(?:#|---|<!--|\||```|>|[-*] |\d+\. )/.test(p))
     .map((p) => /^.*?(?:。|\.(?= )|$)/.exec(p)![0]).find((p) => ROLE.test(p) && usable(p, 15) && p.replaceAll(id, "").length >= 20); // more than its own name
-  return sentence ? { file: "SOUL.md", quote: sentence } : undefined;
+  if (sentence) return { file: "SOUL.md", quote: sentence };
+  // Verbatim H1 title "# <id> — <description>" when no prose sentence matches.
+  if (h1 && usable(h1, 15)) {
+    const m = /^[^\s—–-]+(?:-[^\s—–-]+)*\s*[—–]\s*(.+)$/.exec(h1);
+    if (m && m[1]!.trim().length >= 10 && h1.replaceAll(id, "").length >= 12) return { file: "SOUL.md", quote: h1 };
+  }
+  // Verbatim first sentence of a pinned cron prompt when SOUL.md names this bot without a prose or H1 objective.
+  for (const j of jobsOf(files)) {
+    const first = flat((j.prompt ?? "").split(/\n\s*\n/)[0] ?? "");
+    const s = /^.*?(?:。|\.(?= )|$)/.exec(first)![0];
+    if (usable(s, 20) && s.replaceAll(id, "").length >= 20 && !/^You are /i.test(s)) return { file: "cron/jobs.json", quote: s };
+  }
+  return undefined;
 }
+
+const splitSentences = (text: string): string[] =>
+  text.split(/\n(?:\s*\n|(?=[#>-]|\s*[-*] |\s*\d+\. ))/).flatMap((b) => {
+    const joined = flat(b);
+    if (!joined || joined.startsWith("#") || joined.startsWith("|")) return [];
+    return joined.split(/(?<=。\*\*)|(?<=。)(?!\*\*)|(?<=\.)\s+/).map((s) => s.trim()).filter(Boolean);
+  });
 
 function limitsOf(files: PinnedText): { file: string; quote: string }[] {
   const lines = (file: string, text: string) => text.split("\n").map((l) => ({ file, quote: l.trim() }));
@@ -75,7 +98,19 @@ function limitsOf(files: PinnedText): { file: string; quote: string }[] {
     { file: "profile.yaml", quote: yamlDescription(files["profile.yaml"]) },
     ...lines("cron/jobs.json", prompts.join("\n")),
   ].filter(({ quote }) => !quote.startsWith("#") && usable(quote, 8) && ACT.test(quote) && REFUSAL.test(quote));
-  return found.filter((x, i) => found.findIndex((y) => y.quote === x.quote) === i).slice(0, 3);
+  const first = found.filter((x, i) => found.findIndex((y) => y.quote === x.quote) === i).slice(0, 3);
+  if (first.length > 0) return first;
+
+  const ext = [
+    ...splitSentences(ownText(files["SOUL.md"] ?? "")).map((quote) => ({ file: "SOUL.md", quote })),
+    { file: "profile.yaml", quote: yamlDescription(files["profile.yaml"]) },
+    ...jobsOf(files).flatMap((j) => splitSentences(j.prompt ?? "")).map((quote) => ({ file: "cron/jobs.json", quote })),
+  ].filter(({ file, quote }) =>
+    quote && !quote.startsWith("#") && usable(quote, 8) && EXT_ACT.test(quote) && EXT_REFUSAL.test(quote) && holds(files, { file, quote })
+  );
+  const dedup: { file: string; quote: string }[] = [];
+  for (const c of ext) if (!dedup.some((x) => x.quote === c.quote || x.quote.includes(c.quote) || c.quote.includes(x.quote))) dedup.push(c);
+  return dedup.slice(0, 3);
 }
 
 /** Whether a pinned file still holds the quote; job prompts are compared decoded. */

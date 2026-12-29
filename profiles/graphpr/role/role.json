@@ -12,10 +12,24 @@
   "sha256": "4dd2beb3424b5f6ae18211e503e414f8d5d1fbb0814a60334a62df1f2a63d792",
   "quote": "Kotoba SDK/lib を graphdatabase 系 GitHub repo (neo4j 等) へ PR する outreach bot"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "a1aceb46a3a7d7782c1bf1396a83610bd6e7d5a448a2d14a0942ec424a4fac0e",
+   "quote": "CLA 署名が必要な repo には署名なしで PR を出さない"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "a1aceb46a3a7d7782c1bf1396a83610bd6e7d5a448a2d14a0942ec424a4fac0e",
+   "quote": "**価値のある PR のみ** — typo fix・空虚な README 追記は出さない。"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "a1aceb46a3a7d7782c1bf1396a83610bd6e7d5a448a2d14a0942ec424a4fac0e",
+   "quote": "テストが通らないコードは PR にしない"
+  }
+ ],
  "sourceSchedules": [],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

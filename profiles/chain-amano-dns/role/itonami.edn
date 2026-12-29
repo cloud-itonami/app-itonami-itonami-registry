@@ -8,5 +8,5 @@
  :runtime {:engine :none :scheduler :none}
  :purpose {:kind :definition-only :reason :needs-old-host}
  :state {:secrets :none}
- :authority {:default-decision :blocked :source :registry-default}
+ :authority {:default-decision :blocked :source :yakuwari :ref "yakuwari.edn"}
  :source {:schedules ["0 */2 * * *"]}}

@@ -12,10 +12,24 @@
   "sha256": "d08adcbd0ea23b342e95dca175b2d9c33a3c481860a55e321a819f2c8f893db2",
   "quote": "cloud-itonami 各 business の bot 群を murakumo fleet 上で分散稼働させる dispatch bot。kanban swarm で worker を並列実行し、isolated context envelope で context 共有を制御、checkpoint で長期実行耐性を担保する。"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "68728e8ffa4b7ea38f230e2cdf0dc147574e47abd2083d41520c930b372eb017",
+   "quote": "- kanban card の宛先が他人の authority を渡さない: context provenance は移るが、認証情報・approval 権は移らない"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "68728e8ffa4b7ea38f230e2cdf0dc147574e47abd2083d41520c930b372eb017",
+   "quote": "- credential を card の description/comment/attach に書かない(暗号化されない)"
+  },
+  {
+   "file": "SOUL.md",
+   "sha256": "68728e8ffa4b7ea38f230e2cdf0dc147574e47abd2083d41520c930b372eb017",
+   "quote": "- **daemon は起動しない**: dispatch/reclaim は毎時 cron standup(profile codinator, job 8620240dcccc)が担う。"
+  }
+ ],
  "sourceSchedules": [],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

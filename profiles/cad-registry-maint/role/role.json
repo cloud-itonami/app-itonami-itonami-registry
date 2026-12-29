@@ -12,10 +12,14 @@
   "sha256": "934368ab5b6cb1197c7e4d7fd39b5c17ce497882cb1e4fde9e0da21710f3b4b2",
   "quote": "cad-registry-maint: maintainer bot for cloud-itonami/cad (cad): health scan, CI red detection, propose-only PRs, 30min cron"
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "profile.yaml",
+   "sha256": "934368ab5b6cb1197c7e4d7fd39b5c17ce497882cb1e4fde9e0da21710f3b4b2",
+   "quote": "cad-registry-maint: maintainer bot for cloud-itonami/cad (cad): health scan, CI red detection, propose-only PRs, 30min cron"
+  }
+ ],
  "sourceSchedules": [],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }

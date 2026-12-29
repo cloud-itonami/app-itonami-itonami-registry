@@ -7,6 +7,11 @@
   "reason": "needs-checkout",
   "evidence": "cron/jobs.json: / amu / kotobase / kototama (superproject: com-junkawasaki). SOUL.md に従"
  },
+ "objective": {
+  "file": "SOUL.md",
+  "sha256": "34f9d6bd5e9ee4fb3e399f73bdd00dca0face199a6c74e37a24e0450533c45e5",
+  "quote": "sec-sentinel — kotoba-lang / amu / kotobase / kototama 脆弱性試験・対策 bot"
+ },
  "limits": [
   {
    "file": "SOUL.md",
@@ -28,7 +33,5 @@
   "51 */6 * * *"
  ],
  "pinned": [],
- "missing": [
-  "objective"
- ]
+ "missing": []
 }

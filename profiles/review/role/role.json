@@ -12,10 +12,14 @@
   "sha256": "40b07598f65ba52ff71e95acb431be907074fde557d25d3f430e797afdc988d0",
   "quote": "Reviews code and designs: finds correctness bugs and simplifications, states the failure scenario."
  },
- "limits": [],
+ "limits": [
+  {
+   "file": "SOUL.md",
+   "sha256": "694f4c3536fe73a6cdbb21c3106851c2ecd581b3419e549fbe5b216c97386a2a",
+   "quote": "**You have no tools.** You cannot read the repository, run tests, or open files — you see exactly what is in the message."
+  }
+ ],
  "sourceSchedules": [],
  "pinned": [],
- "missing": [
-  "limits"
- ]
+ "missing": []
 }
